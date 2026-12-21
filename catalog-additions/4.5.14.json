@@ -1,0 +1,325 @@
+{
+  "version": "4.5.14",
+  "effects": [
+    {
+      "id": "PM-000481",
+      "name": "Rankine Vortex",
+      "ja": "ランキン渦",
+      "technology": "canvas2d",
+      "category": "Fluid",
+      "key": "core",
+      "label": "渦核半径",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#78e2df",
+        "core": 50
+      },
+      "description": "Stylized flow field particle advection",
+      "descriptionJa": "流体現象を参考にした粒子移流表現",
+      "searchTags": {
+        "ja": [
+          "ランキン渦",
+          "渦核半径",
+          "流体",
+          "渦"
+        ],
+        "en": [
+          "Rankine Vortex",
+          "core",
+          "fluid",
+          "flow"
+        ]
+      }
+    },
+    {
+      "id": "PM-000482",
+      "name": "Lamb Oseen Vortex",
+      "ja": "ラム・オセーン渦",
+      "technology": "canvas2d",
+      "category": "Fluid",
+      "key": "viscosity",
+      "label": "拡散係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#78e2df",
+        "viscosity": 50
+      },
+      "description": "Stylized flow field particle advection",
+      "descriptionJa": "流体現象を参考にした粒子移流表現",
+      "searchTags": {
+        "ja": [
+          "ラム・オセーン渦",
+          "拡散係数",
+          "流体",
+          "渦"
+        ],
+        "en": [
+          "Lamb Oseen Vortex",
+          "viscosity",
+          "fluid",
+          "flow"
+        ]
+      }
+    },
+    {
+      "id": "PM-000483",
+      "name": "Hill Spherical Vortex Slice",
+      "ja": "ヒル球状渦断面",
+      "technology": "canvas2d",
+      "category": "Fluid",
+      "key": "circulation",
+      "label": "循環強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#78e2df",
+        "circulation": 50
+      },
+      "description": "Stylized flow field particle advection",
+      "descriptionJa": "流体現象を参考にした粒子移流表現",
+      "searchTags": {
+        "ja": [
+          "ヒル球状渦断面",
+          "循環強度",
+          "流体",
+          "渦"
+        ],
+        "en": [
+          "Hill Spherical Vortex Slice",
+          "circulation",
+          "fluid",
+          "flow"
+        ]
+      }
+    },
+    {
+      "id": "PM-000484",
+      "name": "Bickley Jet",
+      "ja": "ビックリージェット",
+      "technology": "canvas2d",
+      "category": "Fluid",
+      "key": "width",
+      "label": "噴流幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#78e2df",
+        "width": 50
+      },
+      "description": "Stylized flow field particle advection",
+      "descriptionJa": "流体現象を参考にした粒子移流表現",
+      "searchTags": {
+        "ja": [
+          "ビックリージェット",
+          "噴流幅",
+          "流体",
+          "渦"
+        ],
+        "en": [
+          "Bickley Jet",
+          "width",
+          "fluid",
+          "flow"
+        ]
+      }
+    },
+    {
+      "id": "PM-000485",
+      "name": "Ekman Spiral Projection",
+      "ja": "エクマン螺旋投影",
+      "technology": "canvas2d",
+      "category": "Fluid",
+      "key": "depth",
+      "label": "深度減衰",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#78e2df",
+        "depth": 50
+      },
+      "description": "Stylized flow field particle advection",
+      "descriptionJa": "流体現象を参考にした粒子移流表現",
+      "searchTags": {
+        "ja": [
+          "エクマン螺旋投影",
+          "深度減衰",
+          "流体",
+          "渦"
+        ],
+        "en": [
+          "Ekman Spiral Projection",
+          "depth",
+          "fluid",
+          "flow"
+        ]
+      }
+    },
+    {
+      "id": "PM-000486",
+      "name": "Stuart Vortex Chain",
+      "ja": "スチュアート渦列",
+      "technology": "canvas2d",
+      "category": "Fluid",
+      "key": "strength",
+      "label": "渦列強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#78e2df",
+        "strength": 50
+      },
+      "description": "Stylized flow field particle advection",
+      "descriptionJa": "流体現象を参考にした粒子移流表現",
+      "searchTags": {
+        "ja": [
+          "スチュアート渦列",
+          "渦列強度",
+          "流体",
+          "渦"
+        ],
+        "en": [
+          "Stuart Vortex Chain",
+          "strength",
+          "fluid",
+          "flow"
+        ]
+      }
+    },
+    {
+      "id": "PM-000487",
+      "name": "Jeffery Orbits",
+      "ja": "ジェフリー軌道",
+      "technology": "canvas2d",
+      "category": "Fluid",
+      "key": "aspect",
+      "label": "粒子縦横比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#78e2df",
+        "aspect": 50
+      },
+      "description": "Stylized flow field particle advection",
+      "descriptionJa": "流体現象を参考にした粒子移流表現",
+      "searchTags": {
+        "ja": [
+          "ジェフリー軌道",
+          "粒子縦横比",
+          "流体",
+          "渦"
+        ],
+        "en": [
+          "Jeffery Orbits",
+          "aspect",
+          "fluid",
+          "flow"
+        ]
+      }
+    },
+    {
+      "id": "PM-000488",
+      "name": "Oscillatory Stokes Layer",
+      "ja": "振動ストークス層",
+      "technology": "canvas2d",
+      "category": "Fluid",
+      "key": "penetration",
+      "label": "浸透深さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#78e2df",
+        "penetration": 50
+      },
+      "description": "Stylized flow field particle advection",
+      "descriptionJa": "流体現象を参考にした粒子移流表現",
+      "searchTags": {
+        "ja": [
+          "振動ストークス層",
+          "浸透深さ",
+          "流体",
+          "渦"
+        ],
+        "en": [
+          "Oscillatory Stokes Layer",
+          "penetration",
+          "fluid",
+          "flow"
+        ]
+      }
+    },
+    {
+      "id": "PM-000489",
+      "name": "Vortex Quadrupole",
+      "ja": "四重極渦",
+      "technology": "canvas2d",
+      "category": "Fluid",
+      "key": "spacing",
+      "label": "渦間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#78e2df",
+        "spacing": 50
+      },
+      "description": "Stylized flow field particle advection",
+      "descriptionJa": "流体現象を参考にした粒子移流表現",
+      "searchTags": {
+        "ja": [
+          "四重極渦",
+          "渦間隔",
+          "流体",
+          "渦"
+        ],
+        "en": [
+          "Vortex Quadrupole",
+          "spacing",
+          "fluid",
+          "flow"
+        ]
+      }
+    },
+    {
+      "id": "PM-000490",
+      "name": "Chaotic Blinking Vortices",
+      "ja": "交互駆動渦",
+      "technology": "canvas2d",
+      "category": "Fluid",
+      "key": "switching",
+      "label": "切替周期",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#78e2df",
+        "switching": 50
+      },
+      "description": "Stylized flow field particle advection",
+      "descriptionJa": "流体現象を参考にした粒子移流表現",
+      "searchTags": {
+        "ja": [
+          "交互駆動渦",
+          "切替周期",
+          "流体",
+          "渦"
+        ],
+        "en": [
+          "Chaotic Blinking Vortices",
+          "switching",
+          "fluid",
+          "flow"
+        ]
+      }
+    }
+  ]
+}
