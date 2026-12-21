@@ -1,0 +1,325 @@
+{
+  "version": "4.5.12",
+  "effects": [
+    {
+      "id": "PM-000461",
+      "name": "Henon Map",
+      "ja": "エノン写像",
+      "technology": "canvas2d",
+      "category": "Chaos",
+      "key": "fold",
+      "label": "折り畳み係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e2b4ff",
+        "fold": 50
+      },
+      "description": "Iterated nonlinear map particle trails",
+      "descriptionJa": "非線形写像の反復による粒子軌跡",
+      "searchTags": {
+        "ja": [
+          "エノン写像",
+          "折り畳み係数",
+          "カオス",
+          "非線形写像"
+        ],
+        "en": [
+          "Henon Map",
+          "fold",
+          "chaos",
+          "nonlinear map"
+        ]
+      }
+    },
+    {
+      "id": "PM-000462",
+      "name": "Ikeda Map",
+      "ja": "池田写像",
+      "technology": "canvas2d",
+      "category": "Chaos",
+      "key": "feedback",
+      "label": "帰還係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e2b4ff",
+        "feedback": 50
+      },
+      "description": "Iterated nonlinear map particle trails",
+      "descriptionJa": "非線形写像の反復による粒子軌跡",
+      "searchTags": {
+        "ja": [
+          "池田写像",
+          "帰還係数",
+          "カオス",
+          "非線形写像"
+        ],
+        "en": [
+          "Ikeda Map",
+          "feedback",
+          "chaos",
+          "nonlinear map"
+        ]
+      }
+    },
+    {
+      "id": "PM-000463",
+      "name": "Gumowski Mira Map",
+      "ja": "グモウスキー・ミラ写像",
+      "technology": "canvas2d",
+      "category": "Chaos",
+      "key": "shape",
+      "label": "形状係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e2b4ff",
+        "shape": 50
+      },
+      "description": "Iterated nonlinear map particle trails",
+      "descriptionJa": "非線形写像の反復による粒子軌跡",
+      "searchTags": {
+        "ja": [
+          "グモウスキー・ミラ写像",
+          "形状係数",
+          "カオス",
+          "非線形写像"
+        ],
+        "en": [
+          "Gumowski Mira Map",
+          "shape",
+          "chaos",
+          "nonlinear map"
+        ]
+      }
+    },
+    {
+      "id": "PM-000464",
+      "name": "Standard Map",
+      "ja": "標準写像",
+      "technology": "canvas2d",
+      "category": "Chaos",
+      "key": "kick",
+      "label": "摂動強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e2b4ff",
+        "kick": 50
+      },
+      "description": "Iterated nonlinear map particle trails",
+      "descriptionJa": "非線形写像の反復による粒子軌跡",
+      "searchTags": {
+        "ja": [
+          "標準写像",
+          "摂動強度",
+          "カオス",
+          "非線形写像"
+        ],
+        "en": [
+          "Standard Map",
+          "kick",
+          "chaos",
+          "nonlinear map"
+        ]
+      }
+    },
+    {
+      "id": "PM-000465",
+      "name": "Tinkerbell Map",
+      "ja": "ティンカーベル写像",
+      "technology": "canvas2d",
+      "category": "Chaos",
+      "key": "coupling",
+      "label": "結合係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e2b4ff",
+        "coupling": 50
+      },
+      "description": "Iterated nonlinear map particle trails",
+      "descriptionJa": "非線形写像の反復による粒子軌跡",
+      "searchTags": {
+        "ja": [
+          "ティンカーベル写像",
+          "結合係数",
+          "カオス",
+          "非線形写像"
+        ],
+        "en": [
+          "Tinkerbell Map",
+          "coupling",
+          "chaos",
+          "nonlinear map"
+        ]
+      }
+    },
+    {
+      "id": "PM-000466",
+      "name": "Lozi Map",
+      "ja": "ロジ写像",
+      "technology": "canvas2d",
+      "category": "Chaos",
+      "key": "stretch",
+      "label": "伸長係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e2b4ff",
+        "stretch": 50
+      },
+      "description": "Iterated nonlinear map particle trails",
+      "descriptionJa": "非線形写像の反復による粒子軌跡",
+      "searchTags": {
+        "ja": [
+          "ロジ写像",
+          "伸長係数",
+          "カオス",
+          "非線形写像"
+        ],
+        "en": [
+          "Lozi Map",
+          "stretch",
+          "chaos",
+          "nonlinear map"
+        ]
+      }
+    },
+    {
+      "id": "PM-000467",
+      "name": "De Jong Attractor",
+      "ja": "デ・ヨングアトラクター",
+      "technology": "canvas2d",
+      "category": "Chaos",
+      "key": "phase",
+      "label": "位相係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e2b4ff",
+        "phase": 50
+      },
+      "description": "Iterated nonlinear map particle trails",
+      "descriptionJa": "非線形写像の反復による粒子軌跡",
+      "searchTags": {
+        "ja": [
+          "デ・ヨングアトラクター",
+          "位相係数",
+          "カオス",
+          "非線形写像"
+        ],
+        "en": [
+          "De Jong Attractor",
+          "phase",
+          "chaos",
+          "nonlinear map"
+        ]
+      }
+    },
+    {
+      "id": "PM-000468",
+      "name": "Svensson Attractor",
+      "ja": "スヴェンソンアトラクター",
+      "technology": "canvas2d",
+      "category": "Chaos",
+      "key": "gain",
+      "label": "振幅係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e2b4ff",
+        "gain": 50
+      },
+      "description": "Iterated nonlinear map particle trails",
+      "descriptionJa": "非線形写像の反復による粒子軌跡",
+      "searchTags": {
+        "ja": [
+          "スヴェンソンアトラクター",
+          "振幅係数",
+          "カオス",
+          "非線形写像"
+        ],
+        "en": [
+          "Svensson Attractor",
+          "gain",
+          "chaos",
+          "nonlinear map"
+        ]
+      }
+    },
+    {
+      "id": "PM-000469",
+      "name": "Chirikov Web Map",
+      "ja": "チリコフ網状写像",
+      "technology": "canvas2d",
+      "category": "Chaos",
+      "key": "perturbation",
+      "label": "網状摂動",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e2b4ff",
+        "perturbation": 50
+      },
+      "description": "Iterated nonlinear map particle trails",
+      "descriptionJa": "非線形写像の反復による粒子軌跡",
+      "searchTags": {
+        "ja": [
+          "チリコフ網状写像",
+          "網状摂動",
+          "カオス",
+          "非線形写像"
+        ],
+        "en": [
+          "Chirikov Web Map",
+          "perturbation",
+          "chaos",
+          "nonlinear map"
+        ]
+      }
+    },
+    {
+      "id": "PM-000470",
+      "name": "Baker Map",
+      "ja": "パン屋の写像",
+      "technology": "canvas2d",
+      "category": "Chaos",
+      "key": "partition",
+      "label": "分割位置",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e2b4ff",
+        "partition": 50
+      },
+      "description": "Iterated nonlinear map particle trails",
+      "descriptionJa": "非線形写像の反復による粒子軌跡",
+      "searchTags": {
+        "ja": [
+          "パン屋の写像",
+          "分割位置",
+          "カオス",
+          "非線形写像"
+        ],
+        "en": [
+          "Baker Map",
+          "partition",
+          "chaos",
+          "nonlinear map"
+        ]
+      }
+    }
+  ]
+}
