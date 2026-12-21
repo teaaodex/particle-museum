@@ -1,0 +1,325 @@
+{
+  "version": "4.5.10",
+  "effects": [
+    {
+      "id": "PM-000441",
+      "name": "Sagnac Phase Rings",
+      "ja": "サニャック位相環",
+      "technology": "canvas2d",
+      "category": "Optics",
+      "key": "rotation",
+      "label": "回転位相",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#86c8ff",
+        "rotation": 50
+      },
+      "description": "Stylized wave or optical field visualization",
+      "descriptionJa": "光学・波動現象の模式的な可視化",
+      "searchTags": {
+        "ja": [
+          "サニャック位相環",
+          "回転位相",
+          "波動",
+          "光学"
+        ],
+        "en": [
+          "Sagnac Phase Rings",
+          "rotation",
+          "wave",
+          "optics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000442",
+      "name": "Fabry Perot Fringes",
+      "ja": "ファブリ・ペロー干渉縞",
+      "technology": "canvas2d",
+      "category": "Optics",
+      "key": "finesse",
+      "label": "フィネス",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#86c8ff",
+        "finesse": 50
+      },
+      "description": "Stylized wave or optical field visualization",
+      "descriptionJa": "光学・波動現象の模式的な可視化",
+      "searchTags": {
+        "ja": [
+          "ファブリ・ペロー干渉縞",
+          "フィネス",
+          "波動",
+          "光学"
+        ],
+        "en": [
+          "Fabry Perot Fringes",
+          "finesse",
+          "wave",
+          "optics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000443",
+      "name": "Fano Resonance",
+      "ja": "ファノ共鳴",
+      "technology": "canvas2d",
+      "category": "Optics",
+      "key": "asymmetry",
+      "label": "非対称係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#86c8ff",
+        "asymmetry": 50
+      },
+      "description": "Stylized wave or optical field visualization",
+      "descriptionJa": "光学・波動現象の模式的な可視化",
+      "searchTags": {
+        "ja": [
+          "ファノ共鳴",
+          "非対称係数",
+          "波動",
+          "光学"
+        ],
+        "en": [
+          "Fano Resonance",
+          "asymmetry",
+          "wave",
+          "optics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000444",
+      "name": "Brewster Polarization",
+      "ja": "ブリュースター偏光",
+      "technology": "canvas2d",
+      "category": "Optics",
+      "key": "index",
+      "label": "屈折率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#86c8ff",
+        "index": 50
+      },
+      "description": "Stylized wave or optical field visualization",
+      "descriptionJa": "光学・波動現象の模式的な可視化",
+      "searchTags": {
+        "ja": [
+          "ブリュースター偏光",
+          "屈折率",
+          "波動",
+          "光学"
+        ],
+        "en": [
+          "Brewster Polarization",
+          "index",
+          "wave",
+          "optics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000445",
+      "name": "Goos Hanchen Shift",
+      "ja": "グース・ヘンヒェン変位",
+      "technology": "canvas2d",
+      "category": "Optics",
+      "key": "shift",
+      "label": "横方向変位",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#86c8ff",
+        "shift": 50
+      },
+      "description": "Stylized wave or optical field visualization",
+      "descriptionJa": "光学・波動現象の模式的な可視化",
+      "searchTags": {
+        "ja": [
+          "グース・ヘンヒェン変位",
+          "横方向変位",
+          "波動",
+          "光学"
+        ],
+        "en": [
+          "Goos Hanchen Shift",
+          "shift",
+          "wave",
+          "optics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000446",
+      "name": "Raman Sidebands",
+      "ja": "ラマン側帯波",
+      "technology": "canvas2d",
+      "category": "Optics",
+      "key": "separation",
+      "label": "側帯間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#86c8ff",
+        "separation": 50
+      },
+      "description": "Stylized wave or optical field visualization",
+      "descriptionJa": "光学・波動現象の模式的な可視化",
+      "searchTags": {
+        "ja": [
+          "ラマン側帯波",
+          "側帯間隔",
+          "波動",
+          "光学"
+        ],
+        "en": [
+          "Raman Sidebands",
+          "separation",
+          "wave",
+          "optics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000447",
+      "name": "Acoustic Bessel Beam",
+      "ja": "音響ベッセルビーム",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "cone",
+      "label": "円錐角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#86c8ff",
+        "cone": 50
+      },
+      "description": "Stylized wave or optical field visualization",
+      "descriptionJa": "光学・波動現象の模式的な可視化",
+      "searchTags": {
+        "ja": [
+          "音響ベッセルビーム",
+          "円錐角",
+          "波動",
+          "光学"
+        ],
+        "en": [
+          "Acoustic Bessel Beam",
+          "cone",
+          "wave",
+          "optics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000448",
+      "name": "Anomalous Dispersion Packet",
+      "ja": "異常分散波束",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "dispersion",
+      "label": "分散係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#86c8ff",
+        "dispersion": 50
+      },
+      "description": "Stylized wave or optical field visualization",
+      "descriptionJa": "光学・波動現象の模式的な可視化",
+      "searchTags": {
+        "ja": [
+          "異常分散波束",
+          "分散係数",
+          "波動",
+          "光学"
+        ],
+        "en": [
+          "Anomalous Dispersion Packet",
+          "dispersion",
+          "wave",
+          "optics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000449",
+      "name": "Evanescent Field",
+      "ja": "エバネッセント場",
+      "technology": "canvas2d",
+      "category": "Optics",
+      "key": "decay",
+      "label": "減衰係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#86c8ff",
+        "decay": 50
+      },
+      "description": "Stylized wave or optical field visualization",
+      "descriptionJa": "光学・波動現象の模式的な可視化",
+      "searchTags": {
+        "ja": [
+          "エバネッセント場",
+          "減衰係数",
+          "波動",
+          "光学"
+        ],
+        "en": [
+          "Evanescent Field",
+          "decay",
+          "wave",
+          "optics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000450",
+      "name": "Fractional Phase Dislocation",
+      "ja": "分数位相転位",
+      "technology": "canvas2d",
+      "category": "Optics",
+      "key": "charge",
+      "label": "分数位相次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#86c8ff",
+        "charge": 50
+      },
+      "description": "Stylized wave or optical field visualization",
+      "descriptionJa": "光学・波動現象の模式的な可視化",
+      "searchTags": {
+        "ja": [
+          "分数位相転位",
+          "分数位相次数",
+          "波動",
+          "光学"
+        ],
+        "en": [
+          "Fractional Phase Dislocation",
+          "charge",
+          "wave",
+          "optics"
+        ]
+      }
+    }
+  ]
+}
