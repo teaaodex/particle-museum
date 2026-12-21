@@ -1,0 +1,325 @@
+{
+  "version": "4.6.2",
+  "effects": [
+    {
+      "id": "PM-000511",
+      "name": "Hilbert Traversal",
+      "ja": "ヒルベルト曲線",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "order",
+      "label": "再帰次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "order": 50
+      },
+      "description": "Particle traversal along generated geometric paths",
+      "descriptionJa": "生成した幾何学経路上の粒子移動",
+      "searchTags": {
+        "ja": [
+          "ヒルベルト曲線",
+          "再帰次数",
+          "曲線",
+          "幾何学"
+        ],
+        "en": [
+          "Hilbert Traversal",
+          "order",
+          "curve",
+          "geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000512",
+      "name": "Morton Traversal",
+      "ja": "モートン順序",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "order",
+      "label": "分割次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "order": 50
+      },
+      "description": "Particle traversal along generated geometric paths",
+      "descriptionJa": "生成した幾何学経路上の粒子移動",
+      "searchTags": {
+        "ja": [
+          "モートン順序",
+          "分割次数",
+          "曲線",
+          "幾何学"
+        ],
+        "en": [
+          "Morton Traversal",
+          "order",
+          "curve",
+          "geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000513",
+      "name": "Dragon Folding",
+      "ja": "ドラゴン曲線",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "fold",
+      "label": "折り畳み次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "fold": 50
+      },
+      "description": "Particle traversal along generated geometric paths",
+      "descriptionJa": "生成した幾何学経路上の粒子移動",
+      "searchTags": {
+        "ja": [
+          "ドラゴン曲線",
+          "折り畳み次数",
+          "曲線",
+          "幾何学"
+        ],
+        "en": [
+          "Dragon Folding",
+          "fold",
+          "curve",
+          "geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000514",
+      "name": "Gosper Flow",
+      "ja": "ゴスパー曲線",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "order",
+      "label": "置換次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "order": 50
+      },
+      "description": "Particle traversal along generated geometric paths",
+      "descriptionJa": "生成した幾何学経路上の粒子移動",
+      "searchTags": {
+        "ja": [
+          "ゴスパー曲線",
+          "置換次数",
+          "曲線",
+          "幾何学"
+        ],
+        "en": [
+          "Gosper Flow",
+          "order",
+          "curve",
+          "geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000515",
+      "name": "Peano Serpentine",
+      "ja": "ペアノ蛇行曲線",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "order",
+      "label": "三分割次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "order": 50
+      },
+      "description": "Particle traversal along generated geometric paths",
+      "descriptionJa": "生成した幾何学経路上の粒子移動",
+      "searchTags": {
+        "ja": [
+          "ペアノ蛇行曲線",
+          "三分割次数",
+          "曲線",
+          "幾何学"
+        ],
+        "en": [
+          "Peano Serpentine",
+          "order",
+          "curve",
+          "geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000516",
+      "name": "Koch Island Walk",
+      "ja": "コッホ島周回",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "order",
+      "label": "再帰次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "order": 50
+      },
+      "description": "Particle traversal along generated geometric paths",
+      "descriptionJa": "生成した幾何学経路上の粒子移動",
+      "searchTags": {
+        "ja": [
+          "コッホ島周回",
+          "再帰次数",
+          "曲線",
+          "幾何学"
+        ],
+        "en": [
+          "Koch Island Walk",
+          "order",
+          "curve",
+          "geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000517",
+      "name": "Sierpinski Arrowhead",
+      "ja": "シェルピンスキー矢尻曲線",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "order",
+      "label": "置換次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "order": 50
+      },
+      "description": "Particle traversal along generated geometric paths",
+      "descriptionJa": "生成した幾何学経路上の粒子移動",
+      "searchTags": {
+        "ja": [
+          "シェルピンスキー矢尻曲線",
+          "置換次数",
+          "曲線",
+          "幾何学"
+        ],
+        "en": [
+          "Sierpinski Arrowhead",
+          "order",
+          "curve",
+          "geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000518",
+      "name": "Levy C Curve",
+      "ja": "レヴィC曲線",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "order",
+      "label": "折り曲げ次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "order": 50
+      },
+      "description": "Particle traversal along generated geometric paths",
+      "descriptionJa": "生成した幾何学経路上の粒子移動",
+      "searchTags": {
+        "ja": [
+          "レヴィC曲線",
+          "折り曲げ次数",
+          "曲線",
+          "幾何学"
+        ],
+        "en": [
+          "Levy C Curve",
+          "order",
+          "curve",
+          "geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000519",
+      "name": "Vicsek Cross Traversal",
+      "ja": "ヴィチェック十字巡回",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "order",
+      "label": "分岐次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "order": 50
+      },
+      "description": "Particle traversal along generated geometric paths",
+      "descriptionJa": "生成した幾何学経路上の粒子移動",
+      "searchTags": {
+        "ja": [
+          "ヴィチェック十字巡回",
+          "分岐次数",
+          "曲線",
+          "幾何学"
+        ],
+        "en": [
+          "Vicsek Cross Traversal",
+          "order",
+          "curve",
+          "geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000520",
+      "name": "Farey Arc Walk",
+      "ja": "ファレイ弧巡回",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "denominator",
+      "label": "最大分母",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "denominator": 50
+      },
+      "description": "Particle traversal along generated geometric paths",
+      "descriptionJa": "生成した幾何学経路上の粒子移動",
+      "searchTags": {
+        "ja": [
+          "ファレイ弧巡回",
+          "最大分母",
+          "曲線",
+          "幾何学"
+        ],
+        "en": [
+          "Farey Arc Walk",
+          "denominator",
+          "curve",
+          "geometry"
+        ]
+      }
+    }
+  ]
+}
