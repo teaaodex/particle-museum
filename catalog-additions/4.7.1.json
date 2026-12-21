@@ -1,0 +1,295 @@
+{
+  "version": "4.7.1",
+  "effects": [
+    {
+      "id": "PM-000601",
+      "name": "Airy Packet",
+      "ja": "エアリー風波束",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "curvature",
+      "label": "湾曲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "curvature": 50
+      },
+      "description": "Stylized Airy Packet particle visualization",
+      "descriptionJa": "エアリー風波束の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "エアリー風波束",
+          "湾曲"
+        ],
+        "en": [
+          "Airy Packet",
+          "curvature",
+          "Wave"
+        ]
+      }
+    },
+    {
+      "id": "PM-000602",
+      "name": "Soliton Collision",
+      "ja": "ソリトン衝突",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "width",
+      "label": "波幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "width": 50
+      },
+      "description": "Stylized Soliton Collision particle visualization",
+      "descriptionJa": "ソリトン衝突の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ソリトン衝突",
+          "波幅"
+        ],
+        "en": [
+          "Soliton Collision",
+          "width",
+          "Wave"
+        ]
+      }
+    },
+    {
+      "id": "PM-000603",
+      "name": "Klein Gordon Modes",
+      "ja": "クライン・ゴルドンモード",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "mass",
+      "label": "質量係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "mass": 50
+      },
+      "description": "Stylized Klein Gordon Modes particle visualization",
+      "descriptionJa": "クライン・ゴルドンモードの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "クライン・ゴルドンモード",
+          "質量係数"
+        ],
+        "en": [
+          "Klein Gordon Modes",
+          "mass",
+          "Wave"
+        ]
+      }
+    },
+    {
+      "id": "PM-000604",
+      "name": "Capillary Wave Train",
+      "ja": "毛細管波列",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "tension",
+      "label": "表面張力係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "tension": 50
+      },
+      "description": "Stylized Capillary Wave Train particle visualization",
+      "descriptionJa": "毛細管波列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "毛細管波列",
+          "表面張力係数"
+        ],
+        "en": [
+          "Capillary Wave Train",
+          "tension",
+          "Wave"
+        ]
+      }
+    },
+    {
+      "id": "PM-000605",
+      "name": "Standing Wave Beat",
+      "ja": "定在波うなり",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "detune",
+      "label": "離調",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "detune": 50
+      },
+      "description": "Stylized Standing Wave Beat particle visualization",
+      "descriptionJa": "定在波うなりの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "定在波うなり",
+          "離調"
+        ],
+        "en": [
+          "Standing Wave Beat",
+          "detune",
+          "Wave"
+        ]
+      }
+    },
+    {
+      "id": "PM-000606",
+      "name": "Gaussian Pulse Dispersion",
+      "ja": "ガウスパルス分散",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "dispersion",
+      "label": "分散係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "dispersion": 50
+      },
+      "description": "Stylized Gaussian Pulse Dispersion particle visualization",
+      "descriptionJa": "ガウスパルス分散の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ガウスパルス分散",
+          "分散係数"
+        ],
+        "en": [
+          "Gaussian Pulse Dispersion",
+          "dispersion",
+          "Wave"
+        ]
+      }
+    },
+    {
+      "id": "PM-000607",
+      "name": "Damped Wavefront",
+      "ja": "減衰波面",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "damping",
+      "label": "減衰係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "damping": 50
+      },
+      "description": "Stylized Damped Wavefront particle visualization",
+      "descriptionJa": "減衰波面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "減衰波面",
+          "減衰係数"
+        ],
+        "en": [
+          "Damped Wavefront",
+          "damping",
+          "Wave"
+        ]
+      }
+    },
+    {
+      "id": "PM-000608",
+      "name": "Triangular Harmonic Wave",
+      "ja": "三角波高調波",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "harmonics",
+      "label": "高調波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "harmonics": 50
+      },
+      "description": "Stylized Triangular Harmonic Wave particle visualization",
+      "descriptionJa": "三角波高調波の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "三角波高調波",
+          "高調波数"
+        ],
+        "en": [
+          "Triangular Harmonic Wave",
+          "harmonics",
+          "Wave"
+        ]
+      }
+    },
+    {
+      "id": "PM-000609",
+      "name": "Phase Modulated Envelope",
+      "ja": "位相変調包絡",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "index",
+      "label": "位相指数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "index": 50
+      },
+      "description": "Stylized Phase Modulated Envelope particle visualization",
+      "descriptionJa": "位相変調包絡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "位相変調包絡",
+          "位相指数"
+        ],
+        "en": [
+          "Phase Modulated Envelope",
+          "index",
+          "Wave"
+        ]
+      }
+    },
+    {
+      "id": "PM-000610",
+      "name": "Waveguide Mode Stack",
+      "ja": "導波路モード重畳",
+      "technology": "canvas2d",
+      "category": "Wave",
+      "key": "modes",
+      "label": "モード数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "modes": 50
+      },
+      "description": "Stylized Waveguide Mode Stack particle visualization",
+      "descriptionJa": "導波路モード重畳の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "導波路モード重畳",
+          "モード数"
+        ],
+        "en": [
+          "Waveguide Mode Stack",
+          "modes",
+          "Wave"
+        ]
+      }
+    }
+  ]
+}

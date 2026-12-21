@@ -1,0 +1,295 @@
+{
+  "version": "4.7.3",
+  "effects": [
+    {
+      "id": "PM-000621",
+      "name": "Coriolis Drift",
+      "ja": "コリオリ偏向",
+      "technology": "canvas2d",
+      "category": "Motion",
+      "key": "rotation",
+      "label": "回転係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "rotation": 50
+      },
+      "description": "Stylized Coriolis Drift particle visualization",
+      "descriptionJa": "コリオリ偏向の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "コリオリ偏向",
+          "回転係数"
+        ],
+        "en": [
+          "Coriolis Drift",
+          "rotation",
+          "Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000622",
+      "name": "Foucault Trace",
+      "ja": "フーコー振り子軌跡",
+      "technology": "canvas2d",
+      "category": "Motion",
+      "key": "precession",
+      "label": "歳差係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "precession": 50
+      },
+      "description": "Stylized Foucault Trace particle visualization",
+      "descriptionJa": "フーコー振り子軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "フーコー振り子軌跡",
+          "歳差係数"
+        ],
+        "en": [
+          "Foucault Trace",
+          "precession",
+          "Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000623",
+      "name": "Cyclotron Guiding Centers",
+      "ja": "サイクロトロン案内中心",
+      "technology": "canvas2d",
+      "category": "Motion",
+      "key": "field",
+      "label": "磁場係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "field": 50
+      },
+      "description": "Stylized Cyclotron Guiding Centers particle visualization",
+      "descriptionJa": "サイクロトロン案内中心の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "サイクロトロン案内中心",
+          "磁場係数"
+        ],
+        "en": [
+          "Cyclotron Guiding Centers",
+          "field",
+          "Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000624",
+      "name": "Coupled Rotor Pair",
+      "ja": "結合回転子対",
+      "technology": "canvas2d",
+      "category": "Motion",
+      "key": "coupling",
+      "label": "結合強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "coupling": 50
+      },
+      "description": "Stylized Coupled Rotor Pair particle visualization",
+      "descriptionJa": "結合回転子対の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "結合回転子対",
+          "結合強度"
+        ],
+        "en": [
+          "Coupled Rotor Pair",
+          "coupling",
+          "Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000625",
+      "name": "Rolling Disk Trace",
+      "ja": "転動円盤軌跡",
+      "technology": "canvas2d",
+      "category": "Motion",
+      "key": "radius",
+      "label": "円盤半径",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "radius": 50
+      },
+      "description": "Stylized Rolling Disk Trace particle visualization",
+      "descriptionJa": "転動円盤軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "転動円盤軌跡",
+          "円盤半径"
+        ],
+        "en": [
+          "Rolling Disk Trace",
+          "radius",
+          "Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000626",
+      "name": "Ballistic Fountain",
+      "ja": "放物線噴水",
+      "technology": "canvas2d",
+      "category": "Motion",
+      "key": "gravity",
+      "label": "重力係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "gravity": 50
+      },
+      "description": "Stylized Ballistic Fountain particle visualization",
+      "descriptionJa": "放物線噴水の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "放物線噴水",
+          "重力係数"
+        ],
+        "en": [
+          "Ballistic Fountain",
+          "gravity",
+          "Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000627",
+      "name": "Elastic Collision Gas",
+      "ja": "弾性反射気体",
+      "technology": "canvas2d",
+      "category": "Motion",
+      "key": "velocity",
+      "label": "速度係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "velocity": 50
+      },
+      "description": "Stylized Elastic Collision Gas particle visualization",
+      "descriptionJa": "弾性反射気体の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "弾性反射気体",
+          "速度係数"
+        ],
+        "en": [
+          "Elastic Collision Gas",
+          "velocity",
+          "Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000628",
+      "name": "Kepler Ellipse Bundle",
+      "ja": "ケプラー楕円束",
+      "technology": "canvas2d",
+      "category": "Motion",
+      "key": "eccentricity",
+      "label": "離心率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "eccentricity": 50
+      },
+      "description": "Stylized Kepler Ellipse Bundle particle visualization",
+      "descriptionJa": "ケプラー楕円束の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ケプラー楕円束",
+          "離心率"
+        ],
+        "en": [
+          "Kepler Ellipse Bundle",
+          "eccentricity",
+          "Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000629",
+      "name": "Rotating Saddle Motion",
+      "ja": "回転鞍型運動",
+      "technology": "canvas2d",
+      "category": "Motion",
+      "key": "rotation",
+      "label": "回転速度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "rotation": 50
+      },
+      "description": "Stylized Rotating Saddle Motion particle visualization",
+      "descriptionJa": "回転鞍型運動の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "回転鞍型運動",
+          "回転速度"
+        ],
+        "en": [
+          "Rotating Saddle Motion",
+          "rotation",
+          "Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000630",
+      "name": "Anisotropic Oscillator",
+      "ja": "異方性振動子",
+      "technology": "canvas2d",
+      "category": "Motion",
+      "key": "ratio",
+      "label": "振動数比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "ratio": 50
+      },
+      "description": "Stylized Anisotropic Oscillator particle visualization",
+      "descriptionJa": "異方性振動子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "異方性振動子",
+          "振動数比"
+        ],
+        "en": [
+          "Anisotropic Oscillator",
+          "ratio",
+          "Motion"
+        ]
+      }
+    }
+  ]
+}

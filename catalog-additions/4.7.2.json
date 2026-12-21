@@ -1,0 +1,295 @@
+{
+  "version": "4.7.2",
+  "effects": [
+    {
+      "id": "PM-000611",
+      "name": "Poincare Geodesic Fan",
+      "ja": "ポアンカレ測地線扇",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "spread",
+      "label": "開き角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "spread": 50
+      },
+      "description": "Stylized Poincare Geodesic Fan particle visualization",
+      "descriptionJa": "ポアンカレ測地線扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ポアンカレ測地線扇",
+          "開き角"
+        ],
+        "en": [
+          "Poincare Geodesic Fan",
+          "spread",
+          "Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000612",
+      "name": "Apollonian Ratio Circles",
+      "ja": "アポロニウス比円",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "ratio",
+      "label": "距離比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "ratio": 50
+      },
+      "description": "Stylized Apollonian Ratio Circles particle visualization",
+      "descriptionJa": "アポロニウス比円の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "アポロニウス比円",
+          "距離比"
+        ],
+        "en": [
+          "Apollonian Ratio Circles",
+          "ratio",
+          "Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000613",
+      "name": "Ford Circle Beads",
+      "ja": "フォード円粒子",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "denominator",
+      "label": "分母上限",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "denominator": 50
+      },
+      "description": "Stylized Ford Circle Beads particle visualization",
+      "descriptionJa": "フォード円粒子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "フォード円粒子",
+          "分母上限"
+        ],
+        "en": [
+          "Ford Circle Beads",
+          "denominator",
+          "Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000614",
+      "name": "Pedal Curve",
+      "ja": "垂足曲線",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "eccentricity",
+      "label": "離心率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "eccentricity": 50
+      },
+      "description": "Stylized Pedal Curve particle visualization",
+      "descriptionJa": "垂足曲線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "垂足曲線",
+          "離心率"
+        ],
+        "en": [
+          "Pedal Curve",
+          "eccentricity",
+          "Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000615",
+      "name": "Negative Pedal Envelope",
+      "ja": "反垂足包絡",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "offset",
+      "label": "偏位",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "offset": 50
+      },
+      "description": "Stylized Negative Pedal Envelope particle visualization",
+      "descriptionJa": "反垂足包絡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "反垂足包絡",
+          "偏位"
+        ],
+        "en": [
+          "Negative Pedal Envelope",
+          "offset",
+          "Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000616",
+      "name": "Conchoid Branches",
+      "ja": "コンコイド分枝",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "offset",
+      "label": "距離係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "offset": 50
+      },
+      "description": "Stylized Conchoid Branches particle visualization",
+      "descriptionJa": "コンコイド分枝の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "コンコイド分枝",
+          "距離係数"
+        ],
+        "en": [
+          "Conchoid Branches",
+          "offset",
+          "Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000617",
+      "name": "Quadratrix Trace",
+      "ja": "クアドラトリクス",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "span",
+      "label": "角度範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "span": 50
+      },
+      "description": "Stylized Quadratrix Trace particle visualization",
+      "descriptionJa": "クアドラトリクスの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "クアドラトリクス",
+          "角度範囲"
+        ],
+        "en": [
+          "Quadratrix Trace",
+          "span",
+          "Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000618",
+      "name": "Catenary Family",
+      "ja": "懸垂線群",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "tension",
+      "label": "張力係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "tension": 50
+      },
+      "description": "Stylized Catenary Family particle visualization",
+      "descriptionJa": "懸垂線群の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "懸垂線群",
+          "張力係数"
+        ],
+        "en": [
+          "Catenary Family",
+          "tension",
+          "Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000619",
+      "name": "Euler Spiral Fresnel",
+      "ja": "オイラー螺旋",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "curvature",
+      "label": "曲率増加率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "curvature": 50
+      },
+      "description": "Stylized Euler Spiral Fresnel particle visualization",
+      "descriptionJa": "オイラー螺旋の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "オイラー螺旋",
+          "曲率増加率"
+        ],
+        "en": [
+          "Euler Spiral Fresnel",
+          "curvature",
+          "Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000620",
+      "name": "Delambre Spiral",
+      "ja": "双曲型螺旋群",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "pitch",
+      "label": "巻き間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "pitch": 50
+      },
+      "description": "Stylized Delambre Spiral particle visualization",
+      "descriptionJa": "双曲型螺旋群の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "双曲型螺旋群",
+          "巻き間隔"
+        ],
+        "en": [
+          "Delambre Spiral",
+          "pitch",
+          "Geometry"
+        ]
+      }
+    }
+  ]
+}

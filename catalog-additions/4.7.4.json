@@ -1,0 +1,295 @@
+{
+  "version": "4.7.4",
+  "effects": [
+    {
+      "id": "PM-000631",
+      "name": "Hue Phase Wheel",
+      "ja": "色相位相環",
+      "technology": "canvas2d",
+      "category": "Color",
+      "key": "rotation",
+      "label": "色相回転",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "rotation": 50
+      },
+      "description": "Stylized Hue Phase Wheel particle visualization",
+      "descriptionJa": "色相位相環の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "色相位相環",
+          "色相回転"
+        ],
+        "en": [
+          "Hue Phase Wheel",
+          "rotation",
+          "Color"
+        ]
+      }
+    },
+    {
+      "id": "PM-000632",
+      "name": "Complementary Interference",
+      "ja": "補色色干渉",
+      "technology": "canvas2d",
+      "category": "Color",
+      "key": "frequency",
+      "label": "干渉周波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "frequency": 50
+      },
+      "description": "Stylized Complementary Interference particle visualization",
+      "descriptionJa": "補色色干渉の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "補色色干渉",
+          "干渉周波数"
+        ],
+        "en": [
+          "Complementary Interference",
+          "frequency",
+          "Color"
+        ]
+      }
+    },
+    {
+      "id": "PM-000633",
+      "name": "Chromatic Radial Bands",
+      "ja": "色彩放射帯",
+      "technology": "canvas2d",
+      "category": "Color",
+      "key": "bands",
+      "label": "帯数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "bands": 50
+      },
+      "description": "Stylized Chromatic Radial Bands particle visualization",
+      "descriptionJa": "色彩放射帯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "色彩放射帯",
+          "帯数"
+        ],
+        "en": [
+          "Chromatic Radial Bands",
+          "bands",
+          "Color"
+        ]
+      }
+    },
+    {
+      "id": "PM-000634",
+      "name": "Hue Lattice Drift",
+      "ja": "色相格子漂移",
+      "technology": "canvas2d",
+      "category": "Color",
+      "key": "shear",
+      "label": "色相剪断",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "shear": 50
+      },
+      "description": "Stylized Hue Lattice Drift particle visualization",
+      "descriptionJa": "色相格子漂移の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "色相格子漂移",
+          "色相剪断"
+        ],
+        "en": [
+          "Hue Lattice Drift",
+          "shear",
+          "Color"
+        ]
+      }
+    },
+    {
+      "id": "PM-000635",
+      "name": "Chromatic Moire",
+      "ja": "色彩モアレ",
+      "technology": "canvas2d",
+      "category": "Color",
+      "key": "angle",
+      "label": "交差角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "angle": 50
+      },
+      "description": "Stylized Chromatic Moire particle visualization",
+      "descriptionJa": "色彩モアレの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "色彩モアレ",
+          "交差角"
+        ],
+        "en": [
+          "Chromatic Moire",
+          "angle",
+          "Color"
+        ]
+      }
+    },
+    {
+      "id": "PM-000636",
+      "name": "Color Spiral Gradient",
+      "ja": "色彩螺旋勾配",
+      "technology": "canvas2d",
+      "category": "Color",
+      "key": "twist",
+      "label": "ねじれ量",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "twist": 50
+      },
+      "description": "Stylized Color Spiral Gradient particle visualization",
+      "descriptionJa": "色彩螺旋勾配の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "色彩螺旋勾配",
+          "ねじれ量"
+        ],
+        "en": [
+          "Color Spiral Gradient",
+          "twist",
+          "Color"
+        ]
+      }
+    },
+    {
+      "id": "PM-000637",
+      "name": "Opponent Color Waves",
+      "ja": "反対色波",
+      "technology": "canvas2d",
+      "category": "Color",
+      "key": "frequency",
+      "label": "波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "frequency": 50
+      },
+      "description": "Stylized Opponent Color Waves particle visualization",
+      "descriptionJa": "反対色波の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "反対色波",
+          "波数"
+        ],
+        "en": [
+          "Opponent Color Waves",
+          "frequency",
+          "Color"
+        ]
+      }
+    },
+    {
+      "id": "PM-000638",
+      "name": "Chromatic Voronoi Cells",
+      "ja": "色彩ボロノイセル",
+      "technology": "canvas2d",
+      "category": "Color",
+      "key": "spacing",
+      "label": "セル間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "spacing": 50
+      },
+      "description": "Stylized Chromatic Voronoi Cells particle visualization",
+      "descriptionJa": "色彩ボロノイセルの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "色彩ボロノイセル",
+          "セル間隔"
+        ],
+        "en": [
+          "Chromatic Voronoi Cells",
+          "spacing",
+          "Color"
+        ]
+      }
+    },
+    {
+      "id": "PM-000639",
+      "name": "Hue Quantization",
+      "ja": "色相量子化",
+      "technology": "canvas2d",
+      "category": "Color",
+      "key": "levels",
+      "label": "量子化段数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "levels": 50
+      },
+      "description": "Stylized Hue Quantization particle visualization",
+      "descriptionJa": "色相量子化の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "色相量子化",
+          "量子化段数"
+        ],
+        "en": [
+          "Hue Quantization",
+          "levels",
+          "Color"
+        ]
+      }
+    },
+    {
+      "id": "PM-000640",
+      "name": "Chromatic Saddle",
+      "ja": "色彩鞍型場",
+      "technology": "canvas2d",
+      "category": "Color",
+      "key": "contrast",
+      "label": "色相変化幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "contrast": 50
+      },
+      "description": "Stylized Chromatic Saddle particle visualization",
+      "descriptionJa": "色彩鞍型場の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "色彩鞍型場",
+          "色相変化幅"
+        ],
+        "en": [
+          "Chromatic Saddle",
+          "contrast",
+          "Color"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "version": "4.7.5",
+  "effects": [
+    {
+      "id": "PM-000641",
+      "name": "Bisection Root Trace",
+      "ja": "二分法求根",
+      "technology": "canvas2d",
+      "category": "Numerics",
+      "key": "target",
+      "label": "目標値",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "target": 50
+      },
+      "description": "Stylized Bisection Root Trace particle visualization",
+      "descriptionJa": "二分法求根の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "二分法求根",
+          "目標値"
+        ],
+        "en": [
+          "Bisection Root Trace",
+          "target",
+          "Numerics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000642",
+      "name": "Newton Root Basins",
+      "ja": "ニュートン求根軌跡",
+      "technology": "canvas2d",
+      "category": "Numerics",
+      "key": "relaxation",
+      "label": "緩和係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "relaxation": 50
+      },
+      "description": "Stylized Newton Root Basins particle visualization",
+      "descriptionJa": "ニュートン求根軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ニュートン求根軌跡",
+          "緩和係数"
+        ],
+        "en": [
+          "Newton Root Basins",
+          "relaxation",
+          "Numerics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000643",
+      "name": "Secant Root Trace",
+      "ja": "割線法求根",
+      "technology": "canvas2d",
+      "category": "Numerics",
+      "key": "target",
+      "label": "目標値",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "target": 50
+      },
+      "description": "Stylized Secant Root Trace particle visualization",
+      "descriptionJa": "割線法求根の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "割線法求根",
+          "目標値"
+        ],
+        "en": [
+          "Secant Root Trace",
+          "target",
+          "Numerics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000644",
+      "name": "Euler Integration Error",
+      "ja": "オイラー積分誤差",
+      "technology": "canvas2d",
+      "category": "Numerics",
+      "key": "step",
+      "label": "刻み幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "step": 50
+      },
+      "description": "Stylized Euler Integration Error particle visualization",
+      "descriptionJa": "オイラー積分誤差の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "オイラー積分誤差",
+          "刻み幅"
+        ],
+        "en": [
+          "Euler Integration Error",
+          "step",
+          "Numerics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000645",
+      "name": "Runge Kutta Orbit",
+      "ja": "ルンゲ・クッタ軌道",
+      "technology": "canvas2d",
+      "category": "Numerics",
+      "key": "step",
+      "label": "刻み幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "step": 50
+      },
+      "description": "Stylized Runge Kutta Orbit particle visualization",
+      "descriptionJa": "ルンゲ・クッタ軌道の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ルンゲ・クッタ軌道",
+          "刻み幅"
+        ],
+        "en": [
+          "Runge Kutta Orbit",
+          "step",
+          "Numerics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000646",
+      "name": "Trapezoid Quadrature",
+      "ja": "台形積分",
+      "technology": "canvas2d",
+      "category": "Numerics",
+      "key": "segments",
+      "label": "分割数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "segments": 50
+      },
+      "description": "Stylized Trapezoid Quadrature particle visualization",
+      "descriptionJa": "台形積分の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "台形積分",
+          "分割数"
+        ],
+        "en": [
+          "Trapezoid Quadrature",
+          "segments",
+          "Numerics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000647",
+      "name": "Monte Carlo Disk",
+      "ja": "モンテカルロ円積分",
+      "technology": "canvas2d",
+      "category": "Numerics",
+      "key": "radius",
+      "label": "円半径",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "radius": 50
+      },
+      "description": "Stylized Monte Carlo Disk particle visualization",
+      "descriptionJa": "モンテカルロ円積分の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "モンテカルロ円積分",
+          "円半径"
+        ],
+        "en": [
+          "Monte Carlo Disk",
+          "radius",
+          "Numerics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000648",
+      "name": "Lagrange Interpolation",
+      "ja": "ラグランジュ補間",
+      "technology": "canvas2d",
+      "category": "Numerics",
+      "key": "nodes",
+      "label": "節点数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "nodes": 50
+      },
+      "description": "Stylized Lagrange Interpolation particle visualization",
+      "descriptionJa": "ラグランジュ補間の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ラグランジュ補間",
+          "節点数"
+        ],
+        "en": [
+          "Lagrange Interpolation",
+          "nodes",
+          "Numerics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000649",
+      "name": "Finite Difference Gradient",
+      "ja": "有限差分勾配",
+      "technology": "canvas2d",
+      "category": "Numerics",
+      "key": "step",
+      "label": "差分幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "step": 50
+      },
+      "description": "Stylized Finite Difference Gradient particle visualization",
+      "descriptionJa": "有限差分勾配の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "有限差分勾配",
+          "差分幅"
+        ],
+        "en": [
+          "Finite Difference Gradient",
+          "step",
+          "Numerics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000650",
+      "name": "Jacobi Relaxation Field",
+      "ja": "ヤコビ緩和場",
+      "technology": "canvas2d",
+      "category": "Numerics",
+      "key": "iterations",
+      "label": "反復回数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "iterations": 50
+      },
+      "description": "Stylized Jacobi Relaxation Field particle visualization",
+      "descriptionJa": "ヤコビ緩和場の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ヤコビ緩和場",
+          "反復回数"
+        ],
+        "en": [
+          "Jacobi Relaxation Field",
+          "iterations",
+          "Numerics"
+        ]
+      }
+    }
+  ]
+}
