@@ -1,0 +1,295 @@
+{
+  "version": "4.8.3",
+  "effects": [
+    {
+      "id": "PM-000721",
+      "name": "Kelvin Helmholtz Roll",
+      "ja": "ケルビン・ヘルムホルツ風渦",
+      "technology": "canvas2d",
+      "category": "Atmosphere",
+      "key": "shear",
+      "label": "剪断係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e5ed",
+        "shear": 50
+      },
+      "description": "Stylized Kelvin Helmholtz Roll particle visualization",
+      "descriptionJa": "ケルビン・ヘルムホルツ風渦の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ケルビン・ヘルムホルツ風渦",
+          "剪断係数"
+        ],
+        "en": [
+          "Kelvin Helmholtz Roll",
+          "shear",
+          "Atmosphere"
+        ]
+      }
+    },
+    {
+      "id": "PM-000722",
+      "name": "Mountain Wave Cloud",
+      "ja": "山岳波雲",
+      "technology": "canvas2d",
+      "category": "Atmosphere",
+      "key": "frequency",
+      "label": "波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e5ed",
+        "frequency": 50
+      },
+      "description": "Stylized Mountain Wave Cloud particle visualization",
+      "descriptionJa": "山岳波雲の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "山岳波雲",
+          "波数"
+        ],
+        "en": [
+          "Mountain Wave Cloud",
+          "frequency",
+          "Atmosphere"
+        ]
+      }
+    },
+    {
+      "id": "PM-000723",
+      "name": "Gravity Wave Bands",
+      "ja": "重力波帯",
+      "technology": "canvas2d",
+      "category": "Atmosphere",
+      "key": "frequency",
+      "label": "波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e5ed",
+        "frequency": 50
+      },
+      "description": "Stylized Gravity Wave Bands particle visualization",
+      "descriptionJa": "重力波帯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "重力波帯",
+          "波数"
+        ],
+        "en": [
+          "Gravity Wave Bands",
+          "frequency",
+          "Atmosphere"
+        ]
+      }
+    },
+    {
+      "id": "PM-000724",
+      "name": "Convective Thermal",
+      "ja": "熱対流上昇流",
+      "technology": "canvas2d",
+      "category": "Atmosphere",
+      "key": "buoyancy",
+      "label": "浮力係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e5ed",
+        "buoyancy": 50
+      },
+      "description": "Stylized Convective Thermal particle visualization",
+      "descriptionJa": "熱対流上昇流の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "熱対流上昇流",
+          "浮力係数"
+        ],
+        "en": [
+          "Convective Thermal",
+          "buoyancy",
+          "Atmosphere"
+        ]
+      }
+    },
+    {
+      "id": "PM-000725",
+      "name": "Cloud Billow",
+      "ja": "雲のうねり",
+      "technology": "canvas2d",
+      "category": "Atmosphere",
+      "key": "scale",
+      "label": "渦尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e5ed",
+        "scale": 50
+      },
+      "description": "Stylized Cloud Billow particle visualization",
+      "descriptionJa": "雲のうねりの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "雲のうねり",
+          "渦尺度"
+        ],
+        "en": [
+          "Cloud Billow",
+          "scale",
+          "Atmosphere"
+        ]
+      }
+    },
+    {
+      "id": "PM-000726",
+      "name": "Rain Curtain",
+      "ja": "雨幕粒子",
+      "technology": "canvas2d",
+      "category": "Atmosphere",
+      "key": "wind",
+      "label": "風係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e5ed",
+        "wind": 50
+      },
+      "description": "Stylized Rain Curtain particle visualization",
+      "descriptionJa": "雨幕粒子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "雨幕粒子",
+          "風係数"
+        ],
+        "en": [
+          "Rain Curtain",
+          "wind",
+          "Atmosphere"
+        ]
+      }
+    },
+    {
+      "id": "PM-000727",
+      "name": "Snow Crystal Drift",
+      "ja": "雪結晶漂流",
+      "technology": "canvas2d",
+      "category": "Atmosphere",
+      "key": "wind",
+      "label": "風係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e5ed",
+        "wind": 50
+      },
+      "description": "Stylized Snow Crystal Drift particle visualization",
+      "descriptionJa": "雪結晶漂流の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "雪結晶漂流",
+          "風係数"
+        ],
+        "en": [
+          "Snow Crystal Drift",
+          "wind",
+          "Atmosphere"
+        ]
+      }
+    },
+    {
+      "id": "PM-000728",
+      "name": "Atmospheric Jet Ribbon",
+      "ja": "大気ジェット帯",
+      "technology": "canvas2d",
+      "category": "Atmosphere",
+      "key": "meander",
+      "label": "蛇行幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e5ed",
+        "meander": 50
+      },
+      "description": "Stylized Atmospheric Jet Ribbon particle visualization",
+      "descriptionJa": "大気ジェット帯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "大気ジェット帯",
+          "蛇行幅"
+        ],
+        "en": [
+          "Atmospheric Jet Ribbon",
+          "meander",
+          "Atmosphere"
+        ]
+      }
+    },
+    {
+      "id": "PM-000729",
+      "name": "Fog Layer Diffusion",
+      "ja": "霧層拡散",
+      "technology": "canvas2d",
+      "category": "Atmosphere",
+      "key": "spread",
+      "label": "拡散幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e5ed",
+        "spread": 50
+      },
+      "description": "Stylized Fog Layer Diffusion particle visualization",
+      "descriptionJa": "霧層拡散の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "霧層拡散",
+          "拡散幅"
+        ],
+        "en": [
+          "Fog Layer Diffusion",
+          "spread",
+          "Atmosphere"
+        ]
+      }
+    },
+    {
+      "id": "PM-000730",
+      "name": "Auroral Curtain Motif",
+      "ja": "オーロラ幕模様",
+      "technology": "canvas2d",
+      "category": "Atmosphere",
+      "key": "ripple",
+      "label": "波打ち幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e5ed",
+        "ripple": 50
+      },
+      "description": "Stylized Auroral Curtain Motif particle visualization",
+      "descriptionJa": "オーロラ幕模様の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "オーロラ幕模様",
+          "波打ち幅"
+        ],
+        "en": [
+          "Auroral Curtain Motif",
+          "ripple",
+          "Atmosphere"
+        ]
+      }
+    }
+  ]
+}

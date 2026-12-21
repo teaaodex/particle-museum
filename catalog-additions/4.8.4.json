@@ -1,0 +1,295 @@
+{
+  "version": "4.8.4",
+  "effects": [
+    {
+      "id": "PM-000731",
+      "name": "Four Bar Linkage",
+      "ja": "四節リンク",
+      "technology": "canvas2d",
+      "category": "Mechanism",
+      "key": "ratio",
+      "label": "リンク比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd3a3",
+        "ratio": 50
+      },
+      "description": "Stylized Four Bar Linkage particle visualization",
+      "descriptionJa": "四節リンクの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "四節リンク",
+          "リンク比"
+        ],
+        "en": [
+          "Four Bar Linkage",
+          "ratio",
+          "Mechanism"
+        ]
+      }
+    },
+    {
+      "id": "PM-000732",
+      "name": "Slider Crank",
+      "ja": "スライダクランク",
+      "technology": "canvas2d",
+      "category": "Mechanism",
+      "key": "ratio",
+      "label": "連接棒比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd3a3",
+        "ratio": 50
+      },
+      "description": "Stylized Slider Crank particle visualization",
+      "descriptionJa": "スライダクランクの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "スライダクランク",
+          "連接棒比"
+        ],
+        "en": [
+          "Slider Crank",
+          "ratio",
+          "Mechanism"
+        ]
+      }
+    },
+    {
+      "id": "PM-000733",
+      "name": "Scotch Yoke",
+      "ja": "スコッチヨーク",
+      "technology": "canvas2d",
+      "category": "Mechanism",
+      "key": "stroke",
+      "label": "行程",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd3a3",
+        "stroke": 50
+      },
+      "description": "Stylized Scotch Yoke particle visualization",
+      "descriptionJa": "スコッチヨークの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "スコッチヨーク",
+          "行程"
+        ],
+        "en": [
+          "Scotch Yoke",
+          "stroke",
+          "Mechanism"
+        ]
+      }
+    },
+    {
+      "id": "PM-000734",
+      "name": "Geneva Drive Motif",
+      "ja": "ゼネバ機構風",
+      "technology": "canvas2d",
+      "category": "Mechanism",
+      "key": "slots",
+      "label": "溝数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd3a3",
+        "slots": 50
+      },
+      "description": "Stylized Geneva Drive Motif particle visualization",
+      "descriptionJa": "ゼネバ機構風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ゼネバ機構風",
+          "溝数"
+        ],
+        "en": [
+          "Geneva Drive Motif",
+          "slots",
+          "Mechanism"
+        ]
+      }
+    },
+    {
+      "id": "PM-000735",
+      "name": "Cam Follower Trace",
+      "ja": "カム従動軌跡",
+      "technology": "canvas2d",
+      "category": "Mechanism",
+      "key": "lift",
+      "label": "揚程",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd3a3",
+        "lift": 50
+      },
+      "description": "Stylized Cam Follower Trace particle visualization",
+      "descriptionJa": "カム従動軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "カム従動軌跡",
+          "揚程"
+        ],
+        "en": [
+          "Cam Follower Trace",
+          "lift",
+          "Mechanism"
+        ]
+      }
+    },
+    {
+      "id": "PM-000736",
+      "name": "Planetary Gear Trace",
+      "ja": "遊星歯車軌跡",
+      "technology": "canvas2d",
+      "category": "Mechanism",
+      "key": "ratio",
+      "label": "歯数比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd3a3",
+        "ratio": 50
+      },
+      "description": "Stylized Planetary Gear Trace particle visualization",
+      "descriptionJa": "遊星歯車軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "遊星歯車軌跡",
+          "歯数比"
+        ],
+        "en": [
+          "Planetary Gear Trace",
+          "ratio",
+          "Mechanism"
+        ]
+      }
+    },
+    {
+      "id": "PM-000737",
+      "name": "Oldham Coupling Motif",
+      "ja": "オルダム継手風",
+      "technology": "canvas2d",
+      "category": "Mechanism",
+      "key": "offset",
+      "label": "軸偏位",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd3a3",
+        "offset": 50
+      },
+      "description": "Stylized Oldham Coupling Motif particle visualization",
+      "descriptionJa": "オルダム継手風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "オルダム継手風",
+          "軸偏位"
+        ],
+        "en": [
+          "Oldham Coupling Motif",
+          "offset",
+          "Mechanism"
+        ]
+      }
+    },
+    {
+      "id": "PM-000738",
+      "name": "Universal Joint Trace",
+      "ja": "自在継手軌跡",
+      "technology": "canvas2d",
+      "category": "Mechanism",
+      "key": "angle",
+      "label": "軸角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd3a3",
+        "angle": 50
+      },
+      "description": "Stylized Universal Joint Trace particle visualization",
+      "descriptionJa": "自在継手軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "自在継手軌跡",
+          "軸角"
+        ],
+        "en": [
+          "Universal Joint Trace",
+          "angle",
+          "Mechanism"
+        ]
+      }
+    },
+    {
+      "id": "PM-000739",
+      "name": "Pantograph Scaling",
+      "ja": "パンタグラフ拡縮",
+      "technology": "canvas2d",
+      "category": "Mechanism",
+      "key": "ratio",
+      "label": "拡大率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd3a3",
+        "ratio": 50
+      },
+      "description": "Stylized Pantograph Scaling particle visualization",
+      "descriptionJa": "パンタグラフ拡縮の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "パンタグラフ拡縮",
+          "拡大率"
+        ],
+        "en": [
+          "Pantograph Scaling",
+          "ratio",
+          "Mechanism"
+        ]
+      }
+    },
+    {
+      "id": "PM-000740",
+      "name": "Rack Pinion Trace",
+      "ja": "ラックピニオン軌跡",
+      "technology": "canvas2d",
+      "category": "Mechanism",
+      "key": "pitch",
+      "label": "ピッチ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd3a3",
+        "pitch": 50
+      },
+      "description": "Stylized Rack Pinion Trace particle visualization",
+      "descriptionJa": "ラックピニオン軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ラックピニオン軌跡",
+          "ピッチ"
+        ],
+        "en": [
+          "Rack Pinion Trace",
+          "pitch",
+          "Mechanism"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "version": "4.8.1",
+  "effects": [
+    {
+      "id": "PM-000701",
+      "name": "Body Centered Cubic",
+      "ja": "体心立方格子",
+      "technology": "canvas2d",
+      "category": "Crystallography",
+      "key": "spacing",
+      "label": "格子間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d9ff",
+        "spacing": 50
+      },
+      "description": "Stylized Body Centered Cubic particle visualization",
+      "descriptionJa": "体心立方格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "体心立方格子",
+          "格子間隔"
+        ],
+        "en": [
+          "Body Centered Cubic",
+          "spacing",
+          "Crystallography"
+        ]
+      }
+    },
+    {
+      "id": "PM-000702",
+      "name": "Face Centered Cubic",
+      "ja": "面心立方格子",
+      "technology": "canvas2d",
+      "category": "Crystallography",
+      "key": "spacing",
+      "label": "格子間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d9ff",
+        "spacing": 50
+      },
+      "description": "Stylized Face Centered Cubic particle visualization",
+      "descriptionJa": "面心立方格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "面心立方格子",
+          "格子間隔"
+        ],
+        "en": [
+          "Face Centered Cubic",
+          "spacing",
+          "Crystallography"
+        ]
+      }
+    },
+    {
+      "id": "PM-000703",
+      "name": "Hexagonal Close Packing",
+      "ja": "六方最密格子",
+      "technology": "canvas2d",
+      "category": "Crystallography",
+      "key": "spacing",
+      "label": "格子間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d9ff",
+        "spacing": 50
+      },
+      "description": "Stylized Hexagonal Close Packing particle visualization",
+      "descriptionJa": "六方最密格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "六方最密格子",
+          "格子間隔"
+        ],
+        "en": [
+          "Hexagonal Close Packing",
+          "spacing",
+          "Crystallography"
+        ]
+      }
+    },
+    {
+      "id": "PM-000704",
+      "name": "Perovskite Cell",
+      "ja": "ペロブスカイト格子",
+      "technology": "canvas2d",
+      "category": "Crystallography",
+      "key": "spacing",
+      "label": "格子間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d9ff",
+        "spacing": 50
+      },
+      "description": "Stylized Perovskite Cell particle visualization",
+      "descriptionJa": "ペロブスカイト格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ペロブスカイト格子",
+          "格子間隔"
+        ],
+        "en": [
+          "Perovskite Cell",
+          "spacing",
+          "Crystallography"
+        ]
+      }
+    },
+    {
+      "id": "PM-000705",
+      "name": "Rutile Cell Motif",
+      "ja": "ルチル風格子",
+      "technology": "canvas2d",
+      "category": "Crystallography",
+      "key": "distortion",
+      "label": "格子歪み",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d9ff",
+        "distortion": 50
+      },
+      "description": "Stylized Rutile Cell Motif particle visualization",
+      "descriptionJa": "ルチル風格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ルチル風格子",
+          "格子歪み"
+        ],
+        "en": [
+          "Rutile Cell Motif",
+          "distortion",
+          "Crystallography"
+        ]
+      }
+    },
+    {
+      "id": "PM-000706",
+      "name": "Layered Graphite Motif",
+      "ja": "黒鉛風層状格子",
+      "technology": "canvas2d",
+      "category": "Crystallography",
+      "key": "spacing",
+      "label": "層間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d9ff",
+        "spacing": 50
+      },
+      "description": "Stylized Layered Graphite Motif particle visualization",
+      "descriptionJa": "黒鉛風層状格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "黒鉛風層状格子",
+          "層間隔"
+        ],
+        "en": [
+          "Layered Graphite Motif",
+          "spacing",
+          "Crystallography"
+        ]
+      }
+    },
+    {
+      "id": "PM-000707",
+      "name": "Reciprocal Lattice",
+      "ja": "逆格子点",
+      "technology": "canvas2d",
+      "category": "Crystallography",
+      "key": "scale",
+      "label": "逆格子尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d9ff",
+        "scale": 50
+      },
+      "description": "Stylized Reciprocal Lattice particle visualization",
+      "descriptionJa": "逆格子点の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "逆格子点",
+          "逆格子尺度"
+        ],
+        "en": [
+          "Reciprocal Lattice",
+          "scale",
+          "Crystallography"
+        ]
+      }
+    },
+    {
+      "id": "PM-000708",
+      "name": "Crystal Dislocation",
+      "ja": "結晶転位模式図",
+      "technology": "canvas2d",
+      "category": "Crystallography",
+      "key": "strain",
+      "label": "歪み量",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d9ff",
+        "strain": 50
+      },
+      "description": "Stylized Crystal Dislocation particle visualization",
+      "descriptionJa": "結晶転位模式図の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "結晶転位模式図",
+          "歪み量"
+        ],
+        "en": [
+          "Crystal Dislocation",
+          "strain",
+          "Crystallography"
+        ]
+      }
+    },
+    {
+      "id": "PM-000709",
+      "name": "Twin Boundary",
+      "ja": "双晶境界",
+      "technology": "canvas2d",
+      "category": "Crystallography",
+      "key": "angle",
+      "label": "双晶角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d9ff",
+        "angle": 50
+      },
+      "description": "Stylized Twin Boundary particle visualization",
+      "descriptionJa": "双晶境界の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "双晶境界",
+          "双晶角"
+        ],
+        "en": [
+          "Twin Boundary",
+          "angle",
+          "Crystallography"
+        ]
+      }
+    },
+    {
+      "id": "PM-000710",
+      "name": "Crystal Thermal Motion",
+      "ja": "結晶熱振動",
+      "technology": "canvas2d",
+      "category": "Crystallography",
+      "key": "temperature",
+      "label": "温度係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d9ff",
+        "temperature": 50
+      },
+      "description": "Stylized Crystal Thermal Motion particle visualization",
+      "descriptionJa": "結晶熱振動の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "結晶熱振動",
+          "温度係数"
+        ],
+        "en": [
+          "Crystal Thermal Motion",
+          "temperature",
+          "Crystallography"
+        ]
+      }
+    }
+  ]
+}

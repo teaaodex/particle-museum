@@ -1,0 +1,295 @@
+{
+  "version": "4.8.2",
+  "effects": [
+    {
+      "id": "PM-000711",
+      "name": "Fern IFS",
+      "ja": "シダIFS",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "spread",
+      "label": "葉幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6ad",
+        "spread": 50
+      },
+      "description": "Stylized Fern IFS particle visualization",
+      "descriptionJa": "シダIFSの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "シダIFS",
+          "葉幅"
+        ],
+        "en": [
+          "Fern IFS",
+          "spread",
+          "Botanical"
+        ]
+      }
+    },
+    {
+      "id": "PM-000712",
+      "name": "Leaf Vein Fan",
+      "ja": "葉脈扇",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "spread",
+      "label": "葉幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6ad",
+        "spread": 50
+      },
+      "description": "Stylized Leaf Vein Fan particle visualization",
+      "descriptionJa": "葉脈扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "葉脈扇",
+          "葉幅"
+        ],
+        "en": [
+          "Leaf Vein Fan",
+          "spread",
+          "Botanical"
+        ]
+      }
+    },
+    {
+      "id": "PM-000713",
+      "name": "Palm Frond",
+      "ja": "ヤシ葉状粒子",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "bend",
+      "label": "湾曲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6ad",
+        "bend": 50
+      },
+      "description": "Stylized Palm Frond particle visualization",
+      "descriptionJa": "ヤシ葉状粒子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ヤシ葉状粒子",
+          "湾曲"
+        ],
+        "en": [
+          "Palm Frond",
+          "bend",
+          "Botanical"
+        ]
+      }
+    },
+    {
+      "id": "PM-000714",
+      "name": "Pine Cone Scales",
+      "ja": "松かさ鱗片",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "pitch",
+      "label": "配列角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6ad",
+        "pitch": 50
+      },
+      "description": "Stylized Pine Cone Scales particle visualization",
+      "descriptionJa": "松かさ鱗片の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "松かさ鱗片",
+          "配列角"
+        ],
+        "en": [
+          "Pine Cone Scales",
+          "pitch",
+          "Botanical"
+        ]
+      }
+    },
+    {
+      "id": "PM-000715",
+      "name": "Flower Stamen Cloud",
+      "ja": "花蕊粒子群",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "spread",
+      "label": "広がり",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6ad",
+        "spread": 50
+      },
+      "description": "Stylized Flower Stamen Cloud particle visualization",
+      "descriptionJa": "花蕊粒子群の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "花蕊粒子群",
+          "広がり"
+        ],
+        "en": [
+          "Flower Stamen Cloud",
+          "spread",
+          "Botanical"
+        ]
+      }
+    },
+    {
+      "id": "PM-000716",
+      "name": "Leaf Margin Serration",
+      "ja": "鋸歯葉縁",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "teeth",
+      "label": "鋸歯数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6ad",
+        "teeth": 50
+      },
+      "description": "Stylized Leaf Margin Serration particle visualization",
+      "descriptionJa": "鋸歯葉縁の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "鋸歯葉縁",
+          "鋸歯数"
+        ],
+        "en": [
+          "Leaf Margin Serration",
+          "teeth",
+          "Botanical"
+        ]
+      }
+    },
+    {
+      "id": "PM-000717",
+      "name": "Branching Coral Motif",
+      "ja": "珊瑚状分岐",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "angle",
+      "label": "分岐角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6ad",
+        "angle": 50
+      },
+      "description": "Stylized Branching Coral Motif particle visualization",
+      "descriptionJa": "珊瑚状分岐の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "珊瑚状分岐",
+          "分岐角"
+        ],
+        "en": [
+          "Branching Coral Motif",
+          "angle",
+          "Botanical"
+        ]
+      }
+    },
+    {
+      "id": "PM-000718",
+      "name": "Seed Pod Arc",
+      "ja": "種莢弧",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "curvature",
+      "label": "湾曲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6ad",
+        "curvature": 50
+      },
+      "description": "Stylized Seed Pod Arc particle visualization",
+      "descriptionJa": "種莢弧の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "種莢弧",
+          "湾曲"
+        ],
+        "en": [
+          "Seed Pod Arc",
+          "curvature",
+          "Botanical"
+        ]
+      }
+    },
+    {
+      "id": "PM-000719",
+      "name": "Petal Venation",
+      "ja": "花弁葉脈",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "petals",
+      "label": "花弁数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6ad",
+        "petals": 50
+      },
+      "description": "Stylized Petal Venation particle visualization",
+      "descriptionJa": "花弁葉脈の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "花弁葉脈",
+          "花弁数"
+        ],
+        "en": [
+          "Petal Venation",
+          "petals",
+          "Botanical"
+        ]
+      }
+    },
+    {
+      "id": "PM-000720",
+      "name": "Root Hair Fringe",
+      "ja": "根毛フリンジ",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "length",
+      "label": "根毛長",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6ad",
+        "length": 50
+      },
+      "description": "Stylized Root Hair Fringe particle visualization",
+      "descriptionJa": "根毛フリンジの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "根毛フリンジ",
+          "根毛長"
+        ],
+        "en": [
+          "Root Hair Fringe",
+          "length",
+          "Botanical"
+        ]
+      }
+    }
+  ]
+}

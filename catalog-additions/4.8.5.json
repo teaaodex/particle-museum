@@ -1,0 +1,295 @@
+{
+  "version": "4.8.5",
+  "effects": [
+    {
+      "id": "PM-000741",
+      "name": "Parallel Coordinates",
+      "ja": "平行座標粒子",
+      "technology": "canvas2d",
+      "category": "Data Geometry",
+      "key": "axes",
+      "label": "軸数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e1baff",
+        "axes": 50
+      },
+      "description": "Stylized Parallel Coordinates particle visualization",
+      "descriptionJa": "平行座標粒子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "平行座標粒子",
+          "軸数"
+        ],
+        "en": [
+          "Parallel Coordinates",
+          "axes",
+          "Data Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000742",
+      "name": "Radial Coordinates",
+      "ja": "放射座標粒子",
+      "technology": "canvas2d",
+      "category": "Data Geometry",
+      "key": "axes",
+      "label": "軸数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e1baff",
+        "axes": 50
+      },
+      "description": "Stylized Radial Coordinates particle visualization",
+      "descriptionJa": "放射座標粒子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "放射座標粒子",
+          "軸数"
+        ],
+        "en": [
+          "Radial Coordinates",
+          "axes",
+          "Data Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000743",
+      "name": "Scatter Matrix Motif",
+      "ja": "散布行列模様",
+      "technology": "canvas2d",
+      "category": "Data Geometry",
+      "key": "correlation",
+      "label": "相関係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e1baff",
+        "correlation": 50
+      },
+      "description": "Stylized Scatter Matrix Motif particle visualization",
+      "descriptionJa": "散布行列模様の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "散布行列模様",
+          "相関係数"
+        ],
+        "en": [
+          "Scatter Matrix Motif",
+          "correlation",
+          "Data Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000744",
+      "name": "Violin Density",
+      "ja": "バイオリン密度図",
+      "technology": "canvas2d",
+      "category": "Data Geometry",
+      "key": "bandwidth",
+      "label": "帯域幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e1baff",
+        "bandwidth": 50
+      },
+      "description": "Stylized Violin Density particle visualization",
+      "descriptionJa": "バイオリン密度図の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "バイオリン密度図",
+          "帯域幅"
+        ],
+        "en": [
+          "Violin Density",
+          "bandwidth",
+          "Data Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000745",
+      "name": "Quantile Plot",
+      "ja": "分位点プロット",
+      "technology": "canvas2d",
+      "category": "Data Geometry",
+      "key": "shape",
+      "label": "形状係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e1baff",
+        "shape": 50
+      },
+      "description": "Stylized Quantile Plot particle visualization",
+      "descriptionJa": "分位点プロットの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "分位点プロット",
+          "形状係数"
+        ],
+        "en": [
+          "Quantile Plot",
+          "shape",
+          "Data Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000746",
+      "name": "Empirical CDF",
+      "ja": "経験累積分布",
+      "technology": "canvas2d",
+      "category": "Data Geometry",
+      "key": "shape",
+      "label": "形状係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e1baff",
+        "shape": 50
+      },
+      "description": "Stylized Empirical CDF particle visualization",
+      "descriptionJa": "経験累積分布の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "経験累積分布",
+          "形状係数"
+        ],
+        "en": [
+          "Empirical CDF",
+          "shape",
+          "Data Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000747",
+      "name": "Rank Size Curve",
+      "ja": "順位規模曲線",
+      "technology": "canvas2d",
+      "category": "Data Geometry",
+      "key": "exponent",
+      "label": "指数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e1baff",
+        "exponent": 50
+      },
+      "description": "Stylized Rank Size Curve particle visualization",
+      "descriptionJa": "順位規模曲線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "順位規模曲線",
+          "指数"
+        ],
+        "en": [
+          "Rank Size Curve",
+          "exponent",
+          "Data Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000748",
+      "name": "Biplot Projection",
+      "ja": "バイプロット風投影",
+      "technology": "canvas2d",
+      "category": "Data Geometry",
+      "key": "rotation",
+      "label": "回転角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e1baff",
+        "rotation": 50
+      },
+      "description": "Stylized Biplot Projection particle visualization",
+      "descriptionJa": "バイプロット風投影の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "バイプロット風投影",
+          "回転角"
+        ],
+        "en": [
+          "Biplot Projection",
+          "rotation",
+          "Data Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000749",
+      "name": "Density Ridge Plot",
+      "ja": "密度リッジ図",
+      "technology": "canvas2d",
+      "category": "Data Geometry",
+      "key": "bands",
+      "label": "帯数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e1baff",
+        "bands": 50
+      },
+      "description": "Stylized Density Ridge Plot particle visualization",
+      "descriptionJa": "密度リッジ図の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "密度リッジ図",
+          "帯数"
+        ],
+        "en": [
+          "Density Ridge Plot",
+          "bands",
+          "Data Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000750",
+      "name": "Residual Pattern",
+      "ja": "残差パターン",
+      "technology": "canvas2d",
+      "category": "Data Geometry",
+      "key": "variance",
+      "label": "分散係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e1baff",
+        "variance": 50
+      },
+      "description": "Stylized Residual Pattern particle visualization",
+      "descriptionJa": "残差パターンの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "残差パターン",
+          "分散係数"
+        ],
+        "en": [
+          "Residual Pattern",
+          "variance",
+          "Data Geometry"
+        ]
+      }
+    }
+  ]
+}
