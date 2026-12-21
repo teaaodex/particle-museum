@@ -1,0 +1,325 @@
+{
+  "version": "4.6",
+  "effects": [
+    {
+      "id": "PM-000491",
+      "name": "Trojan Swarms",
+      "ja": "トロヤ群小天体",
+      "technology": "canvas2d",
+      "category": "Space",
+      "key": "spread",
+      "label": "群の広がり",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6c9ff",
+        "spread": 50
+      },
+      "description": "Stylized astronomical particle visualization",
+      "descriptionJa": "天体現象を参考にした模式的な粒子表現",
+      "searchTags": {
+        "ja": [
+          "トロヤ群小天体",
+          "群の広がり",
+          "宇宙",
+          "天体"
+        ],
+        "en": [
+          "Trojan Swarms",
+          "spread",
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    {
+      "id": "PM-000492",
+      "name": "Kozai Lidov Cycles",
+      "ja": "古在・リドフ周期",
+      "technology": "canvas2d",
+      "category": "Space",
+      "key": "inclination",
+      "label": "軌道傾斜",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6c9ff",
+        "inclination": 50
+      },
+      "description": "Stylized astronomical particle visualization",
+      "descriptionJa": "天体現象を参考にした模式的な粒子表現",
+      "searchTags": {
+        "ja": [
+          "古在・リドフ周期",
+          "軌道傾斜",
+          "宇宙",
+          "天体"
+        ],
+        "en": [
+          "Kozai Lidov Cycles",
+          "inclination",
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    {
+      "id": "PM-000493",
+      "name": "Mean Motion Resonance",
+      "ja": "平均運動共鳴",
+      "technology": "canvas2d",
+      "category": "Space",
+      "key": "libration",
+      "label": "秤動幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6c9ff",
+        "libration": 50
+      },
+      "description": "Stylized astronomical particle visualization",
+      "descriptionJa": "天体現象を参考にした模式的な粒子表現",
+      "searchTags": {
+        "ja": [
+          "平均運動共鳴",
+          "秤動幅",
+          "宇宙",
+          "天体"
+        ],
+        "en": [
+          "Mean Motion Resonance",
+          "libration",
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    {
+      "id": "PM-000494",
+      "name": "Roche Lobe Stream",
+      "ja": "ロッシュローブ流",
+      "technology": "canvas2d",
+      "category": "Space",
+      "key": "transfer",
+      "label": "流れの湾曲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6c9ff",
+        "transfer": 50
+      },
+      "description": "Stylized astronomical particle visualization",
+      "descriptionJa": "天体現象を参考にした模式的な粒子表現",
+      "searchTags": {
+        "ja": [
+          "ロッシュローブ流",
+          "流れの湾曲",
+          "宇宙",
+          "天体"
+        ],
+        "en": [
+          "Roche Lobe Stream",
+          "transfer",
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    {
+      "id": "PM-000495",
+      "name": "Einstein Ring Lens",
+      "ja": "アインシュタインリング像",
+      "technology": "canvas2d",
+      "category": "Space",
+      "key": "offset",
+      "label": "光源偏位",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6c9ff",
+        "offset": 50
+      },
+      "description": "Stylized astronomical particle visualization",
+      "descriptionJa": "天体現象を参考にした模式的な粒子表現",
+      "searchTags": {
+        "ja": [
+          "アインシュタインリング像",
+          "光源偏位",
+          "宇宙",
+          "天体"
+        ],
+        "en": [
+          "Einstein Ring Lens",
+          "offset",
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    {
+      "id": "PM-000496",
+      "name": "Tidal Tail Pair",
+      "ja": "銀河潮汐尾",
+      "technology": "canvas2d",
+      "category": "Space",
+      "key": "stretch",
+      "label": "尾の伸長",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6c9ff",
+        "stretch": 50
+      },
+      "description": "Stylized astronomical particle visualization",
+      "descriptionJa": "天体現象を参考にした模式的な粒子表現",
+      "searchTags": {
+        "ja": [
+          "銀河潮汐尾",
+          "尾の伸長",
+          "宇宙",
+          "天体"
+        ],
+        "en": [
+          "Tidal Tail Pair",
+          "stretch",
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    {
+      "id": "PM-000497",
+      "name": "Warped Galactic Disk",
+      "ja": "銀河円盤の反り",
+      "technology": "canvas2d",
+      "category": "Space",
+      "key": "warp",
+      "label": "反りの強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6c9ff",
+        "warp": 50
+      },
+      "description": "Stylized astronomical particle visualization",
+      "descriptionJa": "天体現象を参考にした模式的な粒子表現",
+      "searchTags": {
+        "ja": [
+          "銀河円盤の反り",
+          "反りの強度",
+          "宇宙",
+          "天体"
+        ],
+        "en": [
+          "Warped Galactic Disk",
+          "warp",
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    {
+      "id": "PM-000498",
+      "name": "Orbital Phase Mixing",
+      "ja": "軌道位相混合",
+      "technology": "canvas2d",
+      "category": "Space",
+      "key": "shear",
+      "label": "位相分散",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6c9ff",
+        "shear": 50
+      },
+      "description": "Stylized astronomical particle visualization",
+      "descriptionJa": "天体現象を参考にした模式的な粒子表現",
+      "searchTags": {
+        "ja": [
+          "軌道位相混合",
+          "位相分散",
+          "宇宙",
+          "天体"
+        ],
+        "en": [
+          "Orbital Phase Mixing",
+          "shear",
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    {
+      "id": "PM-000499",
+      "name": "Circumbinary Cavity",
+      "ja": "周連星円盤空洞",
+      "technology": "canvas2d",
+      "category": "Space",
+      "key": "cavity",
+      "label": "空洞半径",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6c9ff",
+        "cavity": 50
+      },
+      "description": "Stylized astronomical particle visualization",
+      "descriptionJa": "天体現象を参考にした模式的な粒子表現",
+      "searchTags": {
+        "ja": [
+          "周連星円盤空洞",
+          "空洞半径",
+          "宇宙",
+          "天体"
+        ],
+        "en": [
+          "Circumbinary Cavity",
+          "cavity",
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    {
+      "id": "PM-000500",
+      "name": "Nodal Precession Rings",
+      "ja": "昇交点歳差リング",
+      "technology": "canvas2d",
+      "category": "Space",
+      "key": "precession",
+      "label": "歳差速度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6c9ff",
+        "precession": 50
+      },
+      "description": "Stylized astronomical particle visualization",
+      "descriptionJa": "天体現象を参考にした模式的な粒子表現",
+      "searchTags": {
+        "ja": [
+          "昇交点歳差リング",
+          "歳差速度",
+          "宇宙",
+          "天体"
+        ],
+        "en": [
+          "Nodal Precession Rings",
+          "precession",
+          "space",
+          "astronomy"
+        ]
+      }
+    }
+  ]
+}
