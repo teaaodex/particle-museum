@@ -1,0 +1,155 @@
+{
+  "version": "4.5.8",
+  "effects": [
+    {
+      "id": "PM-000421",
+      "name": "Run and Tumble",
+      "ja": "走化性ラン・タンブル",
+      "key": "tumble",
+      "label": "方向転換頻度",
+      "technology": "canvas2d",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#82d8ef",
+        "tumble": 50
+      }
+    },
+    {
+      "id": "PM-000422",
+      "name": "Active Nematic",
+      "ja": "活性ネマティック",
+      "key": "alignment",
+      "label": "配向強度",
+      "technology": "canvas2d",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#82d8ef",
+        "alignment": 50
+      }
+    },
+    {
+      "id": "PM-000423",
+      "name": "Stochastic Resetting",
+      "ja": "確率的原点復帰",
+      "key": "resetRate",
+      "label": "復帰頻度",
+      "technology": "canvas2d",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#82d8ef",
+        "resetRate": 50
+      }
+    },
+    {
+      "id": "PM-000424",
+      "name": "Levy Flight",
+      "ja": "レヴィ飛行",
+      "key": "exponent",
+      "label": "飛行指数",
+      "technology": "canvas2d",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#82d8ef",
+        "exponent": 50
+      }
+    },
+    {
+      "id": "PM-000425",
+      "name": "Diffusion Limited Aggregation",
+      "ja": "拡散律速凝集",
+      "key": "adhesion",
+      "label": "付着確率",
+      "technology": "canvas2d",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#82d8ef",
+        "adhesion": 50
+      }
+    },
+    {
+      "id": "PM-000426",
+      "name": "Ostwald Ripening",
+      "ja": "オストワルド熟成",
+      "key": "ripening",
+      "label": "熟成速度",
+      "technology": "canvas2d",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#82d8ef",
+        "ripening": 50
+      }
+    },
+    {
+      "id": "PM-000427",
+      "name": "Vicsek Alignment",
+      "ja": "ヴィチェック配向",
+      "key": "noise",
+      "label": "角度ノイズ",
+      "technology": "canvas2d",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#82d8ef",
+        "noise": 50
+      }
+    },
+    {
+      "id": "PM-000428",
+      "name": "Reaction Front Walkers",
+      "ja": "反応前線粒子",
+      "key": "reaction",
+      "label": "反応速度",
+      "technology": "canvas2d",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#82d8ef",
+        "reaction": 50
+      }
+    },
+    {
+      "id": "PM-000429",
+      "name": "Inertial Preferential Clustering",
+      "ja": "慣性粒子偏在",
+      "key": "inertia",
+      "label": "慣性強度",
+      "technology": "canvas2d",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#82d8ef",
+        "inertia": 50
+      }
+    },
+    {
+      "id": "PM-000430",
+      "name": "Persistent Exclusion Walk",
+      "ja": "排他格子歩行",
+      "key": "attempt",
+      "label": "移動試行率",
+      "technology": "canvas2d",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#82d8ef",
+        "attempt": 50
+      }
+    }
+  ]
+}
