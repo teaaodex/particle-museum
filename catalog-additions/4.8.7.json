@@ -1,0 +1,295 @@
+{
+  "version": "4.8.7",
+  "effects": [
+    {
+      "id": "PM-000761",
+      "name": "Legendre Polynomial",
+      "ja": "ルジャンドル多項式",
+      "technology": "canvas2d",
+      "category": "Special Functions",
+      "key": "degree",
+      "label": "次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e5bfff",
+        "degree": 50
+      },
+      "description": "Stylized Legendre Polynomial particle visualization",
+      "descriptionJa": "ルジャンドル多項式の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ルジャンドル多項式",
+          "次数"
+        ],
+        "en": [
+          "Legendre Polynomial",
+          "degree",
+          "Special Functions"
+        ]
+      }
+    },
+    {
+      "id": "PM-000762",
+      "name": "Hermite Function",
+      "ja": "エルミート関数",
+      "technology": "canvas2d",
+      "category": "Special Functions",
+      "key": "degree",
+      "label": "次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e5bfff",
+        "degree": 50
+      },
+      "description": "Stylized Hermite Function particle visualization",
+      "descriptionJa": "エルミート関数の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "エルミート関数",
+          "次数"
+        ],
+        "en": [
+          "Hermite Function",
+          "degree",
+          "Special Functions"
+        ]
+      }
+    },
+    {
+      "id": "PM-000763",
+      "name": "Laguerre Function",
+      "ja": "ラゲール関数",
+      "technology": "canvas2d",
+      "category": "Special Functions",
+      "key": "degree",
+      "label": "次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e5bfff",
+        "degree": 50
+      },
+      "description": "Stylized Laguerre Function particle visualization",
+      "descriptionJa": "ラゲール関数の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ラゲール関数",
+          "次数"
+        ],
+        "en": [
+          "Laguerre Function",
+          "degree",
+          "Special Functions"
+        ]
+      }
+    },
+    {
+      "id": "PM-000764",
+      "name": "Bernstein Basis",
+      "ja": "バーンスタイン基底",
+      "technology": "canvas2d",
+      "category": "Special Functions",
+      "key": "degree",
+      "label": "次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e5bfff",
+        "degree": 50
+      },
+      "description": "Stylized Bernstein Basis particle visualization",
+      "descriptionJa": "バーンスタイン基底の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "バーンスタイン基底",
+          "次数"
+        ],
+        "en": [
+          "Bernstein Basis",
+          "degree",
+          "Special Functions"
+        ]
+      }
+    },
+    {
+      "id": "PM-000765",
+      "name": "Beta Function Curve",
+      "ja": "ベータ関数曲線",
+      "technology": "canvas2d",
+      "category": "Special Functions",
+      "key": "shape",
+      "label": "形状係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e5bfff",
+        "shape": 50
+      },
+      "description": "Stylized Beta Function Curve particle visualization",
+      "descriptionJa": "ベータ関数曲線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ベータ関数曲線",
+          "形状係数"
+        ],
+        "en": [
+          "Beta Function Curve",
+          "shape",
+          "Special Functions"
+        ]
+      }
+    },
+    {
+      "id": "PM-000766",
+      "name": "Error Function Trace",
+      "ja": "誤差関数軌跡",
+      "technology": "canvas2d",
+      "category": "Special Functions",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e5bfff",
+        "scale": 50
+      },
+      "description": "Stylized Error Function Trace particle visualization",
+      "descriptionJa": "誤差関数軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "誤差関数軌跡",
+          "尺度"
+        ],
+        "en": [
+          "Error Function Trace",
+          "scale",
+          "Special Functions"
+        ]
+      }
+    },
+    {
+      "id": "PM-000767",
+      "name": "Fresnel Integral Pair",
+      "ja": "フレネル積分対",
+      "technology": "canvas2d",
+      "category": "Special Functions",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e5bfff",
+        "scale": 50
+      },
+      "description": "Stylized Fresnel Integral Pair particle visualization",
+      "descriptionJa": "フレネル積分対の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "フレネル積分対",
+          "尺度"
+        ],
+        "en": [
+          "Fresnel Integral Pair",
+          "scale",
+          "Special Functions"
+        ]
+      }
+    },
+    {
+      "id": "PM-000768",
+      "name": "Spherical Bessel Trace",
+      "ja": "球ベッセル関数",
+      "technology": "canvas2d",
+      "category": "Special Functions",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e5bfff",
+        "scale": 50
+      },
+      "description": "Stylized Spherical Bessel Trace particle visualization",
+      "descriptionJa": "球ベッセル関数の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "球ベッセル関数",
+          "尺度"
+        ],
+        "en": [
+          "Spherical Bessel Trace",
+          "scale",
+          "Special Functions"
+        ]
+      }
+    },
+    {
+      "id": "PM-000769",
+      "name": "Jacobi Polynomial Motif",
+      "ja": "ヤコビ多項式風",
+      "technology": "canvas2d",
+      "category": "Special Functions",
+      "key": "degree",
+      "label": "次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e5bfff",
+        "degree": 50
+      },
+      "description": "Stylized Jacobi Polynomial Motif particle visualization",
+      "descriptionJa": "ヤコビ多項式風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ヤコビ多項式風",
+          "次数"
+        ],
+        "en": [
+          "Jacobi Polynomial Motif",
+          "degree",
+          "Special Functions"
+        ]
+      }
+    },
+    {
+      "id": "PM-000770",
+      "name": "Clausen Series",
+      "ja": "クラウゼン級数",
+      "technology": "canvas2d",
+      "category": "Special Functions",
+      "key": "terms",
+      "label": "項数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e5bfff",
+        "terms": 50
+      },
+      "description": "Stylized Clausen Series particle visualization",
+      "descriptionJa": "クラウゼン級数の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "クラウゼン級数",
+          "項数"
+        ],
+        "en": [
+          "Clausen Series",
+          "terms",
+          "Special Functions"
+        ]
+      }
+    }
+  ]
+}

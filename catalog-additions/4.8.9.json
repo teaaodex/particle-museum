@@ -1,0 +1,295 @@
+{
+  "version": "4.8.9",
+  "effects": [
+    {
+      "id": "PM-000781",
+      "name": "Ocean Swell",
+      "ja": "海洋うねり",
+      "technology": "canvas2d",
+      "category": "Ocean",
+      "key": "period",
+      "label": "周期係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#91e4df",
+        "period": 50
+      },
+      "description": "Stylized Ocean Swell particle visualization",
+      "descriptionJa": "海洋うねりの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "海洋うねり",
+          "周期係数"
+        ],
+        "en": [
+          "Ocean Swell",
+          "period",
+          "Ocean"
+        ]
+      }
+    },
+    {
+      "id": "PM-000782",
+      "name": "Wave Shoaling Motif",
+      "ja": "浅水変形風",
+      "technology": "canvas2d",
+      "category": "Ocean",
+      "key": "depth",
+      "label": "水深係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#91e4df",
+        "depth": 50
+      },
+      "description": "Stylized Wave Shoaling Motif particle visualization",
+      "descriptionJa": "浅水変形風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "浅水変形風",
+          "水深係数"
+        ],
+        "en": [
+          "Wave Shoaling Motif",
+          "depth",
+          "Ocean"
+        ]
+      }
+    },
+    {
+      "id": "PM-000783",
+      "name": "Tidal Current Reversal",
+      "ja": "潮流反転",
+      "technology": "canvas2d",
+      "category": "Ocean",
+      "key": "strength",
+      "label": "流速係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#91e4df",
+        "strength": 50
+      },
+      "description": "Stylized Tidal Current Reversal particle visualization",
+      "descriptionJa": "潮流反転の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "潮流反転",
+          "流速係数"
+        ],
+        "en": [
+          "Tidal Current Reversal",
+          "strength",
+          "Ocean"
+        ]
+      }
+    },
+    {
+      "id": "PM-000784",
+      "name": "Internal Wave Interface",
+      "ja": "内部波界面",
+      "technology": "canvas2d",
+      "category": "Ocean",
+      "key": "amplitude",
+      "label": "振幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#91e4df",
+        "amplitude": 50
+      },
+      "description": "Stylized Internal Wave Interface particle visualization",
+      "descriptionJa": "内部波界面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "内部波界面",
+          "振幅"
+        ],
+        "en": [
+          "Internal Wave Interface",
+          "amplitude",
+          "Ocean"
+        ]
+      }
+    },
+    {
+      "id": "PM-000785",
+      "name": "Ocean Gyre",
+      "ja": "海洋環流",
+      "technology": "canvas2d",
+      "category": "Ocean",
+      "key": "rotation",
+      "label": "回転係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#91e4df",
+        "rotation": 50
+      },
+      "description": "Stylized Ocean Gyre particle visualization",
+      "descriptionJa": "海洋環流の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "海洋環流",
+          "回転係数"
+        ],
+        "en": [
+          "Ocean Gyre",
+          "rotation",
+          "Ocean"
+        ]
+      }
+    },
+    {
+      "id": "PM-000786",
+      "name": "Upwelling Plume",
+      "ja": "湧昇流プルーム",
+      "technology": "canvas2d",
+      "category": "Ocean",
+      "key": "spread",
+      "label": "拡散幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#91e4df",
+        "spread": 50
+      },
+      "description": "Stylized Upwelling Plume particle visualization",
+      "descriptionJa": "湧昇流プルームの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "湧昇流プルーム",
+          "拡散幅"
+        ],
+        "en": [
+          "Upwelling Plume",
+          "spread",
+          "Ocean"
+        ]
+      }
+    },
+    {
+      "id": "PM-000787",
+      "name": "Langmuir Streaks",
+      "ja": "ラングミュア筋状流",
+      "technology": "canvas2d",
+      "category": "Ocean",
+      "key": "spacing",
+      "label": "筋間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#91e4df",
+        "spacing": 50
+      },
+      "description": "Stylized Langmuir Streaks particle visualization",
+      "descriptionJa": "ラングミュア筋状流の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ラングミュア筋状流",
+          "筋間隔"
+        ],
+        "en": [
+          "Langmuir Streaks",
+          "spacing",
+          "Ocean"
+        ]
+      }
+    },
+    {
+      "id": "PM-000788",
+      "name": "Estuary Mixing",
+      "ja": "河口混合帯",
+      "technology": "canvas2d",
+      "category": "Ocean",
+      "key": "mixing",
+      "label": "混合幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#91e4df",
+        "mixing": 50
+      },
+      "description": "Stylized Estuary Mixing particle visualization",
+      "descriptionJa": "河口混合帯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "河口混合帯",
+          "混合幅"
+        ],
+        "en": [
+          "Estuary Mixing",
+          "mixing",
+          "Ocean"
+        ]
+      }
+    },
+    {
+      "id": "PM-000789",
+      "name": "Coastal Refraction",
+      "ja": "沿岸屈折波",
+      "technology": "canvas2d",
+      "category": "Ocean",
+      "key": "angle",
+      "label": "屈折角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#91e4df",
+        "angle": 50
+      },
+      "description": "Stylized Coastal Refraction particle visualization",
+      "descriptionJa": "沿岸屈折波の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "沿岸屈折波",
+          "屈折角"
+        ],
+        "en": [
+          "Coastal Refraction",
+          "angle",
+          "Ocean"
+        ]
+      }
+    },
+    {
+      "id": "PM-000790",
+      "name": "Surface Foam Lines",
+      "ja": "海面泡筋",
+      "technology": "canvas2d",
+      "category": "Ocean",
+      "key": "density",
+      "label": "筋密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#91e4df",
+        "density": 50
+      },
+      "description": "Stylized Surface Foam Lines particle visualization",
+      "descriptionJa": "海面泡筋の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "海面泡筋",
+          "筋密度"
+        ],
+        "en": [
+          "Surface Foam Lines",
+          "density",
+          "Ocean"
+        ]
+      }
+    }
+  ]
+}

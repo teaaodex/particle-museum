@@ -1,0 +1,295 @@
+{
+  "version": "4.9",
+  "effects": [
+    {
+      "id": "PM-000791",
+      "name": "Tetrahedron Edges",
+      "ja": "正四面体稜線",
+      "technology": "canvas2d",
+      "category": "Polyhedra",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c2ceff",
+        "scale": 50
+      },
+      "description": "Stylized Tetrahedron Edges particle visualization",
+      "descriptionJa": "正四面体稜線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "正四面体稜線",
+          "尺度"
+        ],
+        "en": [
+          "Tetrahedron Edges",
+          "scale",
+          "Polyhedra"
+        ]
+      }
+    },
+    {
+      "id": "PM-000792",
+      "name": "Octahedron Edges",
+      "ja": "正八面体稜線",
+      "technology": "canvas2d",
+      "category": "Polyhedra",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c2ceff",
+        "scale": 50
+      },
+      "description": "Stylized Octahedron Edges particle visualization",
+      "descriptionJa": "正八面体稜線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "正八面体稜線",
+          "尺度"
+        ],
+        "en": [
+          "Octahedron Edges",
+          "scale",
+          "Polyhedra"
+        ]
+      }
+    },
+    {
+      "id": "PM-000793",
+      "name": "Icosahedron Edges",
+      "ja": "正二十面体稜線",
+      "technology": "canvas2d",
+      "category": "Polyhedra",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c2ceff",
+        "scale": 50
+      },
+      "description": "Stylized Icosahedron Edges particle visualization",
+      "descriptionJa": "正二十面体稜線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "正二十面体稜線",
+          "尺度"
+        ],
+        "en": [
+          "Icosahedron Edges",
+          "scale",
+          "Polyhedra"
+        ]
+      }
+    },
+    {
+      "id": "PM-000794",
+      "name": "Dodecahedron Edges",
+      "ja": "正十二面体稜線",
+      "technology": "canvas2d",
+      "category": "Polyhedra",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c2ceff",
+        "scale": 50
+      },
+      "description": "Stylized Dodecahedron Edges particle visualization",
+      "descriptionJa": "正十二面体稜線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "正十二面体稜線",
+          "尺度"
+        ],
+        "en": [
+          "Dodecahedron Edges",
+          "scale",
+          "Polyhedra"
+        ]
+      }
+    },
+    {
+      "id": "PM-000795",
+      "name": "Cuboctahedron Edges",
+      "ja": "立方八面体稜線",
+      "technology": "canvas2d",
+      "category": "Polyhedra",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c2ceff",
+        "scale": 50
+      },
+      "description": "Stylized Cuboctahedron Edges particle visualization",
+      "descriptionJa": "立方八面体稜線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "立方八面体稜線",
+          "尺度"
+        ],
+        "en": [
+          "Cuboctahedron Edges",
+          "scale",
+          "Polyhedra"
+        ]
+      }
+    },
+    {
+      "id": "PM-000796",
+      "name": "Truncated Cube Motif",
+      "ja": "切頂立方体風",
+      "technology": "canvas2d",
+      "category": "Polyhedra",
+      "key": "cut",
+      "label": "切頂率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c2ceff",
+        "cut": 50
+      },
+      "description": "Stylized Truncated Cube Motif particle visualization",
+      "descriptionJa": "切頂立方体風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "切頂立方体風",
+          "切頂率"
+        ],
+        "en": [
+          "Truncated Cube Motif",
+          "cut",
+          "Polyhedra"
+        ]
+      }
+    },
+    {
+      "id": "PM-000797",
+      "name": "Triangular Prism",
+      "ja": "三角柱稜線",
+      "technology": "canvas2d",
+      "category": "Polyhedra",
+      "key": "height",
+      "label": "高さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c2ceff",
+        "height": 50
+      },
+      "description": "Stylized Triangular Prism particle visualization",
+      "descriptionJa": "三角柱稜線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "三角柱稜線",
+          "高さ"
+        ],
+        "en": [
+          "Triangular Prism",
+          "height",
+          "Polyhedra"
+        ]
+      }
+    },
+    {
+      "id": "PM-000798",
+      "name": "Pentagonal Antiprism",
+      "ja": "五角反柱",
+      "technology": "canvas2d",
+      "category": "Polyhedra",
+      "key": "height",
+      "label": "高さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c2ceff",
+        "height": 50
+      },
+      "description": "Stylized Pentagonal Antiprism particle visualization",
+      "descriptionJa": "五角反柱の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "五角反柱",
+          "高さ"
+        ],
+        "en": [
+          "Pentagonal Antiprism",
+          "height",
+          "Polyhedra"
+        ]
+      }
+    },
+    {
+      "id": "PM-000799",
+      "name": "Rhombic Dodecahedron",
+      "ja": "菱形十二面体稜線",
+      "technology": "canvas2d",
+      "category": "Polyhedra",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c2ceff",
+        "scale": 50
+      },
+      "description": "Stylized Rhombic Dodecahedron particle visualization",
+      "descriptionJa": "菱形十二面体稜線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "菱形十二面体稜線",
+          "尺度"
+        ],
+        "en": [
+          "Rhombic Dodecahedron",
+          "scale",
+          "Polyhedra"
+        ]
+      }
+    },
+    {
+      "id": "PM-000800",
+      "name": "Square Pyramid",
+      "ja": "四角錐稜線",
+      "technology": "canvas2d",
+      "category": "Polyhedra",
+      "key": "height",
+      "label": "高さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c2ceff",
+        "height": 50
+      },
+      "description": "Stylized Square Pyramid particle visualization",
+      "descriptionJa": "四角錐稜線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "四角錐稜線",
+          "高さ"
+        ],
+        "en": [
+          "Square Pyramid",
+          "height",
+          "Polyhedra"
+        ]
+      }
+    }
+  ]
+}

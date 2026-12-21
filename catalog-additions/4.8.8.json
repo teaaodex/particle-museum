@@ -1,0 +1,295 @@
+{
+  "version": "4.8.8",
+  "effects": [
+    {
+      "id": "PM-000771",
+      "name": "Complete Graph Chords",
+      "ja": "完全グラフ弦",
+      "technology": "canvas2d",
+      "category": "Network Geometry",
+      "key": "vertices",
+      "label": "頂点数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd0a2",
+        "vertices": 50
+      },
+      "description": "Stylized Complete Graph Chords particle visualization",
+      "descriptionJa": "完全グラフ弦の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "完全グラフ弦",
+          "頂点数"
+        ],
+        "en": [
+          "Complete Graph Chords",
+          "vertices",
+          "Network Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000772",
+      "name": "Bipartite Graph Flow",
+      "ja": "二部グラフ流",
+      "technology": "canvas2d",
+      "category": "Network Geometry",
+      "key": "vertices",
+      "label": "頂点数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd0a2",
+        "vertices": 50
+      },
+      "description": "Stylized Bipartite Graph Flow particle visualization",
+      "descriptionJa": "二部グラフ流の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "二部グラフ流",
+          "頂点数"
+        ],
+        "en": [
+          "Bipartite Graph Flow",
+          "vertices",
+          "Network Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000773",
+      "name": "Hypercube Projection",
+      "ja": "超立方体投影",
+      "technology": "canvas2d",
+      "category": "Network Geometry",
+      "key": "dimension",
+      "label": "次元数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd0a2",
+        "dimension": 50
+      },
+      "description": "Stylized Hypercube Projection particle visualization",
+      "descriptionJa": "超立方体投影の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "超立方体投影",
+          "次元数"
+        ],
+        "en": [
+          "Hypercube Projection",
+          "dimension",
+          "Network Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000774",
+      "name": "Wheel Graph Spokes",
+      "ja": "車輪グラフ",
+      "technology": "canvas2d",
+      "category": "Network Geometry",
+      "key": "vertices",
+      "label": "頂点数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd0a2",
+        "vertices": 50
+      },
+      "description": "Stylized Wheel Graph Spokes particle visualization",
+      "descriptionJa": "車輪グラフの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "車輪グラフ",
+          "頂点数"
+        ],
+        "en": [
+          "Wheel Graph Spokes",
+          "vertices",
+          "Network Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000775",
+      "name": "Ladder Graph",
+      "ja": "梯子グラフ",
+      "technology": "canvas2d",
+      "category": "Network Geometry",
+      "key": "rungs",
+      "label": "段数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd0a2",
+        "rungs": 50
+      },
+      "description": "Stylized Ladder Graph particle visualization",
+      "descriptionJa": "梯子グラフの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "梯子グラフ",
+          "段数"
+        ],
+        "en": [
+          "Ladder Graph",
+          "rungs",
+          "Network Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000776",
+      "name": "Binary Tree Layout",
+      "ja": "二分木配置",
+      "technology": "canvas2d",
+      "category": "Network Geometry",
+      "key": "depth",
+      "label": "深さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd0a2",
+        "depth": 50
+      },
+      "description": "Stylized Binary Tree Layout particle visualization",
+      "descriptionJa": "二分木配置の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "二分木配置",
+          "深さ"
+        ],
+        "en": [
+          "Binary Tree Layout",
+          "depth",
+          "Network Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000777",
+      "name": "Radial Tree Layout",
+      "ja": "放射木配置",
+      "technology": "canvas2d",
+      "category": "Network Geometry",
+      "key": "depth",
+      "label": "深さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd0a2",
+        "depth": 50
+      },
+      "description": "Stylized Radial Tree Layout particle visualization",
+      "descriptionJa": "放射木配置の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "放射木配置",
+          "深さ"
+        ],
+        "en": [
+          "Radial Tree Layout",
+          "depth",
+          "Network Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000778",
+      "name": "Chord Diagram",
+      "ja": "弦ダイアグラム",
+      "technology": "canvas2d",
+      "category": "Network Geometry",
+      "key": "groups",
+      "label": "群数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd0a2",
+        "groups": 50
+      },
+      "description": "Stylized Chord Diagram particle visualization",
+      "descriptionJa": "弦ダイアグラムの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "弦ダイアグラム",
+          "群数"
+        ],
+        "en": [
+          "Chord Diagram",
+          "groups",
+          "Network Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000779",
+      "name": "Triangular Graph Mesh",
+      "ja": "三角グラフ網",
+      "technology": "canvas2d",
+      "category": "Network Geometry",
+      "key": "density",
+      "label": "網密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd0a2",
+        "density": 50
+      },
+      "description": "Stylized Triangular Graph Mesh particle visualization",
+      "descriptionJa": "三角グラフ網の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "三角グラフ網",
+          "網密度"
+        ],
+        "en": [
+          "Triangular Graph Mesh",
+          "density",
+          "Network Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000780",
+      "name": "Circular Arc Network",
+      "ja": "円弧ネットワーク",
+      "technology": "canvas2d",
+      "category": "Network Geometry",
+      "key": "curvature",
+      "label": "曲率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd0a2",
+        "curvature": 50
+      },
+      "description": "Stylized Circular Arc Network particle visualization",
+      "descriptionJa": "円弧ネットワークの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "円弧ネットワーク",
+          "曲率"
+        ],
+        "en": [
+          "Circular Arc Network",
+          "curvature",
+          "Network Geometry"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "version": "4.8.6",
+  "effects": [
+    {
+      "id": "PM-000751",
+      "name": "Circular Membrane Modes",
+      "ja": "円形膜振動",
+      "technology": "canvas2d",
+      "category": "Acoustics",
+      "key": "mode",
+      "label": "振動次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b4e2ff",
+        "mode": 50
+      },
+      "description": "Stylized Circular Membrane Modes particle visualization",
+      "descriptionJa": "円形膜振動の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "円形膜振動",
+          "振動次数"
+        ],
+        "en": [
+          "Circular Membrane Modes",
+          "mode",
+          "Acoustics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000752",
+      "name": "Rectangular Membrane",
+      "ja": "矩形膜振動",
+      "technology": "canvas2d",
+      "category": "Acoustics",
+      "key": "mode",
+      "label": "振動次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b4e2ff",
+        "mode": 50
+      },
+      "description": "Stylized Rectangular Membrane particle visualization",
+      "descriptionJa": "矩形膜振動の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "矩形膜振動",
+          "振動次数"
+        ],
+        "en": [
+          "Rectangular Membrane",
+          "mode",
+          "Acoustics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000753",
+      "name": "Acoustic Dipole Pattern",
+      "ja": "音響双極指向性",
+      "technology": "canvas2d",
+      "category": "Acoustics",
+      "key": "phase",
+      "label": "位相差",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b4e2ff",
+        "phase": 50
+      },
+      "description": "Stylized Acoustic Dipole Pattern particle visualization",
+      "descriptionJa": "音響双極指向性の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "音響双極指向性",
+          "位相差"
+        ],
+        "en": [
+          "Acoustic Dipole Pattern",
+          "phase",
+          "Acoustics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000754",
+      "name": "Acoustic Array Lobes",
+      "ja": "音響配列ローブ",
+      "technology": "canvas2d",
+      "category": "Acoustics",
+      "key": "spacing",
+      "label": "素子間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b4e2ff",
+        "spacing": 50
+      },
+      "description": "Stylized Acoustic Array Lobes particle visualization",
+      "descriptionJa": "音響配列ローブの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "音響配列ローブ",
+          "素子間隔"
+        ],
+        "en": [
+          "Acoustic Array Lobes",
+          "spacing",
+          "Acoustics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000755",
+      "name": "Helmholtz Resonance Motif",
+      "ja": "ヘルムホルツ共鳴風",
+      "technology": "canvas2d",
+      "category": "Acoustics",
+      "key": "frequency",
+      "label": "共鳴周波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b4e2ff",
+        "frequency": 50
+      },
+      "description": "Stylized Helmholtz Resonance Motif particle visualization",
+      "descriptionJa": "ヘルムホルツ共鳴風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ヘルムホルツ共鳴風",
+          "共鳴周波数"
+        ],
+        "en": [
+          "Helmholtz Resonance Motif",
+          "frequency",
+          "Acoustics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000756",
+      "name": "Acoustic Echo Train",
+      "ja": "音響反響列",
+      "technology": "canvas2d",
+      "category": "Acoustics",
+      "key": "delay",
+      "label": "反響遅延",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b4e2ff",
+        "delay": 50
+      },
+      "description": "Stylized Acoustic Echo Train particle visualization",
+      "descriptionJa": "音響反響列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "音響反響列",
+          "反響遅延"
+        ],
+        "en": [
+          "Acoustic Echo Train",
+          "delay",
+          "Acoustics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000757",
+      "name": "Doppler Wave Rings",
+      "ja": "ドップラー波環",
+      "technology": "canvas2d",
+      "category": "Acoustics",
+      "key": "velocity",
+      "label": "移動速度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b4e2ff",
+        "velocity": 50
+      },
+      "description": "Stylized Doppler Wave Rings particle visualization",
+      "descriptionJa": "ドップラー波環の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ドップラー波環",
+          "移動速度"
+        ],
+        "en": [
+          "Doppler Wave Rings",
+          "velocity",
+          "Acoustics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000758",
+      "name": "Acoustic Diffraction Fan",
+      "ja": "音響回折扇",
+      "technology": "canvas2d",
+      "category": "Acoustics",
+      "key": "aperture",
+      "label": "開口幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b4e2ff",
+        "aperture": 50
+      },
+      "description": "Stylized Acoustic Diffraction Fan particle visualization",
+      "descriptionJa": "音響回折扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "音響回折扇",
+          "開口幅"
+        ],
+        "en": [
+          "Acoustic Diffraction Fan",
+          "aperture",
+          "Acoustics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000759",
+      "name": "Harmonic String Nodes",
+      "ja": "弦の高調波節",
+      "technology": "canvas2d",
+      "category": "Acoustics",
+      "key": "harmonic",
+      "label": "高調波次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b4e2ff",
+        "harmonic": 50
+      },
+      "description": "Stylized Harmonic String Nodes particle visualization",
+      "descriptionJa": "弦の高調波節の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "弦の高調波節",
+          "高調波次数"
+        ],
+        "en": [
+          "Harmonic String Nodes",
+          "harmonic",
+          "Acoustics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000760",
+      "name": "Acoustic Phase Array",
+      "ja": "音響位相配列",
+      "technology": "canvas2d",
+      "category": "Acoustics",
+      "key": "phase",
+      "label": "位相勾配",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b4e2ff",
+        "phase": 50
+      },
+      "description": "Stylized Acoustic Phase Array particle visualization",
+      "descriptionJa": "音響位相配列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "音響位相配列",
+          "位相勾配"
+        ],
+        "en": [
+          "Acoustic Phase Array",
+          "phase",
+          "Acoustics"
+        ]
+      }
+    }
+  ]
+}
