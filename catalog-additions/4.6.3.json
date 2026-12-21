@@ -1,0 +1,305 @@
+{
+  "version": "4.6.3",
+  "effects": [
+    {
+      "id": "PM-000521",
+      "name": "Brian's Brain",
+      "ja": "ブライアンの脳",
+      "technology": "canvas2d",
+      "category": "Automata",
+      "key": "density",
+      "label": "初期発火密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ae4bd",
+        "density": 50
+      },
+      "description": "Discrete cellular rule particle patterns",
+      "descriptionJa": "離散セル遷移規則による粒子模様",
+      "searchTags": {
+        "ja": [
+          "ブライアンの脳",
+          "初期発火密度",
+          "セルオートマトン"
+        ],
+        "en": [
+          "Brian's Brain",
+          "density",
+          "cellular automata"
+        ]
+      }
+    },
+    {
+      "id": "PM-000522",
+      "name": "Wireworld",
+      "ja": "ワイヤーワールド",
+      "technology": "canvas2d",
+      "category": "Automata",
+      "key": "density",
+      "label": "導線密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ae4bd",
+        "density": 50
+      },
+      "description": "Discrete cellular rule particle patterns",
+      "descriptionJa": "離散セル遷移規則による粒子模様",
+      "searchTags": {
+        "ja": [
+          "ワイヤーワールド",
+          "導線密度",
+          "セルオートマトン"
+        ],
+        "en": [
+          "Wireworld",
+          "density",
+          "cellular automata"
+        ]
+      }
+    },
+    {
+      "id": "PM-000523",
+      "name": "HighLife",
+      "ja": "ハイライフ",
+      "technology": "canvas2d",
+      "category": "Automata",
+      "key": "density",
+      "label": "初期生存密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ae4bd",
+        "density": 50
+      },
+      "description": "Discrete cellular rule particle patterns",
+      "descriptionJa": "離散セル遷移規則による粒子模様",
+      "searchTags": {
+        "ja": [
+          "ハイライフ",
+          "初期生存密度",
+          "セルオートマトン"
+        ],
+        "en": [
+          "HighLife",
+          "density",
+          "cellular automata"
+        ]
+      }
+    },
+    {
+      "id": "PM-000524",
+      "name": "Seeds Automaton",
+      "ja": "シーズオートマトン",
+      "technology": "canvas2d",
+      "category": "Automata",
+      "key": "density",
+      "label": "初期種子密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ae4bd",
+        "density": 50
+      },
+      "description": "Discrete cellular rule particle patterns",
+      "descriptionJa": "離散セル遷移規則による粒子模様",
+      "searchTags": {
+        "ja": [
+          "シーズオートマトン",
+          "初期種子密度",
+          "セルオートマトン"
+        ],
+        "en": [
+          "Seeds Automaton",
+          "density",
+          "cellular automata"
+        ]
+      }
+    },
+    {
+      "id": "PM-000525",
+      "name": "Day and Night",
+      "ja": "昼と夜オートマトン",
+      "technology": "canvas2d",
+      "category": "Automata",
+      "key": "density",
+      "label": "初期占有率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ae4bd",
+        "density": 50
+      },
+      "description": "Discrete cellular rule particle patterns",
+      "descriptionJa": "離散セル遷移規則による粒子模様",
+      "searchTags": {
+        "ja": [
+          "昼と夜オートマトン",
+          "初期占有率",
+          "セルオートマトン"
+        ],
+        "en": [
+          "Day and Night",
+          "density",
+          "cellular automata"
+        ]
+      }
+    },
+    {
+      "id": "PM-000526",
+      "name": "Cyclic Automaton",
+      "ja": "循環セルオートマトン",
+      "technology": "canvas2d",
+      "category": "Automata",
+      "key": "threshold",
+      "label": "遷移閾値",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ae4bd",
+        "threshold": 50
+      },
+      "description": "Discrete cellular rule particle patterns",
+      "descriptionJa": "離散セル遷移規則による粒子模様",
+      "searchTags": {
+        "ja": [
+          "循環セルオートマトン",
+          "遷移閾値",
+          "セルオートマトン"
+        ],
+        "en": [
+          "Cyclic Automaton",
+          "threshold",
+          "cellular automata"
+        ]
+      }
+    },
+    {
+      "id": "PM-000527",
+      "name": "Greenberg Hastings",
+      "ja": "グリーンバーグ・ヘイスティングス",
+      "technology": "canvas2d",
+      "category": "Automata",
+      "key": "threshold",
+      "label": "興奮閾値",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ae4bd",
+        "threshold": 50
+      },
+      "description": "Discrete cellular rule particle patterns",
+      "descriptionJa": "離散セル遷移規則による粒子模様",
+      "searchTags": {
+        "ja": [
+          "グリーンバーグ・ヘイスティングス",
+          "興奮閾値",
+          "セルオートマトン"
+        ],
+        "en": [
+          "Greenberg Hastings",
+          "threshold",
+          "cellular automata"
+        ]
+      }
+    },
+    {
+      "id": "PM-000528",
+      "name": "Majority Vote",
+      "ja": "多数決セル",
+      "technology": "canvas2d",
+      "category": "Automata",
+      "key": "threshold",
+      "label": "多数決閾値",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ae4bd",
+        "threshold": 50
+      },
+      "description": "Discrete cellular rule particle patterns",
+      "descriptionJa": "離散セル遷移規則による粒子模様",
+      "searchTags": {
+        "ja": [
+          "多数決セル",
+          "多数決閾値",
+          "セルオートマトン"
+        ],
+        "en": [
+          "Majority Vote",
+          "threshold",
+          "cellular automata"
+        ]
+      }
+    },
+    {
+      "id": "PM-000529",
+      "name": "Generations Star Wars",
+      "ja": "世代型星状パターン",
+      "technology": "canvas2d",
+      "category": "Automata",
+      "key": "density",
+      "label": "初期発火密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ae4bd",
+        "density": 50
+      },
+      "description": "Discrete cellular rule particle patterns",
+      "descriptionJa": "離散セル遷移規則による粒子模様",
+      "searchTags": {
+        "ja": [
+          "世代型星状パターン",
+          "初期発火密度",
+          "セルオートマトン"
+        ],
+        "en": [
+          "Generations Star Wars",
+          "density",
+          "cellular automata"
+        ]
+      }
+    },
+    {
+      "id": "PM-000530",
+      "name": "Fredkin Parity",
+      "ja": "フレドキン偶奇セル",
+      "technology": "canvas2d",
+      "category": "Automata",
+      "key": "density",
+      "label": "初期占有率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ae4bd",
+        "density": 50
+      },
+      "description": "Discrete cellular rule particle patterns",
+      "descriptionJa": "離散セル遷移規則による粒子模様",
+      "searchTags": {
+        "ja": [
+          "フレドキン偶奇セル",
+          "初期占有率",
+          "セルオートマトン"
+        ],
+        "en": [
+          "Fredkin Parity",
+          "density",
+          "cellular automata"
+        ]
+      }
+    }
+  ]
+}
