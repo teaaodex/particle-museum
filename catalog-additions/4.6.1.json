@@ -1,0 +1,325 @@
+{
+  "version": "4.6.1",
+  "effects": [
+    {
+      "id": "PM-000501",
+      "name": "Small World Walk",
+      "ja": "スモールワールド歩行",
+      "technology": "canvas2d",
+      "category": "Network",
+      "key": "rewire",
+      "label": "再配線確率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ce8ce",
+        "rewire": 50
+      },
+      "description": "Graph particle transport and propagation",
+      "descriptionJa": "グラフ上の粒子輸送・伝播の模式表現",
+      "searchTags": {
+        "ja": [
+          "スモールワールド歩行",
+          "再配線確率",
+          "グラフ",
+          "ネットワーク"
+        ],
+        "en": [
+          "Small World Walk",
+          "rewire",
+          "graph",
+          "network"
+        ]
+      }
+    },
+    {
+      "id": "PM-000502",
+      "name": "Preferential Attachment",
+      "ja": "優先的選択ネットワーク",
+      "technology": "canvas2d",
+      "category": "Network",
+      "key": "bias",
+      "label": "選択偏り",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ce8ce",
+        "bias": 50
+      },
+      "description": "Graph particle transport and propagation",
+      "descriptionJa": "グラフ上の粒子輸送・伝播の模式表現",
+      "searchTags": {
+        "ja": [
+          "優先的選択ネットワーク",
+          "選択偏り",
+          "グラフ",
+          "ネットワーク"
+        ],
+        "en": [
+          "Preferential Attachment",
+          "bias",
+          "graph",
+          "network"
+        ]
+      }
+    },
+    {
+      "id": "PM-000503",
+      "name": "Random Geometric Percolation",
+      "ja": "幾何学的パーコレーション",
+      "technology": "canvas2d",
+      "category": "Network",
+      "key": "radius",
+      "label": "接続半径",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ce8ce",
+        "radius": 50
+      },
+      "description": "Graph particle transport and propagation",
+      "descriptionJa": "グラフ上の粒子輸送・伝播の模式表現",
+      "searchTags": {
+        "ja": [
+          "幾何学的パーコレーション",
+          "接続半径",
+          "グラフ",
+          "ネットワーク"
+        ],
+        "en": [
+          "Random Geometric Percolation",
+          "radius",
+          "graph",
+          "network"
+        ]
+      }
+    },
+    {
+      "id": "PM-000504",
+      "name": "Graph Heat Diffusion",
+      "ja": "グラフ熱拡散",
+      "technology": "canvas2d",
+      "category": "Network",
+      "key": "diffusion",
+      "label": "拡散速度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ce8ce",
+        "diffusion": 50
+      },
+      "description": "Graph particle transport and propagation",
+      "descriptionJa": "グラフ上の粒子輸送・伝播の模式表現",
+      "searchTags": {
+        "ja": [
+          "グラフ熱拡散",
+          "拡散速度",
+          "グラフ",
+          "ネットワーク"
+        ],
+        "en": [
+          "Graph Heat Diffusion",
+          "diffusion",
+          "graph",
+          "network"
+        ]
+      }
+    },
+    {
+      "id": "PM-000505",
+      "name": "Community Bridge Flow",
+      "ja": "コミュニティ間橋渡し",
+      "technology": "canvas2d",
+      "category": "Network",
+      "key": "bridge",
+      "label": "橋渡し密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ce8ce",
+        "bridge": 50
+      },
+      "description": "Graph particle transport and propagation",
+      "descriptionJa": "グラフ上の粒子輸送・伝播の模式表現",
+      "searchTags": {
+        "ja": [
+          "コミュニティ間橋渡し",
+          "橋渡し密度",
+          "グラフ",
+          "ネットワーク"
+        ],
+        "en": [
+          "Community Bridge Flow",
+          "bridge",
+          "graph",
+          "network"
+        ]
+      }
+    },
+    {
+      "id": "PM-000506",
+      "name": "Directed Cycle Transport",
+      "ja": "有向閉路輸送",
+      "technology": "canvas2d",
+      "category": "Network",
+      "key": "branching",
+      "label": "分岐確率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ce8ce",
+        "branching": 50
+      },
+      "description": "Graph particle transport and propagation",
+      "descriptionJa": "グラフ上の粒子輸送・伝播の模式表現",
+      "searchTags": {
+        "ja": [
+          "有向閉路輸送",
+          "分岐確率",
+          "グラフ",
+          "ネットワーク"
+        ],
+        "en": [
+          "Directed Cycle Transport",
+          "branching",
+          "graph",
+          "network"
+        ]
+      }
+    },
+    {
+      "id": "PM-000507",
+      "name": "Graph Wavefront",
+      "ja": "グラフ波面伝播",
+      "technology": "canvas2d",
+      "category": "Network",
+      "key": "reach",
+      "label": "伝播速度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ce8ce",
+        "reach": 50
+      },
+      "description": "Graph particle transport and propagation",
+      "descriptionJa": "グラフ上の粒子輸送・伝播の模式表現",
+      "searchTags": {
+        "ja": [
+          "グラフ波面伝播",
+          "伝播速度",
+          "グラフ",
+          "ネットワーク"
+        ],
+        "en": [
+          "Graph Wavefront",
+          "reach",
+          "graph",
+          "network"
+        ]
+      }
+    },
+    {
+      "id": "PM-000508",
+      "name": "Random Spanning Tree Walk",
+      "ja": "ランダム全域木歩行",
+      "technology": "canvas2d",
+      "category": "Network",
+      "key": "branch",
+      "label": "枝分かれ偏り",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ce8ce",
+        "branch": 50
+      },
+      "description": "Graph particle transport and propagation",
+      "descriptionJa": "グラフ上の粒子輸送・伝播の模式表現",
+      "searchTags": {
+        "ja": [
+          "ランダム全域木歩行",
+          "枝分かれ偏り",
+          "グラフ",
+          "ネットワーク"
+        ],
+        "en": [
+          "Random Spanning Tree Walk",
+          "branch",
+          "graph",
+          "network"
+        ]
+      }
+    },
+    {
+      "id": "PM-000509",
+      "name": "Multiplex Layer Transfer",
+      "ja": "多層ネットワーク転送",
+      "technology": "canvas2d",
+      "category": "Network",
+      "key": "coupling",
+      "label": "層間結合",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ce8ce",
+        "coupling": 50
+      },
+      "description": "Graph particle transport and propagation",
+      "descriptionJa": "グラフ上の粒子輸送・伝播の模式表現",
+      "searchTags": {
+        "ja": [
+          "多層ネットワーク転送",
+          "層間結合",
+          "グラフ",
+          "ネットワーク"
+        ],
+        "en": [
+          "Multiplex Layer Transfer",
+          "coupling",
+          "graph",
+          "network"
+        ]
+      }
+    },
+    {
+      "id": "PM-000510",
+      "name": "Graph Consensus",
+      "ja": "グラフ合意形成",
+      "technology": "canvas2d",
+      "category": "Network",
+      "key": "agreement",
+      "label": "合意速度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ce8ce",
+        "agreement": 50
+      },
+      "description": "Graph particle transport and propagation",
+      "descriptionJa": "グラフ上の粒子輸送・伝播の模式表現",
+      "searchTags": {
+        "ja": [
+          "グラフ合意形成",
+          "合意速度",
+          "グラフ",
+          "ネットワーク"
+        ],
+        "en": [
+          "Graph Consensus",
+          "agreement",
+          "graph",
+          "network"
+        ]
+      }
+    }
+  ]
+}
