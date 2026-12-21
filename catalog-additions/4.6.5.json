@@ -1,0 +1,325 @@
+{
+  "version": "4.6.5",
+  "effects": [
+    {
+      "id": "PM-000541",
+      "name": "Maxwell Speed Cloud",
+      "ja": "マクスウェル速度分布",
+      "technology": "canvas2d",
+      "category": "Statistics",
+      "key": "temperature",
+      "label": "温度係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e9c3ff",
+        "temperature": 50
+      },
+      "description": "Statistical particle visualization",
+      "descriptionJa": "統計モデルの粒子可視化",
+      "searchTags": {
+        "ja": [
+          "マクスウェル速度分布",
+          "温度係数",
+          "確率",
+          "統計"
+        ],
+        "en": [
+          "Maxwell Speed Cloud",
+          "temperature",
+          "probability",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000542",
+      "name": "Boltzmann Energy Cloud",
+      "ja": "ボルツマンエネルギー分布",
+      "technology": "canvas2d",
+      "category": "Statistics",
+      "key": "temperature",
+      "label": "温度係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e9c3ff",
+        "temperature": 50
+      },
+      "description": "Statistical particle visualization",
+      "descriptionJa": "統計モデルの粒子可視化",
+      "searchTags": {
+        "ja": [
+          "ボルツマンエネルギー分布",
+          "温度係数",
+          "確率",
+          "統計"
+        ],
+        "en": [
+          "Boltzmann Energy Cloud",
+          "temperature",
+          "probability",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000543",
+      "name": "Poisson Arrival Field",
+      "ja": "ポアソン到着分布",
+      "technology": "canvas2d",
+      "category": "Statistics",
+      "key": "lambda",
+      "label": "平均到着数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e9c3ff",
+        "lambda": 50
+      },
+      "description": "Statistical particle visualization",
+      "descriptionJa": "統計モデルの粒子可視化",
+      "searchTags": {
+        "ja": [
+          "ポアソン到着分布",
+          "平均到着数",
+          "確率",
+          "統計"
+        ],
+        "en": [
+          "Poisson Arrival Field",
+          "lambda",
+          "probability",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000544",
+      "name": "Beta Distribution",
+      "ja": "ベータ分布",
+      "technology": "canvas2d",
+      "category": "Statistics",
+      "key": "shape",
+      "label": "形状係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e9c3ff",
+        "shape": 50
+      },
+      "description": "Statistical particle visualization",
+      "descriptionJa": "統計モデルの粒子可視化",
+      "searchTags": {
+        "ja": [
+          "ベータ分布",
+          "形状係数",
+          "確率",
+          "統計"
+        ],
+        "en": [
+          "Beta Distribution",
+          "shape",
+          "probability",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000545",
+      "name": "Gamma Distribution",
+      "ja": "ガンマ分布",
+      "technology": "canvas2d",
+      "category": "Statistics",
+      "key": "shape",
+      "label": "形状係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e9c3ff",
+        "shape": 50
+      },
+      "description": "Statistical particle visualization",
+      "descriptionJa": "統計モデルの粒子可視化",
+      "searchTags": {
+        "ja": [
+          "ガンマ分布",
+          "形状係数",
+          "確率",
+          "統計"
+        ],
+        "en": [
+          "Gamma Distribution",
+          "shape",
+          "probability",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000546",
+      "name": "Student T Cloud",
+      "ja": "スチューデントt分布",
+      "technology": "canvas2d",
+      "category": "Statistics",
+      "key": "degrees",
+      "label": "自由度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e9c3ff",
+        "degrees": 50
+      },
+      "description": "Statistical particle visualization",
+      "descriptionJa": "統計モデルの粒子可視化",
+      "searchTags": {
+        "ja": [
+          "スチューデントt分布",
+          "自由度",
+          "確率",
+          "統計"
+        ],
+        "en": [
+          "Student T Cloud",
+          "degrees",
+          "probability",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000547",
+      "name": "Bivariate Gaussian",
+      "ja": "二変量正規分布",
+      "technology": "canvas2d",
+      "category": "Statistics",
+      "key": "correlation",
+      "label": "相関係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e9c3ff",
+        "correlation": 50
+      },
+      "description": "Statistical particle visualization",
+      "descriptionJa": "統計モデルの粒子可視化",
+      "searchTags": {
+        "ja": [
+          "二変量正規分布",
+          "相関係数",
+          "確率",
+          "統計"
+        ],
+        "en": [
+          "Bivariate Gaussian",
+          "correlation",
+          "probability",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000548",
+      "name": "Von Mises Ring",
+      "ja": "フォン・ミーゼス環",
+      "technology": "canvas2d",
+      "category": "Statistics",
+      "key": "concentration",
+      "label": "集中度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e9c3ff",
+        "concentration": 50
+      },
+      "description": "Statistical particle visualization",
+      "descriptionJa": "統計モデルの粒子可視化",
+      "searchTags": {
+        "ja": [
+          "フォン・ミーゼス環",
+          "集中度",
+          "確率",
+          "統計"
+        ],
+        "en": [
+          "Von Mises Ring",
+          "concentration",
+          "probability",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000549",
+      "name": "Dirichlet Simplex",
+      "ja": "ディリクレ単体分布",
+      "technology": "canvas2d",
+      "category": "Statistics",
+      "key": "concentration",
+      "label": "集中度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e9c3ff",
+        "concentration": 50
+      },
+      "description": "Statistical particle visualization",
+      "descriptionJa": "統計モデルの粒子可視化",
+      "searchTags": {
+        "ja": [
+          "ディリクレ単体分布",
+          "集中度",
+          "確率",
+          "統計"
+        ],
+        "en": [
+          "Dirichlet Simplex",
+          "concentration",
+          "probability",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000550",
+      "name": "Ising Spin Domains",
+      "ja": "イジングスピン領域",
+      "technology": "canvas2d",
+      "category": "Statistics",
+      "key": "temperature",
+      "label": "温度係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e9c3ff",
+        "temperature": 50
+      },
+      "description": "Statistical particle visualization",
+      "descriptionJa": "統計モデルの粒子可視化",
+      "searchTags": {
+        "ja": [
+          "イジングスピン領域",
+          "温度係数",
+          "確率",
+          "統計"
+        ],
+        "en": [
+          "Ising Spin Domains",
+          "temperature",
+          "probability",
+          "statistics"
+        ]
+      }
+    }
+  ]
+}
