@@ -1,0 +1,325 @@
+{
+  "version": "4.5.9",
+  "effects": [
+    {
+      "id": "PM-000431",
+      "name": "Apical Dominance",
+      "ja": "頂芽優勢",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "dominance",
+      "label": "頂芽優勢度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ed9b0",
+        "dominance": 50
+      },
+      "description": "Stylized biological process visualization",
+      "descriptionJa": "生物過程を模式的に表現したアニメーション",
+      "searchTags": {
+        "ja": [
+          "頂芽優勢",
+          "頂芽優勢度",
+          "生物",
+          "粒子"
+        ],
+        "en": [
+          "Apical Dominance",
+          "dominance",
+          "biology",
+          "particles"
+        ]
+      }
+    },
+    {
+      "id": "PM-000432",
+      "name": "Root Gravitropism",
+      "ja": "根の重力屈性",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "gravity",
+      "label": "重力応答",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ed9b0",
+        "gravity": 50
+      },
+      "description": "Stylized biological process visualization",
+      "descriptionJa": "生物過程を模式的に表現したアニメーション",
+      "searchTags": {
+        "ja": [
+          "根の重力屈性",
+          "重力応答",
+          "生物",
+          "粒子"
+        ],
+        "en": [
+          "Root Gravitropism",
+          "gravity",
+          "biology",
+          "particles"
+        ]
+      }
+    },
+    {
+      "id": "PM-000433",
+      "name": "Stomatal Rhythm",
+      "ja": "気孔開閉リズム",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "aperture",
+      "label": "開口幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ed9b0",
+        "aperture": 50
+      },
+      "description": "Stylized biological process visualization",
+      "descriptionJa": "生物過程を模式的に表現したアニメーション",
+      "searchTags": {
+        "ja": [
+          "気孔開閉リズム",
+          "開口幅",
+          "生物",
+          "粒子"
+        ],
+        "en": [
+          "Stomatal Rhythm",
+          "aperture",
+          "biology",
+          "particles"
+        ]
+      }
+    },
+    {
+      "id": "PM-000434",
+      "name": "Auxin Canalization",
+      "ja": "オーキシン輸送路",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "canal",
+      "label": "輸送集中度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ed9b0",
+        "canal": 50
+      },
+      "description": "Stylized biological process visualization",
+      "descriptionJa": "生物過程を模式的に表現したアニメーション",
+      "searchTags": {
+        "ja": [
+          "オーキシン輸送路",
+          "輸送集中度",
+          "生物",
+          "粒子"
+        ],
+        "en": [
+          "Auxin Canalization",
+          "canal",
+          "biology",
+          "particles"
+        ]
+      }
+    },
+    {
+      "id": "PM-000435",
+      "name": "Moss Cushion Expansion",
+      "ja": "苔クッション拡張",
+      "technology": "canvas2d",
+      "category": "Botanical",
+      "key": "spread",
+      "label": "拡張速度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ed9b0",
+        "spread": 50
+      },
+      "description": "Stylized biological process visualization",
+      "descriptionJa": "生物過程を模式的に表現したアニメーション",
+      "searchTags": {
+        "ja": [
+          "苔クッション拡張",
+          "拡張速度",
+          "生物",
+          "粒子"
+        ],
+        "en": [
+          "Moss Cushion Expansion",
+          "spread",
+          "biology",
+          "particles"
+        ]
+      }
+    },
+    {
+      "id": "PM-000436",
+      "name": "Hyphal Tip Splitting",
+      "ja": "菌糸先端分岐",
+      "technology": "canvas2d",
+      "category": "Organic",
+      "key": "split",
+      "label": "分岐角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ed9b0",
+        "split": 50
+      },
+      "description": "Stylized biological process visualization",
+      "descriptionJa": "生物過程を模式的に表現したアニメーション",
+      "searchTags": {
+        "ja": [
+          "菌糸先端分岐",
+          "分岐角",
+          "生物",
+          "粒子"
+        ],
+        "en": [
+          "Hyphal Tip Splitting",
+          "split",
+          "biology",
+          "particles"
+        ]
+      }
+    },
+    {
+      "id": "PM-000437",
+      "name": "Dictyostelium Aggregation",
+      "ja": "細胞性粘菌集合",
+      "technology": "canvas2d",
+      "category": "Organic",
+      "key": "signal",
+      "label": "誘引波強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ed9b0",
+        "signal": 50
+      },
+      "description": "Stylized biological process visualization",
+      "descriptionJa": "生物過程を模式的に表現したアニメーション",
+      "searchTags": {
+        "ja": [
+          "細胞性粘菌集合",
+          "誘引波強度",
+          "生物",
+          "粒子"
+        ],
+        "en": [
+          "Dictyostelium Aggregation",
+          "signal",
+          "biology",
+          "particles"
+        ]
+      }
+    },
+    {
+      "id": "PM-000438",
+      "name": "Epithelial Wound Closure",
+      "ja": "上皮細胞の閉鎖運動",
+      "technology": "canvas2d",
+      "category": "Organic",
+      "key": "closure",
+      "label": "閉鎖速度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ed9b0",
+        "closure": 50
+      },
+      "description": "Stylized biological process visualization",
+      "descriptionJa": "生物過程を模式的に表現したアニメーション",
+      "searchTags": {
+        "ja": [
+          "上皮細胞の閉鎖運動",
+          "閉鎖速度",
+          "生物",
+          "粒子"
+        ],
+        "en": [
+          "Epithelial Wound Closure",
+          "closure",
+          "biology",
+          "particles"
+        ]
+      }
+    },
+    {
+      "id": "PM-000439",
+      "name": "Cytoplasmic Streaming",
+      "ja": "原形質流動",
+      "technology": "canvas2d",
+      "category": "Organic",
+      "key": "stream",
+      "label": "流動速度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ed9b0",
+        "stream": 50
+      },
+      "description": "Stylized biological process visualization",
+      "descriptionJa": "生物過程を模式的に表現したアニメーション",
+      "searchTags": {
+        "ja": [
+          "原形質流動",
+          "流動速度",
+          "生物",
+          "粒子"
+        ],
+        "en": [
+          "Cytoplasmic Streaming",
+          "stream",
+          "biology",
+          "particles"
+        ]
+      }
+    },
+    {
+      "id": "PM-000440",
+      "name": "Turing Spot Bifurcation",
+      "ja": "チューリング斑点分岐",
+      "technology": "canvas2d",
+      "category": "Organic",
+      "key": "threshold",
+      "label": "分岐閾値",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#8ed9b0",
+        "threshold": 50
+      },
+      "description": "Stylized biological process visualization",
+      "descriptionJa": "生物過程を模式的に表現したアニメーション",
+      "searchTags": {
+        "ja": [
+          "チューリング斑点分岐",
+          "分岐閾値",
+          "生物",
+          "粒子"
+        ],
+        "en": [
+          "Turing Spot Bifurcation",
+          "threshold",
+          "biology",
+          "particles"
+        ]
+      }
+    }
+  ]
+}
