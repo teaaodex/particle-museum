@@ -1,0 +1,295 @@
+{
+  "version": "4.9.5",
+  "effects": [
+    {
+      "id": "PM-000841",
+      "name": "Shear Transform Grid",
+      "ja": "剪断変換格子",
+      "technology": "canvas2d",
+      "category": "Spatial Transform",
+      "key": "shear",
+      "label": "剪断係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d4ff",
+        "shear": 50
+      },
+      "description": "Stylized Shear Transform Grid particle visualization",
+      "descriptionJa": "剪断変換格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "剪断変換格子",
+          "剪断係数"
+        ],
+        "en": [
+          "Shear Transform Grid",
+          "shear",
+          "Spatial Transform"
+        ]
+      }
+    },
+    {
+      "id": "PM-000842",
+      "name": "Perspective Grid",
+      "ja": "透視投影格子",
+      "technology": "canvas2d",
+      "category": "Spatial Transform",
+      "key": "distance",
+      "label": "視点距離",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d4ff",
+        "distance": 50
+      },
+      "description": "Stylized Perspective Grid particle visualization",
+      "descriptionJa": "透視投影格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "透視投影格子",
+          "視点距離"
+        ],
+        "en": [
+          "Perspective Grid",
+          "distance",
+          "Spatial Transform"
+        ]
+      }
+    },
+    {
+      "id": "PM-000843",
+      "name": "Affine Triangle Morph",
+      "ja": "アフィン三角変形",
+      "technology": "canvas2d",
+      "category": "Spatial Transform",
+      "key": "blend",
+      "label": "変形率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d4ff",
+        "blend": 50
+      },
+      "description": "Stylized Affine Triangle Morph particle visualization",
+      "descriptionJa": "アフィン三角変形の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "アフィン三角変形",
+          "変形率"
+        ],
+        "en": [
+          "Affine Triangle Morph",
+          "blend",
+          "Spatial Transform"
+        ]
+      }
+    },
+    {
+      "id": "PM-000844",
+      "name": "Bilinear Patch",
+      "ja": "双線形パッチ",
+      "technology": "canvas2d",
+      "category": "Spatial Transform",
+      "key": "warp",
+      "label": "歪み量",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d4ff",
+        "warp": 50
+      },
+      "description": "Stylized Bilinear Patch particle visualization",
+      "descriptionJa": "双線形パッチの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "双線形パッチ",
+          "歪み量"
+        ],
+        "en": [
+          "Bilinear Patch",
+          "warp",
+          "Spatial Transform"
+        ]
+      }
+    },
+    {
+      "id": "PM-000845",
+      "name": "Bezier Surface Patch",
+      "ja": "ベジェ曲面パッチ",
+      "technology": "canvas2d",
+      "category": "Spatial Transform",
+      "key": "height",
+      "label": "制御点高さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d4ff",
+        "height": 50
+      },
+      "description": "Stylized Bezier Surface Patch particle visualization",
+      "descriptionJa": "ベジェ曲面パッチの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ベジェ曲面パッチ",
+          "制御点高さ"
+        ],
+        "en": [
+          "Bezier Surface Patch",
+          "height",
+          "Spatial Transform"
+        ]
+      }
+    },
+    {
+      "id": "PM-000846",
+      "name": "Radial Basis Warp",
+      "ja": "動径基底変形",
+      "technology": "canvas2d",
+      "category": "Spatial Transform",
+      "key": "strength",
+      "label": "変形強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d4ff",
+        "strength": 50
+      },
+      "description": "Stylized Radial Basis Warp particle visualization",
+      "descriptionJa": "動径基底変形の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "動径基底変形",
+          "変形強度"
+        ],
+        "en": [
+          "Radial Basis Warp",
+          "strength",
+          "Spatial Transform"
+        ]
+      }
+    },
+    {
+      "id": "PM-000847",
+      "name": "Twist Deformation",
+      "ja": "ねじり変形",
+      "technology": "canvas2d",
+      "category": "Spatial Transform",
+      "key": "twist",
+      "label": "ねじり量",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d4ff",
+        "twist": 50
+      },
+      "description": "Stylized Twist Deformation particle visualization",
+      "descriptionJa": "ねじり変形の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ねじり変形",
+          "ねじり量"
+        ],
+        "en": [
+          "Twist Deformation",
+          "twist",
+          "Spatial Transform"
+        ]
+      }
+    },
+    {
+      "id": "PM-000848",
+      "name": "Bend Deformation",
+      "ja": "曲げ変形",
+      "technology": "canvas2d",
+      "category": "Spatial Transform",
+      "key": "bend",
+      "label": "曲げ量",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d4ff",
+        "bend": 50
+      },
+      "description": "Stylized Bend Deformation particle visualization",
+      "descriptionJa": "曲げ変形の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "曲げ変形",
+          "曲げ量"
+        ],
+        "en": [
+          "Bend Deformation",
+          "bend",
+          "Spatial Transform"
+        ]
+      }
+    },
+    {
+      "id": "PM-000849",
+      "name": "Taper Deformation",
+      "ja": "先細り変形",
+      "technology": "canvas2d",
+      "category": "Spatial Transform",
+      "key": "taper",
+      "label": "先細り率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d4ff",
+        "taper": 50
+      },
+      "description": "Stylized Taper Deformation particle visualization",
+      "descriptionJa": "先細り変形の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "先細り変形",
+          "先細り率"
+        ],
+        "en": [
+          "Taper Deformation",
+          "taper",
+          "Spatial Transform"
+        ]
+      }
+    },
+    {
+      "id": "PM-000850",
+      "name": "Spherical Inversion",
+      "ja": "球面反転風",
+      "technology": "canvas2d",
+      "category": "Spatial Transform",
+      "key": "radius",
+      "label": "反転半径",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9d4ff",
+        "radius": 50
+      },
+      "description": "Stylized Spherical Inversion particle visualization",
+      "descriptionJa": "球面反転風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "球面反転風",
+          "反転半径"
+        ],
+        "en": [
+          "Spherical Inversion",
+          "radius",
+          "Spatial Transform"
+        ]
+      }
+    }
+  ]
+}

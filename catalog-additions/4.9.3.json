@@ -1,0 +1,295 @@
+{
+  "version": "4.9.3",
+  "effects": [
+    {
+      "id": "PM-000821",
+      "name": "Euclidean Rhythm Ring",
+      "ja": "ユークリッドリズム環",
+      "technology": "canvas2d",
+      "category": "Rhythm",
+      "key": "pulses",
+      "label": "拍数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39e",
+        "pulses": 50
+      },
+      "description": "Stylized Euclidean Rhythm Ring particle visualization",
+      "descriptionJa": "ユークリッドリズム環の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ユークリッドリズム環",
+          "拍数"
+        ],
+        "en": [
+          "Euclidean Rhythm Ring",
+          "pulses",
+          "Rhythm"
+        ]
+      }
+    },
+    {
+      "id": "PM-000822",
+      "name": "Polyrhythm Orbit",
+      "ja": "ポリリズム軌道",
+      "technology": "canvas2d",
+      "category": "Rhythm",
+      "key": "ratio",
+      "label": "拍比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39e",
+        "ratio": 50
+      },
+      "description": "Stylized Polyrhythm Orbit particle visualization",
+      "descriptionJa": "ポリリズム軌道の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ポリリズム軌道",
+          "拍比"
+        ],
+        "en": [
+          "Polyrhythm Orbit",
+          "ratio",
+          "Rhythm"
+        ]
+      }
+    },
+    {
+      "id": "PM-000823",
+      "name": "Syncopation Grid",
+      "ja": "シンコペーション格子",
+      "technology": "canvas2d",
+      "category": "Rhythm",
+      "key": "offset",
+      "label": "拍偏位",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39e",
+        "offset": 50
+      },
+      "description": "Stylized Syncopation Grid particle visualization",
+      "descriptionJa": "シンコペーション格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "シンコペーション格子",
+          "拍偏位"
+        ],
+        "en": [
+          "Syncopation Grid",
+          "offset",
+          "Rhythm"
+        ]
+      }
+    },
+    {
+      "id": "PM-000824",
+      "name": "Metronome Phase Fan",
+      "ja": "メトロノーム位相扇",
+      "technology": "canvas2d",
+      "category": "Rhythm",
+      "key": "tempo",
+      "label": "テンポ係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39e",
+        "tempo": 50
+      },
+      "description": "Stylized Metronome Phase Fan particle visualization",
+      "descriptionJa": "メトロノーム位相扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "メトロノーム位相扇",
+          "テンポ係数"
+        ],
+        "en": [
+          "Metronome Phase Fan",
+          "tempo",
+          "Rhythm"
+        ]
+      }
+    },
+    {
+      "id": "PM-000825",
+      "name": "Rhythmic Pulse Train",
+      "ja": "周期パルス列",
+      "technology": "canvas2d",
+      "category": "Rhythm",
+      "key": "duty",
+      "label": "デューティ比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39e",
+        "duty": 50
+      },
+      "description": "Stylized Rhythmic Pulse Train particle visualization",
+      "descriptionJa": "周期パルス列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "周期パルス列",
+          "デューティ比"
+        ],
+        "en": [
+          "Rhythmic Pulse Train",
+          "duty",
+          "Rhythm"
+        ]
+      }
+    },
+    {
+      "id": "PM-000826",
+      "name": "Beat Phase Grid",
+      "ja": "拍位相格子",
+      "technology": "canvas2d",
+      "category": "Rhythm",
+      "key": "ratio",
+      "label": "拍比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39e",
+        "ratio": 50
+      },
+      "description": "Stylized Beat Phase Grid particle visualization",
+      "descriptionJa": "拍位相格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "拍位相格子",
+          "拍比"
+        ],
+        "en": [
+          "Beat Phase Grid",
+          "ratio",
+          "Rhythm"
+        ]
+      }
+    },
+    {
+      "id": "PM-000827",
+      "name": "Rhythm Pendulum Wave",
+      "ja": "振り子波リズム",
+      "technology": "canvas2d",
+      "category": "Rhythm",
+      "key": "spread",
+      "label": "周期差",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39e",
+        "spread": 50
+      },
+      "description": "Stylized Rhythm Pendulum Wave particle visualization",
+      "descriptionJa": "振り子波リズムの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "振り子波リズム",
+          "周期差"
+        ],
+        "en": [
+          "Rhythm Pendulum Wave",
+          "spread",
+          "Rhythm"
+        ]
+      }
+    },
+    {
+      "id": "PM-000828",
+      "name": "Tempo Spiral",
+      "ja": "テンポ螺旋",
+      "technology": "canvas2d",
+      "category": "Rhythm",
+      "key": "acceleration",
+      "label": "加速率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39e",
+        "acceleration": 50
+      },
+      "description": "Stylized Tempo Spiral particle visualization",
+      "descriptionJa": "テンポ螺旋の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "テンポ螺旋",
+          "加速率"
+        ],
+        "en": [
+          "Tempo Spiral",
+          "acceleration",
+          "Rhythm"
+        ]
+      }
+    },
+    {
+      "id": "PM-000829",
+      "name": "Phase Locking Motif",
+      "ja": "位相同期風",
+      "technology": "canvas2d",
+      "category": "Rhythm",
+      "key": "coupling",
+      "label": "結合係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39e",
+        "coupling": 50
+      },
+      "description": "Stylized Phase Locking Motif particle visualization",
+      "descriptionJa": "位相同期風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "位相同期風",
+          "結合係数"
+        ],
+        "en": [
+          "Phase Locking Motif",
+          "coupling",
+          "Rhythm"
+        ]
+      }
+    },
+    {
+      "id": "PM-000830",
+      "name": "Rhythmic Accent Rosette",
+      "ja": "アクセントロゼット",
+      "technology": "canvas2d",
+      "category": "Rhythm",
+      "key": "accents",
+      "label": "強拍数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39e",
+        "accents": 50
+      },
+      "description": "Stylized Rhythmic Accent Rosette particle visualization",
+      "descriptionJa": "アクセントロゼットの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "アクセントロゼット",
+          "強拍数"
+        ],
+        "en": [
+          "Rhythmic Accent Rosette",
+          "accents",
+          "Rhythm"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "version": "4.9.4",
+  "effects": [
+    {
+      "id": "PM-000831",
+      "name": "Gray Scott Pattern Motif",
+      "ja": "グレイ・スコット風模様",
+      "technology": "canvas2d",
+      "category": "Morphogenesis",
+      "key": "scale",
+      "label": "模様尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6bc",
+        "scale": 50
+      },
+      "description": "Stylized Gray Scott Pattern Motif particle visualization",
+      "descriptionJa": "グレイ・スコット風模様の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "グレイ・スコット風模様",
+          "模様尺度"
+        ],
+        "en": [
+          "Gray Scott Pattern Motif",
+          "scale",
+          "Morphogenesis"
+        ]
+      }
+    },
+    {
+      "id": "PM-000832",
+      "name": "Activator Inhibitor Rings",
+      "ja": "活性化抑制環風",
+      "technology": "canvas2d",
+      "category": "Morphogenesis",
+      "key": "spacing",
+      "label": "環間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6bc",
+        "spacing": 50
+      },
+      "description": "Stylized Activator Inhibitor Rings particle visualization",
+      "descriptionJa": "活性化抑制環風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "活性化抑制環風",
+          "環間隔"
+        ],
+        "en": [
+          "Activator Inhibitor Rings",
+          "spacing",
+          "Morphogenesis"
+        ]
+      }
+    },
+    {
+      "id": "PM-000833",
+      "name": "Cell Boundary Mosaic",
+      "ja": "細胞境界モザイク",
+      "technology": "canvas2d",
+      "category": "Morphogenesis",
+      "key": "density",
+      "label": "細胞密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6bc",
+        "density": 50
+      },
+      "description": "Stylized Cell Boundary Mosaic particle visualization",
+      "descriptionJa": "細胞境界モザイクの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "細胞境界モザイク",
+          "細胞密度"
+        ],
+        "en": [
+          "Cell Boundary Mosaic",
+          "density",
+          "Morphogenesis"
+        ]
+      }
+    },
+    {
+      "id": "PM-000834",
+      "name": "Radial Cleavage",
+      "ja": "放射卵割風",
+      "technology": "canvas2d",
+      "category": "Morphogenesis",
+      "key": "divisions",
+      "label": "分割数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6bc",
+        "divisions": 50
+      },
+      "description": "Stylized Radial Cleavage particle visualization",
+      "descriptionJa": "放射卵割風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "放射卵割風",
+          "分割数"
+        ],
+        "en": [
+          "Radial Cleavage",
+          "divisions",
+          "Morphogenesis"
+        ]
+      }
+    },
+    {
+      "id": "PM-000835",
+      "name": "Epithelial Rosette",
+      "ja": "上皮ロゼット風",
+      "technology": "canvas2d",
+      "category": "Morphogenesis",
+      "key": "cells",
+      "label": "細胞数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6bc",
+        "cells": 50
+      },
+      "description": "Stylized Epithelial Rosette particle visualization",
+      "descriptionJa": "上皮ロゼット風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "上皮ロゼット風",
+          "細胞数"
+        ],
+        "en": [
+          "Epithelial Rosette",
+          "cells",
+          "Morphogenesis"
+        ]
+      }
+    },
+    {
+      "id": "PM-000836",
+      "name": "Branching Dendrite",
+      "ja": "樹状分岐風",
+      "technology": "canvas2d",
+      "category": "Morphogenesis",
+      "key": "angle",
+      "label": "分岐角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6bc",
+        "angle": 50
+      },
+      "description": "Stylized Branching Dendrite particle visualization",
+      "descriptionJa": "樹状分岐風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "樹状分岐風",
+          "分岐角"
+        ],
+        "en": [
+          "Branching Dendrite",
+          "angle",
+          "Morphogenesis"
+        ]
+      }
+    },
+    {
+      "id": "PM-000837",
+      "name": "Growth Ring Asymmetry",
+      "ja": "成長輪非対称",
+      "technology": "canvas2d",
+      "category": "Morphogenesis",
+      "key": "bias",
+      "label": "成長偏り",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6bc",
+        "bias": 50
+      },
+      "description": "Stylized Growth Ring Asymmetry particle visualization",
+      "descriptionJa": "成長輪非対称の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "成長輪非対称",
+          "成長偏り"
+        ],
+        "en": [
+          "Growth Ring Asymmetry",
+          "bias",
+          "Morphogenesis"
+        ]
+      }
+    },
+    {
+      "id": "PM-000838",
+      "name": "Cell Sorting Motif",
+      "ja": "細胞選別風",
+      "technology": "canvas2d",
+      "category": "Morphogenesis",
+      "key": "separation",
+      "label": "分離係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6bc",
+        "separation": 50
+      },
+      "description": "Stylized Cell Sorting Motif particle visualization",
+      "descriptionJa": "細胞選別風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "細胞選別風",
+          "分離係数"
+        ],
+        "en": [
+          "Cell Sorting Motif",
+          "separation",
+          "Morphogenesis"
+        ]
+      }
+    },
+    {
+      "id": "PM-000839",
+      "name": "Morphogen Gradient",
+      "ja": "形態形成因子勾配",
+      "technology": "canvas2d",
+      "category": "Morphogenesis",
+      "key": "decay",
+      "label": "減衰率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6bc",
+        "decay": 50
+      },
+      "description": "Stylized Morphogen Gradient particle visualization",
+      "descriptionJa": "形態形成因子勾配の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "形態形成因子勾配",
+          "減衰率"
+        ],
+        "en": [
+          "Morphogen Gradient",
+          "decay",
+          "Morphogenesis"
+        ]
+      }
+    },
+    {
+      "id": "PM-000840",
+      "name": "Segmented Body Axis",
+      "ja": "体節軸風",
+      "technology": "canvas2d",
+      "category": "Morphogenesis",
+      "key": "segments",
+      "label": "体節数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9e6bc",
+        "segments": 50
+      },
+      "description": "Stylized Segmented Body Axis particle visualization",
+      "descriptionJa": "体節軸風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "体節軸風",
+          "体節数"
+        ],
+        "en": [
+          "Segmented Body Axis",
+          "segments",
+          "Morphogenesis"
+        ]
+      }
+    }
+  ]
+}

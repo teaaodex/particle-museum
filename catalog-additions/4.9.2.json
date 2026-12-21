@@ -1,0 +1,295 @@
+{
+  "version": "4.9.2",
+  "effects": [
+    {
+      "id": "PM-000811",
+      "name": "Sierpinski Carpet Walk",
+      "ja": "シェルピンスキー絨毯",
+      "technology": "canvas2d",
+      "category": "Fractal Systems",
+      "key": "depth",
+      "label": "反復深度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#d3b9ff",
+        "depth": 50
+      },
+      "description": "Stylized Sierpinski Carpet Walk particle visualization",
+      "descriptionJa": "シェルピンスキー絨毯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "シェルピンスキー絨毯",
+          "反復深度"
+        ],
+        "en": [
+          "Sierpinski Carpet Walk",
+          "depth",
+          "Fractal Systems"
+        ]
+      }
+    },
+    {
+      "id": "PM-000812",
+      "name": "Vicsek Fractal Points",
+      "ja": "ヴィチェック点集合",
+      "technology": "canvas2d",
+      "category": "Fractal Systems",
+      "key": "depth",
+      "label": "反復深度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#d3b9ff",
+        "depth": 50
+      },
+      "description": "Stylized Vicsek Fractal Points particle visualization",
+      "descriptionJa": "ヴィチェック点集合の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ヴィチェック点集合",
+          "反復深度"
+        ],
+        "en": [
+          "Vicsek Fractal Points",
+          "depth",
+          "Fractal Systems"
+        ]
+      }
+    },
+    {
+      "id": "PM-000813",
+      "name": "Cantor Square Product",
+      "ja": "カントール直積",
+      "technology": "canvas2d",
+      "category": "Fractal Systems",
+      "key": "depth",
+      "label": "反復深度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#d3b9ff",
+        "depth": 50
+      },
+      "description": "Stylized Cantor Square Product particle visualization",
+      "descriptionJa": "カントール直積の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "カントール直積",
+          "反復深度"
+        ],
+        "en": [
+          "Cantor Square Product",
+          "depth",
+          "Fractal Systems"
+        ]
+      }
+    },
+    {
+      "id": "PM-000814",
+      "name": "Pythagoras Tree Tips",
+      "ja": "ピタゴラス木風",
+      "technology": "canvas2d",
+      "category": "Fractal Systems",
+      "key": "angle",
+      "label": "分岐角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#d3b9ff",
+        "angle": 50
+      },
+      "description": "Stylized Pythagoras Tree Tips particle visualization",
+      "descriptionJa": "ピタゴラス木風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ピタゴラス木風",
+          "分岐角"
+        ],
+        "en": [
+          "Pythagoras Tree Tips",
+          "angle",
+          "Fractal Systems"
+        ]
+      }
+    },
+    {
+      "id": "PM-000815",
+      "name": "Fractal Flame Swirl",
+      "ja": "フラクタルフレーム渦",
+      "technology": "canvas2d",
+      "category": "Fractal Systems",
+      "key": "twist",
+      "label": "ねじれ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#d3b9ff",
+        "twist": 50
+      },
+      "description": "Stylized Fractal Flame Swirl particle visualization",
+      "descriptionJa": "フラクタルフレーム渦の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "フラクタルフレーム渦",
+          "ねじれ"
+        ],
+        "en": [
+          "Fractal Flame Swirl",
+          "twist",
+          "Fractal Systems"
+        ]
+      }
+    },
+    {
+      "id": "PM-000816",
+      "name": "Sierpinski Pentagon",
+      "ja": "五角形カオスゲーム",
+      "technology": "canvas2d",
+      "category": "Fractal Systems",
+      "key": "ratio",
+      "label": "収縮率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#d3b9ff",
+        "ratio": 50
+      },
+      "description": "Stylized Sierpinski Pentagon particle visualization",
+      "descriptionJa": "五角形カオスゲームの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "五角形カオスゲーム",
+          "収縮率"
+        ],
+        "en": [
+          "Sierpinski Pentagon",
+          "ratio",
+          "Fractal Systems"
+        ]
+      }
+    },
+    {
+      "id": "PM-000817",
+      "name": "Koch Snowflake Points",
+      "ja": "コッホ雪片点列",
+      "technology": "canvas2d",
+      "category": "Fractal Systems",
+      "key": "depth",
+      "label": "反復深度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#d3b9ff",
+        "depth": 50
+      },
+      "description": "Stylized Koch Snowflake Points particle visualization",
+      "descriptionJa": "コッホ雪片点列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "コッホ雪片点列",
+          "反復深度"
+        ],
+        "en": [
+          "Koch Snowflake Points",
+          "depth",
+          "Fractal Systems"
+        ]
+      }
+    },
+    {
+      "id": "PM-000818",
+      "name": "Takagi Function",
+      "ja": "高木関数",
+      "technology": "canvas2d",
+      "category": "Fractal Systems",
+      "key": "depth",
+      "label": "級数深度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#d3b9ff",
+        "depth": 50
+      },
+      "description": "Stylized Takagi Function particle visualization",
+      "descriptionJa": "高木関数の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "高木関数",
+          "級数深度"
+        ],
+        "en": [
+          "Takagi Function",
+          "depth",
+          "Fractal Systems"
+        ]
+      }
+    },
+    {
+      "id": "PM-000819",
+      "name": "Weierstrass Function",
+      "ja": "ワイエルシュトラス関数",
+      "technology": "canvas2d",
+      "category": "Fractal Systems",
+      "key": "roughness",
+      "label": "粗さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#d3b9ff",
+        "roughness": 50
+      },
+      "description": "Stylized Weierstrass Function particle visualization",
+      "descriptionJa": "ワイエルシュトラス関数の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ワイエルシュトラス関数",
+          "粗さ"
+        ],
+        "en": [
+          "Weierstrass Function",
+          "roughness",
+          "Fractal Systems"
+        ]
+      }
+    },
+    {
+      "id": "PM-000820",
+      "name": "Fractal Brownian Terrain",
+      "ja": "フラクタルブラウン地形風",
+      "technology": "canvas2d",
+      "category": "Fractal Systems",
+      "key": "roughness",
+      "label": "粗さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#d3b9ff",
+        "roughness": 50
+      },
+      "description": "Stylized Fractal Brownian Terrain particle visualization",
+      "descriptionJa": "フラクタルブラウン地形風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "フラクタルブラウン地形風",
+          "粗さ"
+        ],
+        "en": [
+          "Fractal Brownian Terrain",
+          "roughness",
+          "Fractal Systems"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "version": "4.9.1",
+  "effects": [
+    {
+      "id": "PM-000801",
+      "name": "Fold Caustic",
+      "ja": "折り目コースティック",
+      "technology": "canvas2d",
+      "category": "Optical Geometry",
+      "key": "curvature",
+      "label": "曲率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9e5ff",
+        "curvature": 50
+      },
+      "description": "Stylized Fold Caustic particle visualization",
+      "descriptionJa": "折り目コースティックの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "折り目コースティック",
+          "曲率"
+        ],
+        "en": [
+          "Fold Caustic",
+          "curvature",
+          "Optical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000802",
+      "name": "Cusp Caustic",
+      "ja": "尖点コースティック",
+      "technology": "canvas2d",
+      "category": "Optical Geometry",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9e5ff",
+        "scale": 50
+      },
+      "description": "Stylized Cusp Caustic particle visualization",
+      "descriptionJa": "尖点コースティックの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "尖点コースティック",
+          "尺度"
+        ],
+        "en": [
+          "Cusp Caustic",
+          "scale",
+          "Optical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000803",
+      "name": "Rainbow Angular Band",
+      "ja": "虹の角度帯",
+      "technology": "canvas2d",
+      "category": "Optical Geometry",
+      "key": "spread",
+      "label": "角度幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9e5ff",
+        "spread": 50
+      },
+      "description": "Stylized Rainbow Angular Band particle visualization",
+      "descriptionJa": "虹の角度帯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "虹の角度帯",
+          "角度幅"
+        ],
+        "en": [
+          "Rainbow Angular Band",
+          "spread",
+          "Optical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000804",
+      "name": "Fresnel Zone Plate",
+      "ja": "フレネルゾーンプレート",
+      "technology": "canvas2d",
+      "category": "Optical Geometry",
+      "key": "zones",
+      "label": "輪帯数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9e5ff",
+        "zones": 50
+      },
+      "description": "Stylized Fresnel Zone Plate particle visualization",
+      "descriptionJa": "フレネルゾーンプレートの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "フレネルゾーンプレート",
+          "輪帯数"
+        ],
+        "en": [
+          "Fresnel Zone Plate",
+          "zones",
+          "Optical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000805",
+      "name": "Lens Ray Bundle",
+      "ja": "レンズ光線束",
+      "technology": "canvas2d",
+      "category": "Optical Geometry",
+      "key": "focus",
+      "label": "焦点距離",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9e5ff",
+        "focus": 50
+      },
+      "description": "Stylized Lens Ray Bundle particle visualization",
+      "descriptionJa": "レンズ光線束の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "レンズ光線束",
+          "焦点距離"
+        ],
+        "en": [
+          "Lens Ray Bundle",
+          "focus",
+          "Optical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000806",
+      "name": "Prism Dispersion Fan",
+      "ja": "プリズム分散扇",
+      "technology": "canvas2d",
+      "category": "Optical Geometry",
+      "key": "dispersion",
+      "label": "分散幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9e5ff",
+        "dispersion": 50
+      },
+      "description": "Stylized Prism Dispersion Fan particle visualization",
+      "descriptionJa": "プリズム分散扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "プリズム分散扇",
+          "分散幅"
+        ],
+        "en": [
+          "Prism Dispersion Fan",
+          "dispersion",
+          "Optical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000807",
+      "name": "Polarization Ellipses",
+      "ja": "偏光楕円群",
+      "technology": "canvas2d",
+      "category": "Optical Geometry",
+      "key": "phase",
+      "label": "位相差",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9e5ff",
+        "phase": 50
+      },
+      "description": "Stylized Polarization Ellipses particle visualization",
+      "descriptionJa": "偏光楕円群の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "偏光楕円群",
+          "位相差"
+        ],
+        "en": [
+          "Polarization Ellipses",
+          "phase",
+          "Optical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000808",
+      "name": "Diffraction Grating Orders",
+      "ja": "回折格子次数",
+      "technology": "canvas2d",
+      "category": "Optical Geometry",
+      "key": "spacing",
+      "label": "格子間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9e5ff",
+        "spacing": 50
+      },
+      "description": "Stylized Diffraction Grating Orders particle visualization",
+      "descriptionJa": "回折格子次数の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "回折格子次数",
+          "格子間隔"
+        ],
+        "en": [
+          "Diffraction Grating Orders",
+          "spacing",
+          "Optical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000809",
+      "name": "Axicon Ring Focus",
+      "ja": "アキシコン環状焦点",
+      "technology": "canvas2d",
+      "category": "Optical Geometry",
+      "key": "cone",
+      "label": "円錐角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9e5ff",
+        "cone": 50
+      },
+      "description": "Stylized Axicon Ring Focus particle visualization",
+      "descriptionJa": "アキシコン環状焦点の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "アキシコン環状焦点",
+          "円錐角"
+        ],
+        "en": [
+          "Axicon Ring Focus",
+          "cone",
+          "Optical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000810",
+      "name": "Optical Speckle Field",
+      "ja": "光スペックル場",
+      "technology": "canvas2d",
+      "category": "Optical Geometry",
+      "key": "frequency",
+      "label": "空間周波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9e5ff",
+        "frequency": 50
+      },
+      "description": "Stylized Optical Speckle Field particle visualization",
+      "descriptionJa": "光スペックル場の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "光スペックル場",
+          "空間周波数"
+        ],
+        "en": [
+          "Optical Speckle Field",
+          "frequency",
+          "Optical Geometry"
+        ]
+      }
+    }
+  ]
+}
