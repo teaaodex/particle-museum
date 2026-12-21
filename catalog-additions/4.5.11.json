@@ -1,0 +1,325 @@
+{
+  "version": "4.5.11",
+  "effects": [
+    {
+      "id": "PM-000451",
+      "name": "Enneper Surface",
+      "ja": "エネパー曲面",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "extent",
+      "label": "曲面範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b6a8ff",
+        "extent": 50
+      },
+      "description": "Rotating parametric surface point cloud",
+      "descriptionJa": "数式曲面の回転点群表現",
+      "searchTags": {
+        "ja": [
+          "エネパー曲面",
+          "曲面範囲",
+          "曲面",
+          "点群"
+        ],
+        "en": [
+          "Enneper Surface",
+          "extent",
+          "surface",
+          "point cloud"
+        ]
+      }
+    },
+    {
+      "id": "PM-000452",
+      "name": "Dini Surface",
+      "ja": "ディニ曲面",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "pitch",
+      "label": "螺旋ピッチ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b6a8ff",
+        "pitch": 50
+      },
+      "description": "Rotating parametric surface point cloud",
+      "descriptionJa": "数式曲面の回転点群表現",
+      "searchTags": {
+        "ja": [
+          "ディニ曲面",
+          "螺旋ピッチ",
+          "曲面",
+          "点群"
+        ],
+        "en": [
+          "Dini Surface",
+          "pitch",
+          "surface",
+          "point cloud"
+        ]
+      }
+    },
+    {
+      "id": "PM-000453",
+      "name": "Roman Surface",
+      "ja": "ローマ曲面",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "deform",
+      "label": "変形強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b6a8ff",
+        "deform": 50
+      },
+      "description": "Rotating parametric surface point cloud",
+      "descriptionJa": "数式曲面の回転点群表現",
+      "searchTags": {
+        "ja": [
+          "ローマ曲面",
+          "変形強度",
+          "曲面",
+          "点群"
+        ],
+        "en": [
+          "Roman Surface",
+          "deform",
+          "surface",
+          "point cloud"
+        ]
+      }
+    },
+    {
+      "id": "PM-000454",
+      "name": "Boy Surface",
+      "ja": "ボーイ曲面風投影",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "twist",
+      "label": "ねじれ強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b6a8ff",
+        "twist": 50
+      },
+      "description": "Rotating parametric surface point cloud",
+      "descriptionJa": "数式曲面の回転点群表現",
+      "searchTags": {
+        "ja": [
+          "ボーイ曲面風投影",
+          "ねじれ強度",
+          "曲面",
+          "点群"
+        ],
+        "en": [
+          "Boy Surface",
+          "twist",
+          "surface",
+          "point cloud"
+        ]
+      }
+    },
+    {
+      "id": "PM-000455",
+      "name": "Whitney Umbrella",
+      "ja": "ホイットニーの傘",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "opening",
+      "label": "開口幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b6a8ff",
+        "opening": 50
+      },
+      "description": "Rotating parametric surface point cloud",
+      "descriptionJa": "数式曲面の回転点群表現",
+      "searchTags": {
+        "ja": [
+          "ホイットニーの傘",
+          "開口幅",
+          "曲面",
+          "点群"
+        ],
+        "en": [
+          "Whitney Umbrella",
+          "opening",
+          "surface",
+          "point cloud"
+        ]
+      }
+    },
+    {
+      "id": "PM-000456",
+      "name": "Scherk Surface",
+      "ja": "シェルク曲面",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "curvature",
+      "label": "曲率係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b6a8ff",
+        "curvature": 50
+      },
+      "description": "Rotating parametric surface point cloud",
+      "descriptionJa": "数式曲面の回転点群表現",
+      "searchTags": {
+        "ja": [
+          "シェルク曲面",
+          "曲率係数",
+          "曲面",
+          "点群"
+        ],
+        "en": [
+          "Scherk Surface",
+          "curvature",
+          "surface",
+          "point cloud"
+        ]
+      }
+    },
+    {
+      "id": "PM-000457",
+      "name": "Catenoid Neck",
+      "ja": "カテノイドくびれ",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "neck",
+      "label": "くびれ半径",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b6a8ff",
+        "neck": 50
+      },
+      "description": "Rotating parametric surface point cloud",
+      "descriptionJa": "数式曲面の回転点群表現",
+      "searchTags": {
+        "ja": [
+          "カテノイドくびれ",
+          "くびれ半径",
+          "曲面",
+          "点群"
+        ],
+        "en": [
+          "Catenoid Neck",
+          "neck",
+          "surface",
+          "point cloud"
+        ]
+      }
+    },
+    {
+      "id": "PM-000458",
+      "name": "Steiner Torus Projection",
+      "ja": "ステレオ投影トーラス",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "projection",
+      "label": "投影距離",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b6a8ff",
+        "projection": 50
+      },
+      "description": "Rotating parametric surface point cloud",
+      "descriptionJa": "数式曲面の回転点群表現",
+      "searchTags": {
+        "ja": [
+          "ステレオ投影トーラス",
+          "投影距離",
+          "曲面",
+          "点群"
+        ],
+        "en": [
+          "Steiner Torus Projection",
+          "projection",
+          "surface",
+          "point cloud"
+        ]
+      }
+    },
+    {
+      "id": "PM-000459",
+      "name": "Dupin Cyclide",
+      "ja": "デュパンのサイクライド",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "eccentricity",
+      "label": "偏心率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b6a8ff",
+        "eccentricity": 50
+      },
+      "description": "Rotating parametric surface point cloud",
+      "descriptionJa": "数式曲面の回転点群表現",
+      "searchTags": {
+        "ja": [
+          "デュパンのサイクライド",
+          "偏心率",
+          "曲面",
+          "点群"
+        ],
+        "en": [
+          "Dupin Cyclide",
+          "eccentricity",
+          "surface",
+          "point cloud"
+        ]
+      }
+    },
+    {
+      "id": "PM-000460",
+      "name": "Monkey Saddle",
+      "ja": "猿の鞍点",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "amplitude",
+      "label": "鞍点振幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b6a8ff",
+        "amplitude": 50
+      },
+      "description": "Rotating parametric surface point cloud",
+      "descriptionJa": "数式曲面の回転点群表現",
+      "searchTags": {
+        "ja": [
+          "猿の鞍点",
+          "鞍点振幅",
+          "曲面",
+          "点群"
+        ],
+        "en": [
+          "Monkey Saddle",
+          "amplitude",
+          "surface",
+          "point cloud"
+        ]
+      }
+    }
+  ]
+}
