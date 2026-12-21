@@ -1,0 +1,325 @@
+{
+  "version": "4.5.13",
+  "effects": [
+    {
+      "id": "PM-000471",
+      "name": "Diamond Cubic",
+      "ja": "ダイヤモンド立方格子",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "bond",
+      "label": "結合表示強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8e4ff",
+        "bond": 50
+      },
+      "description": "Stylized lattice point cloud",
+      "descriptionJa": "格子構造の模式的な点群表現",
+      "searchTags": {
+        "ja": [
+          "ダイヤモンド立方格子",
+          "結合表示強度",
+          "結晶",
+          "格子"
+        ],
+        "en": [
+          "Diamond Cubic",
+          "bond",
+          "crystal",
+          "lattice"
+        ]
+      }
+    },
+    {
+      "id": "PM-000472",
+      "name": "Cesium Chloride Lattice",
+      "ja": "塩化セシウム型格子",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "contrast",
+      "label": "副格子輝度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8e4ff",
+        "contrast": 50
+      },
+      "description": "Stylized lattice point cloud",
+      "descriptionJa": "格子構造の模式的な点群表現",
+      "searchTags": {
+        "ja": [
+          "塩化セシウム型格子",
+          "副格子輝度",
+          "結晶",
+          "格子"
+        ],
+        "en": [
+          "Cesium Chloride Lattice",
+          "contrast",
+          "crystal",
+          "lattice"
+        ]
+      }
+    },
+    {
+      "id": "PM-000473",
+      "name": "Fluorite Lattice",
+      "ja": "蛍石型格子",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "anion",
+      "label": "陰イオン輝度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8e4ff",
+        "anion": 50
+      },
+      "description": "Stylized lattice point cloud",
+      "descriptionJa": "格子構造の模式的な点群表現",
+      "searchTags": {
+        "ja": [
+          "蛍石型格子",
+          "陰イオン輝度",
+          "結晶",
+          "格子"
+        ],
+        "en": [
+          "Fluorite Lattice",
+          "anion",
+          "crystal",
+          "lattice"
+        ]
+      }
+    },
+    {
+      "id": "PM-000474",
+      "name": "Kagome Network",
+      "ja": "カゴメ格子",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "breathing",
+      "label": "格子呼吸幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8e4ff",
+        "breathing": 50
+      },
+      "description": "Stylized lattice point cloud",
+      "descriptionJa": "格子構造の模式的な点群表現",
+      "searchTags": {
+        "ja": [
+          "カゴメ格子",
+          "格子呼吸幅",
+          "結晶",
+          "格子"
+        ],
+        "en": [
+          "Kagome Network",
+          "breathing",
+          "crystal",
+          "lattice"
+        ]
+      }
+    },
+    {
+      "id": "PM-000475",
+      "name": "Lieb Lattice",
+      "ja": "リーブ格子",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "modulation",
+      "label": "副格子変調",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8e4ff",
+        "modulation": 50
+      },
+      "description": "Stylized lattice point cloud",
+      "descriptionJa": "格子構造の模式的な点群表現",
+      "searchTags": {
+        "ja": [
+          "リーブ格子",
+          "副格子変調",
+          "結晶",
+          "格子"
+        ],
+        "en": [
+          "Lieb Lattice",
+          "modulation",
+          "crystal",
+          "lattice"
+        ]
+      }
+    },
+    {
+      "id": "PM-000476",
+      "name": "Ammann Beenker Projection",
+      "ja": "アンマン・ビーンカー投影",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "window",
+      "label": "受容窓幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8e4ff",
+        "window": 50
+      },
+      "description": "Stylized lattice point cloud",
+      "descriptionJa": "格子構造の模式的な点群表現",
+      "searchTags": {
+        "ja": [
+          "アンマン・ビーンカー投影",
+          "受容窓幅",
+          "結晶",
+          "格子"
+        ],
+        "en": [
+          "Ammann Beenker Projection",
+          "window",
+          "crystal",
+          "lattice"
+        ]
+      }
+    },
+    {
+      "id": "PM-000477",
+      "name": "Dodecagonal Interference",
+      "ja": "十二回対称干渉格子",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "threshold",
+      "label": "節点閾値",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8e4ff",
+        "threshold": 50
+      },
+      "description": "Stylized lattice point cloud",
+      "descriptionJa": "格子構造の模式的な点群表現",
+      "searchTags": {
+        "ja": [
+          "十二回対称干渉格子",
+          "節点閾値",
+          "結晶",
+          "格子"
+        ],
+        "en": [
+          "Dodecagonal Interference",
+          "threshold",
+          "crystal",
+          "lattice"
+        ]
+      }
+    },
+    {
+      "id": "PM-000478",
+      "name": "Fibonacci Layer Stack",
+      "ja": "フィボナッチ積層",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "ratio",
+      "label": "層間比率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8e4ff",
+        "ratio": 50
+      },
+      "description": "Stylized lattice point cloud",
+      "descriptionJa": "格子構造の模式的な点群表現",
+      "searchTags": {
+        "ja": [
+          "フィボナッチ積層",
+          "層間比率",
+          "結晶",
+          "格子"
+        ],
+        "en": [
+          "Fibonacci Layer Stack",
+          "ratio",
+          "crystal",
+          "lattice"
+        ]
+      }
+    },
+    {
+      "id": "PM-000479",
+      "name": "Twisted Bilayer Lattice",
+      "ja": "ねじれ二層格子",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "angle",
+      "label": "層間回転角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8e4ff",
+        "angle": 50
+      },
+      "description": "Stylized lattice point cloud",
+      "descriptionJa": "格子構造の模式的な点群表現",
+      "searchTags": {
+        "ja": [
+          "ねじれ二層格子",
+          "層間回転角",
+          "結晶",
+          "格子"
+        ],
+        "en": [
+          "Twisted Bilayer Lattice",
+          "angle",
+          "crystal",
+          "lattice"
+        ]
+      }
+    },
+    {
+      "id": "PM-000480",
+      "name": "Pyrochlore Network",
+      "ja": "パイロクロア格子",
+      "technology": "canvas2d",
+      "category": "Geometry",
+      "key": "tetra",
+      "label": "四面体結合強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8e4ff",
+        "tetra": 50
+      },
+      "description": "Stylized lattice point cloud",
+      "descriptionJa": "格子構造の模式的な点群表現",
+      "searchTags": {
+        "ja": [
+          "パイロクロア格子",
+          "四面体結合強度",
+          "結晶",
+          "格子"
+        ],
+        "en": [
+          "Pyrochlore Network",
+          "tetra",
+          "crystal",
+          "lattice"
+        ]
+      }
+    }
+  ]
+}
