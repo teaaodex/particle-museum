@@ -1,0 +1,295 @@
+{
+  "version": "4.7.7",
+  "effects": [
+    {
+      "id": "PM-000661",
+      "name": "Electric Dipole Lines",
+      "ja": "電気双極子線",
+      "technology": "canvas2d",
+      "category": "Field",
+      "key": "separation",
+      "label": "極間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9be9d0",
+        "separation": 50
+      },
+      "description": "Stylized Electric Dipole Lines particle visualization",
+      "descriptionJa": "電気双極子線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "電気双極子線",
+          "極間隔"
+        ],
+        "en": [
+          "Electric Dipole Lines",
+          "separation",
+          "Field"
+        ]
+      }
+    },
+    {
+      "id": "PM-000662",
+      "name": "Magnetic Quadrupole Field",
+      "ja": "磁気四極場",
+      "technology": "canvas2d",
+      "category": "Field",
+      "key": "gradient",
+      "label": "勾配",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9be9d0",
+        "gradient": 50
+      },
+      "description": "Stylized Magnetic Quadrupole Field particle visualization",
+      "descriptionJa": "磁気四極場の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "磁気四極場",
+          "勾配"
+        ],
+        "en": [
+          "Magnetic Quadrupole Field",
+          "gradient",
+          "Field"
+        ]
+      }
+    },
+    {
+      "id": "PM-000663",
+      "name": "Electrostatic Equipotential",
+      "ja": "静電等電位粒子",
+      "technology": "canvas2d",
+      "category": "Field",
+      "key": "separation",
+      "label": "電荷間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9be9d0",
+        "separation": 50
+      },
+      "description": "Stylized Electrostatic Equipotential particle visualization",
+      "descriptionJa": "静電等電位粒子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "静電等電位粒子",
+          "電荷間隔"
+        ],
+        "en": [
+          "Electrostatic Equipotential",
+          "separation",
+          "Field"
+        ]
+      }
+    },
+    {
+      "id": "PM-000664",
+      "name": "Gravitational Potential Contours",
+      "ja": "重力ポテンシャル等高線",
+      "technology": "canvas2d",
+      "category": "Field",
+      "key": "mass",
+      "label": "質量比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9be9d0",
+        "mass": 50
+      },
+      "description": "Stylized Gravitational Potential Contours particle visualization",
+      "descriptionJa": "重力ポテンシャル等高線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "重力ポテンシャル等高線",
+          "質量比"
+        ],
+        "en": [
+          "Gravitational Potential Contours",
+          "mass",
+          "Field"
+        ]
+      }
+    },
+    {
+      "id": "PM-000665",
+      "name": "Stream Function Cells",
+      "ja": "流れ関数セル",
+      "technology": "canvas2d",
+      "category": "Field",
+      "key": "frequency",
+      "label": "セル波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9be9d0",
+        "frequency": 50
+      },
+      "description": "Stylized Stream Function Cells particle visualization",
+      "descriptionJa": "流れ関数セルの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "流れ関数セル",
+          "セル波数"
+        ],
+        "en": [
+          "Stream Function Cells",
+          "frequency",
+          "Field"
+        ]
+      }
+    },
+    {
+      "id": "PM-000666",
+      "name": "Potential Source Sink",
+      "ja": "湧き出し吸い込み場",
+      "technology": "canvas2d",
+      "category": "Field",
+      "key": "strength",
+      "label": "流れ強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9be9d0",
+        "strength": 50
+      },
+      "description": "Stylized Potential Source Sink particle visualization",
+      "descriptionJa": "湧き出し吸い込み場の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "湧き出し吸い込み場",
+          "流れ強度"
+        ],
+        "en": [
+          "Potential Source Sink",
+          "strength",
+          "Field"
+        ]
+      }
+    },
+    {
+      "id": "PM-000667",
+      "name": "Harmonic Potential Grid",
+      "ja": "調和ポテンシャル格子",
+      "technology": "canvas2d",
+      "category": "Field",
+      "key": "order",
+      "label": "調和次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9be9d0",
+        "order": 50
+      },
+      "description": "Stylized Harmonic Potential Grid particle visualization",
+      "descriptionJa": "調和ポテンシャル格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "調和ポテンシャル格子",
+          "調和次数"
+        ],
+        "en": [
+          "Harmonic Potential Grid",
+          "order",
+          "Field"
+        ]
+      }
+    },
+    {
+      "id": "PM-000668",
+      "name": "Vector Field Curl",
+      "ja": "回転ベクトル場",
+      "technology": "canvas2d",
+      "category": "Field",
+      "key": "curl",
+      "label": "回転強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9be9d0",
+        "curl": 50
+      },
+      "description": "Stylized Vector Field Curl particle visualization",
+      "descriptionJa": "回転ベクトル場の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "回転ベクトル場",
+          "回転強度"
+        ],
+        "en": [
+          "Vector Field Curl",
+          "curl",
+          "Field"
+        ]
+      }
+    },
+    {
+      "id": "PM-000669",
+      "name": "Divergence Field",
+      "ja": "発散ベクトル場",
+      "technology": "canvas2d",
+      "category": "Field",
+      "key": "divergence",
+      "label": "発散強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9be9d0",
+        "divergence": 50
+      },
+      "description": "Stylized Divergence Field particle visualization",
+      "descriptionJa": "発散ベクトル場の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "発散ベクトル場",
+          "発散強度"
+        ],
+        "en": [
+          "Divergence Field",
+          "divergence",
+          "Field"
+        ]
+      }
+    },
+    {
+      "id": "PM-000670",
+      "name": "Saddle Separatrix",
+      "ja": "鞍点分離曲線",
+      "technology": "canvas2d",
+      "category": "Field",
+      "key": "strain",
+      "label": "伸長率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9be9d0",
+        "strain": 50
+      },
+      "description": "Stylized Saddle Separatrix particle visualization",
+      "descriptionJa": "鞍点分離曲線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "鞍点分離曲線",
+          "伸長率"
+        ],
+        "en": [
+          "Saddle Separatrix",
+          "strain",
+          "Field"
+        ]
+      }
+    }
+  ]
+}

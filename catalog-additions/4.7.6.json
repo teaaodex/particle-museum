@@ -1,0 +1,295 @@
+{
+  "version": "4.7.6",
+  "effects": [
+    {
+      "id": "PM-000651",
+      "name": "Torus Foliation",
+      "ja": "トーラス葉層",
+      "technology": "canvas2d",
+      "category": "Topology",
+      "key": "slope",
+      "label": "葉層傾斜",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9c5ff",
+        "slope": 50
+      },
+      "description": "Stylized Torus Foliation particle visualization",
+      "descriptionJa": "トーラス葉層の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "トーラス葉層",
+          "葉層傾斜"
+        ],
+        "en": [
+          "Torus Foliation",
+          "slope",
+          "Topology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000652",
+      "name": "Klein Bottle Immersion",
+      "ja": "クライン壺浸入曲面",
+      "technology": "canvas2d",
+      "category": "Topology",
+      "key": "width",
+      "label": "管幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9c5ff",
+        "width": 50
+      },
+      "description": "Stylized Klein Bottle Immersion particle visualization",
+      "descriptionJa": "クライン壺浸入曲面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "クライン壺浸入曲面",
+          "管幅"
+        ],
+        "en": [
+          "Klein Bottle Immersion",
+          "width",
+          "Topology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000653",
+      "name": "Projective Plane Disk",
+      "ja": "射影平面円板",
+      "technology": "canvas2d",
+      "category": "Topology",
+      "key": "fold",
+      "label": "折り返し",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9c5ff",
+        "fold": 50
+      },
+      "description": "Stylized Projective Plane Disk particle visualization",
+      "descriptionJa": "射影平面円板の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "射影平面円板",
+          "折り返し"
+        ],
+        "en": [
+          "Projective Plane Disk",
+          "fold",
+          "Topology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000654",
+      "name": "Seifert Fiber Bundle",
+      "ja": "ザイフェルト風繊維束",
+      "technology": "canvas2d",
+      "category": "Topology",
+      "key": "winding",
+      "label": "巻き数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9c5ff",
+        "winding": 50
+      },
+      "description": "Stylized Seifert Fiber Bundle particle visualization",
+      "descriptionJa": "ザイフェルト風繊維束の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ザイフェルト風繊維束",
+          "巻き数"
+        ],
+        "en": [
+          "Seifert Fiber Bundle",
+          "winding",
+          "Topology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000655",
+      "name": "Borromean Ring Projection",
+      "ja": "ボロミアン環投影",
+      "technology": "canvas2d",
+      "category": "Topology",
+      "key": "spacing",
+      "label": "環間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9c5ff",
+        "spacing": 50
+      },
+      "description": "Stylized Borromean Ring Projection particle visualization",
+      "descriptionJa": "ボロミアン環投影の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ボロミアン環投影",
+          "環間隔"
+        ],
+        "en": [
+          "Borromean Ring Projection",
+          "spacing",
+          "Topology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000656",
+      "name": "Crosscap Surface",
+      "ja": "クロスキャップ曲面",
+      "technology": "canvas2d",
+      "category": "Topology",
+      "key": "height",
+      "label": "高さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9c5ff",
+        "height": 50
+      },
+      "description": "Stylized Crosscap Surface particle visualization",
+      "descriptionJa": "クロスキャップ曲面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "クロスキャップ曲面",
+          "高さ"
+        ],
+        "en": [
+          "Crosscap Surface",
+          "height",
+          "Topology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000657",
+      "name": "Twisted Annulus",
+      "ja": "ねじれ円環帯",
+      "technology": "canvas2d",
+      "category": "Topology",
+      "key": "twist",
+      "label": "ねじれ数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9c5ff",
+        "twist": 50
+      },
+      "description": "Stylized Twisted Annulus particle visualization",
+      "descriptionJa": "ねじれ円環帯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ねじれ円環帯",
+          "ねじれ数"
+        ],
+        "en": [
+          "Twisted Annulus",
+          "twist",
+          "Topology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000658",
+      "name": "Genus Two Outline",
+      "ja": "二穴曲面輪郭",
+      "technology": "canvas2d",
+      "category": "Topology",
+      "key": "separation",
+      "label": "穴間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9c5ff",
+        "separation": 50
+      },
+      "description": "Stylized Genus Two Outline particle visualization",
+      "descriptionJa": "二穴曲面輪郭の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "二穴曲面輪郭",
+          "穴間隔"
+        ],
+        "en": [
+          "Genus Two Outline",
+          "separation",
+          "Topology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000659",
+      "name": "Spherical Antipodal Pairs",
+      "ja": "球面対蹠点対",
+      "technology": "canvas2d",
+      "category": "Topology",
+      "key": "latitude",
+      "label": "緯度範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9c5ff",
+        "latitude": 50
+      },
+      "description": "Stylized Spherical Antipodal Pairs particle visualization",
+      "descriptionJa": "球面対蹠点対の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "球面対蹠点対",
+          "緯度範囲"
+        ],
+        "en": [
+          "Spherical Antipodal Pairs",
+          "latitude",
+          "Topology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000660",
+      "name": "Torus Link Weave",
+      "ja": "トーラス絡み目織り",
+      "technology": "canvas2d",
+      "category": "Topology",
+      "key": "winding",
+      "label": "巻き数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9c5ff",
+        "winding": 50
+      },
+      "description": "Stylized Torus Link Weave particle visualization",
+      "descriptionJa": "トーラス絡み目織りの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "トーラス絡み目織り",
+          "巻き数"
+        ],
+        "en": [
+          "Torus Link Weave",
+          "winding",
+          "Topology"
+        ]
+      }
+    }
+  ]
+}

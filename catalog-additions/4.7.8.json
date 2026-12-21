@@ -1,0 +1,295 @@
+{
+  "version": "4.7.8",
+  "effects": [
+    {
+      "id": "PM-000671",
+      "name": "Truchet Arc Tiles",
+      "ja": "トルシェ弧タイル",
+      "technology": "canvas2d",
+      "category": "Pattern",
+      "key": "tiles",
+      "label": "タイル数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "tiles": 50
+      },
+      "description": "Stylized Truchet Arc Tiles particle visualization",
+      "descriptionJa": "トルシェ弧タイルの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "トルシェ弧タイル",
+          "タイル数"
+        ],
+        "en": [
+          "Truchet Arc Tiles",
+          "tiles",
+          "Pattern"
+        ]
+      }
+    },
+    {
+      "id": "PM-000672",
+      "name": "Penrose Star Motif",
+      "ja": "ペンローズ風星模様",
+      "technology": "canvas2d",
+      "category": "Pattern",
+      "key": "scale",
+      "label": "階層尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "scale": 50
+      },
+      "description": "Stylized Penrose Star Motif particle visualization",
+      "descriptionJa": "ペンローズ風星模様の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ペンローズ風星模様",
+          "階層尺度"
+        ],
+        "en": [
+          "Penrose Star Motif",
+          "scale",
+          "Pattern"
+        ]
+      }
+    },
+    {
+      "id": "PM-000673",
+      "name": "Islamic Rosette Grid",
+      "ja": "幾何学ロゼット格子",
+      "technology": "canvas2d",
+      "category": "Pattern",
+      "key": "petals",
+      "label": "花弁数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "petals": 50
+      },
+      "description": "Stylized Islamic Rosette Grid particle visualization",
+      "descriptionJa": "幾何学ロゼット格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "幾何学ロゼット格子",
+          "花弁数"
+        ],
+        "en": [
+          "Islamic Rosette Grid",
+          "petals",
+          "Pattern"
+        ]
+      }
+    },
+    {
+      "id": "PM-000674",
+      "name": "Herringbone Threads",
+      "ja": "ヘリンボーン粒子列",
+      "technology": "canvas2d",
+      "category": "Pattern",
+      "key": "spacing",
+      "label": "列間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "spacing": 50
+      },
+      "description": "Stylized Herringbone Threads particle visualization",
+      "descriptionJa": "ヘリンボーン粒子列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ヘリンボーン粒子列",
+          "列間隔"
+        ],
+        "en": [
+          "Herringbone Threads",
+          "spacing",
+          "Pattern"
+        ]
+      }
+    },
+    {
+      "id": "PM-000675",
+      "name": "Basket Weave",
+      "ja": "籠目織り",
+      "technology": "canvas2d",
+      "category": "Pattern",
+      "key": "density",
+      "label": "織り密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "density": 50
+      },
+      "description": "Stylized Basket Weave particle visualization",
+      "descriptionJa": "籠目織りの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "籠目織り",
+          "織り密度"
+        ],
+        "en": [
+          "Basket Weave",
+          "density",
+          "Pattern"
+        ]
+      }
+    },
+    {
+      "id": "PM-000676",
+      "name": "Chevron Tessellation",
+      "ja": "山形反復模様",
+      "technology": "canvas2d",
+      "category": "Pattern",
+      "key": "frequency",
+      "label": "反復数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "frequency": 50
+      },
+      "description": "Stylized Chevron Tessellation particle visualization",
+      "descriptionJa": "山形反復模様の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "山形反復模様",
+          "反復数"
+        ],
+        "en": [
+          "Chevron Tessellation",
+          "frequency",
+          "Pattern"
+        ]
+      }
+    },
+    {
+      "id": "PM-000677",
+      "name": "Scallop Tile Field",
+      "ja": "鱗弧タイル",
+      "technology": "canvas2d",
+      "category": "Pattern",
+      "key": "tiles",
+      "label": "タイル数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "tiles": 50
+      },
+      "description": "Stylized Scallop Tile Field particle visualization",
+      "descriptionJa": "鱗弧タイルの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "鱗弧タイル",
+          "タイル数"
+        ],
+        "en": [
+          "Scallop Tile Field",
+          "tiles",
+          "Pattern"
+        ]
+      }
+    },
+    {
+      "id": "PM-000678",
+      "name": "Rhombic Star Mesh",
+      "ja": "菱形星メッシュ",
+      "technology": "canvas2d",
+      "category": "Pattern",
+      "key": "angle",
+      "label": "交差角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "angle": 50
+      },
+      "description": "Stylized Rhombic Star Mesh particle visualization",
+      "descriptionJa": "菱形星メッシュの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "菱形星メッシュ",
+          "交差角"
+        ],
+        "en": [
+          "Rhombic Star Mesh",
+          "angle",
+          "Pattern"
+        ]
+      }
+    },
+    {
+      "id": "PM-000679",
+      "name": "Hexagonal Rosette",
+      "ja": "六角ロゼット",
+      "technology": "canvas2d",
+      "category": "Pattern",
+      "key": "layers",
+      "label": "層数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "layers": 50
+      },
+      "description": "Stylized Hexagonal Rosette particle visualization",
+      "descriptionJa": "六角ロゼットの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "六角ロゼット",
+          "層数"
+        ],
+        "en": [
+          "Hexagonal Rosette",
+          "layers",
+          "Pattern"
+        ]
+      }
+    },
+    {
+      "id": "PM-000680",
+      "name": "Interlaced Knot Grid",
+      "ja": "交差結び格子",
+      "technology": "canvas2d",
+      "category": "Pattern",
+      "key": "frequency",
+      "label": "交差数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd19b",
+        "frequency": 50
+      },
+      "description": "Stylized Interlaced Knot Grid particle visualization",
+      "descriptionJa": "交差結び格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "交差結び格子",
+          "交差数"
+        ],
+        "en": [
+          "Interlaced Knot Grid",
+          "frequency",
+          "Pattern"
+        ]
+      }
+    }
+  ]
+}

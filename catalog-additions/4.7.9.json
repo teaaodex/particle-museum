@@ -1,0 +1,295 @@
+{
+  "version": "4.7.9",
+  "effects": [
+    {
+      "id": "PM-000681",
+      "name": "Halton Sequence",
+      "ja": "ハルトン列",
+      "technology": "canvas2d",
+      "category": "Sampling",
+      "key": "base",
+      "label": "基数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f0b8e8",
+        "base": 50
+      },
+      "description": "Stylized Halton Sequence particle visualization",
+      "descriptionJa": "ハルトン列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ハルトン列",
+          "基数"
+        ],
+        "en": [
+          "Halton Sequence",
+          "base",
+          "Sampling"
+        ]
+      }
+    },
+    {
+      "id": "PM-000682",
+      "name": "Hammersley Set",
+      "ja": "ハマーズリー点集合",
+      "technology": "canvas2d",
+      "category": "Sampling",
+      "key": "base",
+      "label": "基数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f0b8e8",
+        "base": 50
+      },
+      "description": "Stylized Hammersley Set particle visualization",
+      "descriptionJa": "ハマーズリー点集合の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ハマーズリー点集合",
+          "基数"
+        ],
+        "en": [
+          "Hammersley Set",
+          "base",
+          "Sampling"
+        ]
+      }
+    },
+    {
+      "id": "PM-000683",
+      "name": "R2 Low Discrepancy",
+      "ja": "R2低食い違い列",
+      "technology": "canvas2d",
+      "category": "Sampling",
+      "key": "shift",
+      "label": "位相偏移",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f0b8e8",
+        "shift": 50
+      },
+      "description": "Stylized R2 Low Discrepancy particle visualization",
+      "descriptionJa": "R2低食い違い列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "R2低食い違い列",
+          "位相偏移"
+        ],
+        "en": [
+          "R2 Low Discrepancy",
+          "shift",
+          "Sampling"
+        ]
+      }
+    },
+    {
+      "id": "PM-000684",
+      "name": "Latin Hypercube",
+      "ja": "ラテン超方格",
+      "technology": "canvas2d",
+      "category": "Sampling",
+      "key": "jitter",
+      "label": "層内揺らぎ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f0b8e8",
+        "jitter": 50
+      },
+      "description": "Stylized Latin Hypercube particle visualization",
+      "descriptionJa": "ラテン超方格の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ラテン超方格",
+          "層内揺らぎ"
+        ],
+        "en": [
+          "Latin Hypercube",
+          "jitter",
+          "Sampling"
+        ]
+      }
+    },
+    {
+      "id": "PM-000685",
+      "name": "Stratified Disk",
+      "ja": "層化円盤標本",
+      "technology": "canvas2d",
+      "category": "Sampling",
+      "key": "rings",
+      "label": "層数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f0b8e8",
+        "rings": 50
+      },
+      "description": "Stylized Stratified Disk particle visualization",
+      "descriptionJa": "層化円盤標本の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "層化円盤標本",
+          "層数"
+        ],
+        "en": [
+          "Stratified Disk",
+          "rings",
+          "Sampling"
+        ]
+      }
+    },
+    {
+      "id": "PM-000686",
+      "name": "Jittered Grid",
+      "ja": "ジッター格子",
+      "technology": "canvas2d",
+      "category": "Sampling",
+      "key": "jitter",
+      "label": "揺らぎ幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f0b8e8",
+        "jitter": 50
+      },
+      "description": "Stylized Jittered Grid particle visualization",
+      "descriptionJa": "ジッター格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ジッター格子",
+          "揺らぎ幅"
+        ],
+        "en": [
+          "Jittered Grid",
+          "jitter",
+          "Sampling"
+        ]
+      }
+    },
+    {
+      "id": "PM-000687",
+      "name": "Golden Angle Disk",
+      "ja": "黄金角円盤標本",
+      "technology": "canvas2d",
+      "category": "Sampling",
+      "key": "angle",
+      "label": "角度偏差",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f0b8e8",
+        "angle": 50
+      },
+      "description": "Stylized Golden Angle Disk particle visualization",
+      "descriptionJa": "黄金角円盤標本の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "黄金角円盤標本",
+          "角度偏差"
+        ],
+        "en": [
+          "Golden Angle Disk",
+          "angle",
+          "Sampling"
+        ]
+      }
+    },
+    {
+      "id": "PM-000688",
+      "name": "Concentric Square Disk",
+      "ja": "同心正方形円盤写像",
+      "technology": "canvas2d",
+      "category": "Sampling",
+      "key": "warp",
+      "label": "変形係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f0b8e8",
+        "warp": 50
+      },
+      "description": "Stylized Concentric Square Disk particle visualization",
+      "descriptionJa": "同心正方形円盤写像の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "同心正方形円盤写像",
+          "変形係数"
+        ],
+        "en": [
+          "Concentric Square Disk",
+          "warp",
+          "Sampling"
+        ]
+      }
+    },
+    {
+      "id": "PM-000689",
+      "name": "Importance Sample Lobes",
+      "ja": "重点標本ローブ",
+      "technology": "canvas2d",
+      "category": "Sampling",
+      "key": "exponent",
+      "label": "集中指数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f0b8e8",
+        "exponent": 50
+      },
+      "description": "Stylized Importance Sample Lobes particle visualization",
+      "descriptionJa": "重点標本ローブの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "重点標本ローブ",
+          "集中指数"
+        ],
+        "en": [
+          "Importance Sample Lobes",
+          "exponent",
+          "Sampling"
+        ]
+      }
+    },
+    {
+      "id": "PM-000690",
+      "name": "Rejection Sampling Heart",
+      "ja": "棄却標本ハート",
+      "technology": "canvas2d",
+      "category": "Sampling",
+      "key": "scale",
+      "label": "形状尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f0b8e8",
+        "scale": 50
+      },
+      "description": "Stylized Rejection Sampling Heart particle visualization",
+      "descriptionJa": "棄却標本ハートの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "棄却標本ハート",
+          "形状尺度"
+        ],
+        "en": [
+          "Rejection Sampling Heart",
+          "scale",
+          "Sampling"
+        ]
+      }
+    }
+  ]
+}

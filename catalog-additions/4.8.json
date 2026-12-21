@@ -1,0 +1,295 @@
+{
+  "version": "4.8",
+  "effects": [
+    {
+      "id": "PM-000691",
+      "name": "Mercator Particle Grid",
+      "ja": "メルカトル粒子格子",
+      "technology": "canvas2d",
+      "category": "Projection",
+      "key": "latitude",
+      "label": "緯度範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8ddff",
+        "latitude": 50
+      },
+      "description": "Stylized Mercator Particle Grid particle visualization",
+      "descriptionJa": "メルカトル粒子格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "メルカトル粒子格子",
+          "緯度範囲"
+        ],
+        "en": [
+          "Mercator Particle Grid",
+          "latitude",
+          "Projection"
+        ]
+      }
+    },
+    {
+      "id": "PM-000692",
+      "name": "Lambert Equal Area",
+      "ja": "ランベルト正積投影",
+      "technology": "canvas2d",
+      "category": "Projection",
+      "key": "latitude",
+      "label": "緯度範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8ddff",
+        "latitude": 50
+      },
+      "description": "Stylized Lambert Equal Area particle visualization",
+      "descriptionJa": "ランベルト正積投影の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ランベルト正積投影",
+          "緯度範囲"
+        ],
+        "en": [
+          "Lambert Equal Area",
+          "latitude",
+          "Projection"
+        ]
+      }
+    },
+    {
+      "id": "PM-000693",
+      "name": "Mollweide Projection",
+      "ja": "モルワイデ投影",
+      "technology": "canvas2d",
+      "category": "Projection",
+      "key": "latitude",
+      "label": "緯度範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8ddff",
+        "latitude": 50
+      },
+      "description": "Stylized Mollweide Projection particle visualization",
+      "descriptionJa": "モルワイデ投影の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "モルワイデ投影",
+          "緯度範囲"
+        ],
+        "en": [
+          "Mollweide Projection",
+          "latitude",
+          "Projection"
+        ]
+      }
+    },
+    {
+      "id": "PM-000694",
+      "name": "Sinusoidal Projection",
+      "ja": "サンソン図法",
+      "technology": "canvas2d",
+      "category": "Projection",
+      "key": "latitude",
+      "label": "緯度範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8ddff",
+        "latitude": 50
+      },
+      "description": "Stylized Sinusoidal Projection particle visualization",
+      "descriptionJa": "サンソン図法の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "サンソン図法",
+          "緯度範囲"
+        ],
+        "en": [
+          "Sinusoidal Projection",
+          "latitude",
+          "Projection"
+        ]
+      }
+    },
+    {
+      "id": "PM-000695",
+      "name": "Azimuthal Equidistant",
+      "ja": "正距方位図法",
+      "technology": "canvas2d",
+      "category": "Projection",
+      "key": "extent",
+      "label": "角距離範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8ddff",
+        "extent": 50
+      },
+      "description": "Stylized Azimuthal Equidistant particle visualization",
+      "descriptionJa": "正距方位図法の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "正距方位図法",
+          "角距離範囲"
+        ],
+        "en": [
+          "Azimuthal Equidistant",
+          "extent",
+          "Projection"
+        ]
+      }
+    },
+    {
+      "id": "PM-000696",
+      "name": "Gnomonic Projection",
+      "ja": "心射図法",
+      "technology": "canvas2d",
+      "category": "Projection",
+      "key": "extent",
+      "label": "角距離範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8ddff",
+        "extent": 50
+      },
+      "description": "Stylized Gnomonic Projection particle visualization",
+      "descriptionJa": "心射図法の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "心射図法",
+          "角距離範囲"
+        ],
+        "en": [
+          "Gnomonic Projection",
+          "extent",
+          "Projection"
+        ]
+      }
+    },
+    {
+      "id": "PM-000697",
+      "name": "Stereographic Grid",
+      "ja": "平射投影格子",
+      "technology": "canvas2d",
+      "category": "Projection",
+      "key": "extent",
+      "label": "角距離範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8ddff",
+        "extent": 50
+      },
+      "description": "Stylized Stereographic Grid particle visualization",
+      "descriptionJa": "平射投影格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "平射投影格子",
+          "角距離範囲"
+        ],
+        "en": [
+          "Stereographic Grid",
+          "extent",
+          "Projection"
+        ]
+      }
+    },
+    {
+      "id": "PM-000698",
+      "name": "Orthographic Globe",
+      "ja": "正射投影球",
+      "technology": "canvas2d",
+      "category": "Projection",
+      "key": "tilt",
+      "label": "傾斜角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8ddff",
+        "tilt": 50
+      },
+      "description": "Stylized Orthographic Globe particle visualization",
+      "descriptionJa": "正射投影球の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "正射投影球",
+          "傾斜角"
+        ],
+        "en": [
+          "Orthographic Globe",
+          "tilt",
+          "Projection"
+        ]
+      }
+    },
+    {
+      "id": "PM-000699",
+      "name": "Hammer Projection",
+      "ja": "ハンメル投影",
+      "technology": "canvas2d",
+      "category": "Projection",
+      "key": "latitude",
+      "label": "緯度範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8ddff",
+        "latitude": 50
+      },
+      "description": "Stylized Hammer Projection particle visualization",
+      "descriptionJa": "ハンメル投影の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ハンメル投影",
+          "緯度範囲"
+        ],
+        "en": [
+          "Hammer Projection",
+          "latitude",
+          "Projection"
+        ]
+      }
+    },
+    {
+      "id": "PM-000700",
+      "name": "Winkel Tripel Blend",
+      "ja": "ヴィンケル三重図法風",
+      "technology": "canvas2d",
+      "category": "Projection",
+      "key": "blend",
+      "label": "混合率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a8ddff",
+        "blend": 50
+      },
+      "description": "Stylized Winkel Tripel Blend particle visualization",
+      "descriptionJa": "ヴィンケル三重図法風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ヴィンケル三重図法風",
+          "混合率"
+        ],
+        "en": [
+          "Winkel Tripel Blend",
+          "blend",
+          "Projection"
+        ]
+      }
+    }
+  ]
+}
