@@ -1,0 +1,325 @@
+{
+  "version": "4.6.4",
+  "effects": [
+    {
+      "id": "PM-000531",
+      "name": "Chirp Sweep",
+      "ja": "チャープ掃引",
+      "technology": "canvas2d",
+      "category": "Signal",
+      "key": "sweep",
+      "label": "周波数掃引幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6dcff",
+        "sweep": 50
+      },
+      "description": "Signal particles and discrete frequency spectrum",
+      "descriptionJa": "信号波形の粒子表現と離散周波数スペクトル",
+      "searchTags": {
+        "ja": [
+          "チャープ掃引",
+          "周波数掃引幅",
+          "信号処理",
+          "周波数"
+        ],
+        "en": [
+          "Chirp Sweep",
+          "sweep",
+          "signal",
+          "spectrum"
+        ]
+      }
+    },
+    {
+      "id": "PM-000532",
+      "name": "Amplitude Modulation",
+      "ja": "振幅変調",
+      "technology": "canvas2d",
+      "category": "Signal",
+      "key": "depth",
+      "label": "変調度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6dcff",
+        "depth": 50
+      },
+      "description": "Signal particles and discrete frequency spectrum",
+      "descriptionJa": "信号波形の粒子表現と離散周波数スペクトル",
+      "searchTags": {
+        "ja": [
+          "振幅変調",
+          "変調度",
+          "信号処理",
+          "周波数"
+        ],
+        "en": [
+          "Amplitude Modulation",
+          "depth",
+          "signal",
+          "spectrum"
+        ]
+      }
+    },
+    {
+      "id": "PM-000533",
+      "name": "Frequency Modulation",
+      "ja": "周波数変調",
+      "technology": "canvas2d",
+      "category": "Signal",
+      "key": "index",
+      "label": "変調指数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6dcff",
+        "index": 50
+      },
+      "description": "Signal particles and discrete frequency spectrum",
+      "descriptionJa": "信号波形の粒子表現と離散周波数スペクトル",
+      "searchTags": {
+        "ja": [
+          "周波数変調",
+          "変調指数",
+          "信号処理",
+          "周波数"
+        ],
+        "en": [
+          "Frequency Modulation",
+          "index",
+          "signal",
+          "spectrum"
+        ]
+      }
+    },
+    {
+      "id": "PM-000534",
+      "name": "Gibbs Overshoot",
+      "ja": "ギブズ現象",
+      "technology": "canvas2d",
+      "category": "Signal",
+      "key": "harmonics",
+      "label": "高調波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6dcff",
+        "harmonics": 50
+      },
+      "description": "Signal particles and discrete frequency spectrum",
+      "descriptionJa": "信号波形の粒子表現と離散周波数スペクトル",
+      "searchTags": {
+        "ja": [
+          "ギブズ現象",
+          "高調波数",
+          "信号処理",
+          "周波数"
+        ],
+        "en": [
+          "Gibbs Overshoot",
+          "harmonics",
+          "signal",
+          "spectrum"
+        ]
+      }
+    },
+    {
+      "id": "PM-000535",
+      "name": "Sinc Reconstruction",
+      "ja": "sinc補間",
+      "technology": "canvas2d",
+      "category": "Signal",
+      "key": "spacing",
+      "label": "標本間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6dcff",
+        "spacing": 50
+      },
+      "description": "Signal particles and discrete frequency spectrum",
+      "descriptionJa": "信号波形の粒子表現と離散周波数スペクトル",
+      "searchTags": {
+        "ja": [
+          "sinc補間",
+          "標本間隔",
+          "信号処理",
+          "周波数"
+        ],
+        "en": [
+          "Sinc Reconstruction",
+          "spacing",
+          "signal",
+          "spectrum"
+        ]
+      }
+    },
+    {
+      "id": "PM-000536",
+      "name": "Morlet Wavelet",
+      "ja": "モルレーウェーブレット",
+      "technology": "canvas2d",
+      "category": "Signal",
+      "key": "scale",
+      "label": "時間尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6dcff",
+        "scale": 50
+      },
+      "description": "Signal particles and discrete frequency spectrum",
+      "descriptionJa": "信号波形の粒子表現と離散周波数スペクトル",
+      "searchTags": {
+        "ja": [
+          "モルレーウェーブレット",
+          "時間尺度",
+          "信号処理",
+          "周波数"
+        ],
+        "en": [
+          "Morlet Wavelet",
+          "scale",
+          "signal",
+          "spectrum"
+        ]
+      }
+    },
+    {
+      "id": "PM-000537",
+      "name": "Haar Detail",
+      "ja": "ハール詳細係数",
+      "technology": "canvas2d",
+      "category": "Signal",
+      "key": "level",
+      "label": "分解レベル",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6dcff",
+        "level": 50
+      },
+      "description": "Signal particles and discrete frequency spectrum",
+      "descriptionJa": "信号波形の粒子表現と離散周波数スペクトル",
+      "searchTags": {
+        "ja": [
+          "ハール詳細係数",
+          "分解レベル",
+          "信号処理",
+          "周波数"
+        ],
+        "en": [
+          "Haar Detail",
+          "level",
+          "signal",
+          "spectrum"
+        ]
+      }
+    },
+    {
+      "id": "PM-000538",
+      "name": "Dirichlet Kernel",
+      "ja": "ディリクレ核",
+      "technology": "canvas2d",
+      "category": "Signal",
+      "key": "order",
+      "label": "核の次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6dcff",
+        "order": 50
+      },
+      "description": "Signal particles and discrete frequency spectrum",
+      "descriptionJa": "信号波形の粒子表現と離散周波数スペクトル",
+      "searchTags": {
+        "ja": [
+          "ディリクレ核",
+          "核の次数",
+          "信号処理",
+          "周波数"
+        ],
+        "en": [
+          "Dirichlet Kernel",
+          "order",
+          "signal",
+          "spectrum"
+        ]
+      }
+    },
+    {
+      "id": "PM-000539",
+      "name": "Group Delay Packet",
+      "ja": "群遅延波束",
+      "technology": "canvas2d",
+      "category": "Signal",
+      "key": "delay",
+      "label": "群遅延量",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6dcff",
+        "delay": 50
+      },
+      "description": "Signal particles and discrete frequency spectrum",
+      "descriptionJa": "信号波形の粒子表現と離散周波数スペクトル",
+      "searchTags": {
+        "ja": [
+          "群遅延波束",
+          "群遅延量",
+          "信号処理",
+          "周波数"
+        ],
+        "en": [
+          "Group Delay Packet",
+          "delay",
+          "signal",
+          "spectrum"
+        ]
+      }
+    },
+    {
+      "id": "PM-000540",
+      "name": "Comb Filter Response",
+      "ja": "コムフィルター応答",
+      "technology": "canvas2d",
+      "category": "Signal",
+      "key": "delay",
+      "label": "遅延間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6dcff",
+        "delay": 50
+      },
+      "description": "Signal particles and discrete frequency spectrum",
+      "descriptionJa": "信号波形の粒子表現と離散周波数スペクトル",
+      "searchTags": {
+        "ja": [
+          "コムフィルター応答",
+          "遅延間隔",
+          "信号処理",
+          "周波数"
+        ],
+        "en": [
+          "Comb Filter Response",
+          "delay",
+          "signal",
+          "spectrum"
+        ]
+      }
+    }
+  ]
+}
