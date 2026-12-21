@@ -1,0 +1,295 @@
+{
+  "version": "4.7",
+  "effects": [
+    {
+      "id": "PM-000591",
+      "name": "helicoid",
+      "ja": "ヘリコイド",
+      "technology": "canvas2d",
+      "category": "Surface",
+      "key": "twist",
+      "label": "ねじれ量",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "twist": 50
+      },
+      "description": "helicoid particle visualization",
+      "descriptionJa": "ヘリコイドの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ヘリコイド",
+          "ねじれ量"
+        ],
+        "en": [
+          "helicoid",
+          "twist",
+          "Surface"
+        ]
+      }
+    },
+    {
+      "id": "PM-000592",
+      "name": "pseudosphere",
+      "ja": "擬球面",
+      "technology": "canvas2d",
+      "category": "Surface",
+      "key": "extent",
+      "label": "曲面範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "extent": 50
+      },
+      "description": "pseudosphere particle visualization",
+      "descriptionJa": "擬球面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "擬球面",
+          "曲面範囲"
+        ],
+        "en": [
+          "pseudosphere",
+          "extent",
+          "Surface"
+        ]
+      }
+    },
+    {
+      "id": "PM-000593",
+      "name": "Elliptic Paraboloid",
+      "ja": "楕円放物面",
+      "technology": "canvas2d",
+      "category": "Surface",
+      "key": "curvature",
+      "label": "曲率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "curvature": 50
+      },
+      "description": "Elliptic Paraboloid particle visualization",
+      "descriptionJa": "楕円放物面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "楕円放物面",
+          "曲率"
+        ],
+        "en": [
+          "Elliptic Paraboloid",
+          "curvature",
+          "Surface"
+        ]
+      }
+    },
+    {
+      "id": "PM-000594",
+      "name": "Hyperbolic Paraboloid",
+      "ja": "双曲放物面",
+      "technology": "canvas2d",
+      "category": "Surface",
+      "key": "curvature",
+      "label": "曲率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "curvature": 50
+      },
+      "description": "Hyperbolic Paraboloid particle visualization",
+      "descriptionJa": "双曲放物面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "双曲放物面",
+          "曲率"
+        ],
+        "en": [
+          "Hyperbolic Paraboloid",
+          "curvature",
+          "Surface"
+        ]
+      }
+    },
+    {
+      "id": "PM-000595",
+      "name": "Superellipsoid",
+      "ja": "超楕円体",
+      "technology": "canvas2d",
+      "category": "Surface",
+      "key": "exponent",
+      "label": "指数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "exponent": 50
+      },
+      "description": "Superellipsoid particle visualization",
+      "descriptionJa": "超楕円体の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "超楕円体",
+          "指数"
+        ],
+        "en": [
+          "Superellipsoid",
+          "exponent",
+          "Surface"
+        ]
+      }
+    },
+    {
+      "id": "PM-000596",
+      "name": "Triaxial Ellipsoid",
+      "ja": "三軸楕円体",
+      "technology": "canvas2d",
+      "category": "Surface",
+      "key": "axis",
+      "label": "軸比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "axis": 50
+      },
+      "description": "Triaxial Ellipsoid particle visualization",
+      "descriptionJa": "三軸楕円体の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "三軸楕円体",
+          "軸比"
+        ],
+        "en": [
+          "Triaxial Ellipsoid",
+          "axis",
+          "Surface"
+        ]
+      }
+    },
+    {
+      "id": "PM-000597",
+      "name": "Conical Helix Surface",
+      "ja": "円錐螺旋面",
+      "technology": "canvas2d",
+      "category": "Surface",
+      "key": "pitch",
+      "label": "螺旋ピッチ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "pitch": 50
+      },
+      "description": "Conical Helix Surface particle visualization",
+      "descriptionJa": "円錐螺旋面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "円錐螺旋面",
+          "螺旋ピッチ"
+        ],
+        "en": [
+          "Conical Helix Surface",
+          "pitch",
+          "Surface"
+        ]
+      }
+    },
+    {
+      "id": "PM-000598",
+      "name": "Ruled Twisted Ribbon",
+      "ja": "ねじれ線織面",
+      "technology": "canvas2d",
+      "category": "Surface",
+      "key": "twist",
+      "label": "ねじれ量",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "twist": 50
+      },
+      "description": "Ruled Twisted Ribbon particle visualization",
+      "descriptionJa": "ねじれ線織面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ねじれ線織面",
+          "ねじれ量"
+        ],
+        "en": [
+          "Ruled Twisted Ribbon",
+          "twist",
+          "Surface"
+        ]
+      }
+    },
+    {
+      "id": "PM-000599",
+      "name": "Wave Membrane",
+      "ja": "波動膜曲面",
+      "technology": "canvas2d",
+      "category": "Surface",
+      "key": "frequency",
+      "label": "波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "frequency": 50
+      },
+      "description": "Wave Membrane particle visualization",
+      "descriptionJa": "波動膜曲面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "波動膜曲面",
+          "波数"
+        ],
+        "en": [
+          "Wave Membrane",
+          "frequency",
+          "Surface"
+        ]
+      }
+    },
+    {
+      "id": "PM-000600",
+      "name": "Spherical Cap Projection",
+      "ja": "球冠投影",
+      "technology": "canvas2d",
+      "category": "Surface",
+      "key": "aperture",
+      "label": "開口角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a9dcff",
+        "aperture": 50
+      },
+      "description": "Spherical Cap Projection particle visualization",
+      "descriptionJa": "球冠投影の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "球冠投影",
+          "開口角"
+        ],
+        "en": [
+          "Spherical Cap Projection",
+          "aperture",
+          "Surface"
+        ]
+      }
+    }
+  ]
+}

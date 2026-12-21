@@ -1,0 +1,295 @@
+{
+  "version": "4.6.8",
+  "effects": [
+    {
+      "id": "PM-000571",
+      "name": "Complex Squaring",
+      "ja": "複素二乗写像",
+      "technology": "canvas2d",
+      "category": "Complex",
+      "key": "blend",
+      "label": "写像強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c3b8ff",
+        "blend": 50
+      },
+      "description": "Complex Squaring particle visualization",
+      "descriptionJa": "複素二乗写像の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "複素二乗写像",
+          "写像強度"
+        ],
+        "en": [
+          "Complex Squaring",
+          "blend",
+          "Complex"
+        ]
+      }
+    },
+    {
+      "id": "PM-000572",
+      "name": "Complex Inversion",
+      "ja": "複素反転写像",
+      "technology": "canvas2d",
+      "category": "Complex",
+      "key": "blend",
+      "label": "写像強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c3b8ff",
+        "blend": 50
+      },
+      "description": "Complex Inversion particle visualization",
+      "descriptionJa": "複素反転写像の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "複素反転写像",
+          "写像強度"
+        ],
+        "en": [
+          "Complex Inversion",
+          "blend",
+          "Complex"
+        ]
+      }
+    },
+    {
+      "id": "PM-000573",
+      "name": "Joukowski Mapping",
+      "ja": "ジューコフスキー写像",
+      "technology": "canvas2d",
+      "category": "Complex",
+      "key": "blend",
+      "label": "写像強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c3b8ff",
+        "blend": 50
+      },
+      "description": "Joukowski Mapping particle visualization",
+      "descriptionJa": "ジューコフスキー写像の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ジューコフスキー写像",
+          "写像強度"
+        ],
+        "en": [
+          "Joukowski Mapping",
+          "blend",
+          "Complex"
+        ]
+      }
+    },
+    {
+      "id": "PM-000574",
+      "name": "Complex Exponential",
+      "ja": "複素指数写像",
+      "technology": "canvas2d",
+      "category": "Complex",
+      "key": "blend",
+      "label": "写像強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c3b8ff",
+        "blend": 50
+      },
+      "description": "Complex Exponential particle visualization",
+      "descriptionJa": "複素指数写像の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "複素指数写像",
+          "写像強度"
+        ],
+        "en": [
+          "Complex Exponential",
+          "blend",
+          "Complex"
+        ]
+      }
+    },
+    {
+      "id": "PM-000575",
+      "name": "Complex Sine",
+      "ja": "複素正弦写像",
+      "technology": "canvas2d",
+      "category": "Complex",
+      "key": "blend",
+      "label": "写像強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c3b8ff",
+        "blend": 50
+      },
+      "description": "Complex Sine particle visualization",
+      "descriptionJa": "複素正弦写像の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "複素正弦写像",
+          "写像強度"
+        ],
+        "en": [
+          "Complex Sine",
+          "blend",
+          "Complex"
+        ]
+      }
+    },
+    {
+      "id": "PM-000576",
+      "name": "Complex Cosine",
+      "ja": "複素余弦写像",
+      "technology": "canvas2d",
+      "category": "Complex",
+      "key": "blend",
+      "label": "写像強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c3b8ff",
+        "blend": 50
+      },
+      "description": "Complex Cosine particle visualization",
+      "descriptionJa": "複素余弦写像の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "複素余弦写像",
+          "写像強度"
+        ],
+        "en": [
+          "Complex Cosine",
+          "blend",
+          "Complex"
+        ]
+      }
+    },
+    {
+      "id": "PM-000577",
+      "name": "Complex Logarithm",
+      "ja": "複素対数写像",
+      "technology": "canvas2d",
+      "category": "Complex",
+      "key": "blend",
+      "label": "写像強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c3b8ff",
+        "blend": 50
+      },
+      "description": "Complex Logarithm particle visualization",
+      "descriptionJa": "複素対数写像の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "複素対数写像",
+          "写像強度"
+        ],
+        "en": [
+          "Complex Logarithm",
+          "blend",
+          "Complex"
+        ]
+      }
+    },
+    {
+      "id": "PM-000578",
+      "name": "Complex Square Root",
+      "ja": "複素平方根写像",
+      "technology": "canvas2d",
+      "category": "Complex",
+      "key": "blend",
+      "label": "写像強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c3b8ff",
+        "blend": 50
+      },
+      "description": "Complex Square Root particle visualization",
+      "descriptionJa": "複素平方根写像の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "複素平方根写像",
+          "写像強度"
+        ],
+        "en": [
+          "Complex Square Root",
+          "blend",
+          "Complex"
+        ]
+      }
+    },
+    {
+      "id": "PM-000579",
+      "name": "Cayley Transform",
+      "ja": "ケイリー変換",
+      "technology": "canvas2d",
+      "category": "Complex",
+      "key": "blend",
+      "label": "写像強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c3b8ff",
+        "blend": 50
+      },
+      "description": "Cayley Transform particle visualization",
+      "descriptionJa": "ケイリー変換の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ケイリー変換",
+          "写像強度"
+        ],
+        "en": [
+          "Cayley Transform",
+          "blend",
+          "Complex"
+        ]
+      }
+    },
+    {
+      "id": "PM-000580",
+      "name": "Complex Hyperbolic Tangent",
+      "ja": "複素双曲線正接",
+      "technology": "canvas2d",
+      "category": "Complex",
+      "key": "blend",
+      "label": "写像強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c3b8ff",
+        "blend": 50
+      },
+      "description": "Complex Hyperbolic Tangent particle visualization",
+      "descriptionJa": "複素双曲線正接の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "複素双曲線正接",
+          "写像強度"
+        ],
+        "en": [
+          "Complex Hyperbolic Tangent",
+          "blend",
+          "Complex"
+        ]
+      }
+    }
+  ]
+}

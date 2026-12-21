@@ -1,0 +1,295 @@
+{
+  "version": "4.6.9",
+  "effects": [
+    {
+      "id": "PM-000581",
+      "name": "Gradient Descent",
+      "ja": "勾配降下法",
+      "technology": "canvas2d",
+      "category": "Optimization",
+      "key": "step",
+      "label": "学習率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffb9d1",
+        "step": 50
+      },
+      "description": "Gradient Descent particle visualization",
+      "descriptionJa": "勾配降下法の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "勾配降下法",
+          "学習率"
+        ],
+        "en": [
+          "Gradient Descent",
+          "step",
+          "Optimization"
+        ]
+      }
+    },
+    {
+      "id": "PM-000582",
+      "name": "Momentum Descent",
+      "ja": "モーメンタム法",
+      "technology": "canvas2d",
+      "category": "Optimization",
+      "key": "step",
+      "label": "学習率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffb9d1",
+        "step": 50
+      },
+      "description": "Momentum Descent particle visualization",
+      "descriptionJa": "モーメンタム法の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "モーメンタム法",
+          "学習率"
+        ],
+        "en": [
+          "Momentum Descent",
+          "step",
+          "Optimization"
+        ]
+      }
+    },
+    {
+      "id": "PM-000583",
+      "name": "AdaGrad",
+      "ja": "AdaGrad最適化",
+      "technology": "canvas2d",
+      "category": "Optimization",
+      "key": "step",
+      "label": "学習率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffb9d1",
+        "step": 50
+      },
+      "description": "AdaGrad particle visualization",
+      "descriptionJa": "AdaGrad最適化の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "AdaGrad最適化",
+          "学習率"
+        ],
+        "en": [
+          "AdaGrad",
+          "step",
+          "Optimization"
+        ]
+      }
+    },
+    {
+      "id": "PM-000584",
+      "name": "RMSProp",
+      "ja": "RMSProp最適化",
+      "technology": "canvas2d",
+      "category": "Optimization",
+      "key": "step",
+      "label": "学習率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffb9d1",
+        "step": 50
+      },
+      "description": "RMSProp particle visualization",
+      "descriptionJa": "RMSProp最適化の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "RMSProp最適化",
+          "学習率"
+        ],
+        "en": [
+          "RMSProp",
+          "step",
+          "Optimization"
+        ]
+      }
+    },
+    {
+      "id": "PM-000585",
+      "name": "Coordinate Descent",
+      "ja": "座標降下法",
+      "technology": "canvas2d",
+      "category": "Optimization",
+      "key": "step",
+      "label": "更新幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffb9d1",
+        "step": 50
+      },
+      "description": "Coordinate Descent particle visualization",
+      "descriptionJa": "座標降下法の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "座標降下法",
+          "更新幅"
+        ],
+        "en": [
+          "Coordinate Descent",
+          "step",
+          "Optimization"
+        ]
+      }
+    },
+    {
+      "id": "PM-000586",
+      "name": "Simulated Annealing",
+      "ja": "焼きなまし法",
+      "technology": "canvas2d",
+      "category": "Optimization",
+      "key": "step",
+      "label": "探索温度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffb9d1",
+        "step": 50
+      },
+      "description": "Simulated Annealing particle visualization",
+      "descriptionJa": "焼きなまし法の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "焼きなまし法",
+          "探索温度"
+        ],
+        "en": [
+          "Simulated Annealing",
+          "step",
+          "Optimization"
+        ]
+      }
+    },
+    {
+      "id": "PM-000587",
+      "name": "Random Search",
+      "ja": "ランダム探索",
+      "technology": "canvas2d",
+      "category": "Optimization",
+      "key": "step",
+      "label": "探索幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffb9d1",
+        "step": 50
+      },
+      "description": "Random Search particle visualization",
+      "descriptionJa": "ランダム探索の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ランダム探索",
+          "探索幅"
+        ],
+        "en": [
+          "Random Search",
+          "step",
+          "Optimization"
+        ]
+      }
+    },
+    {
+      "id": "PM-000588",
+      "name": "Newton Diagonal",
+      "ja": "対角ニュートン法",
+      "technology": "canvas2d",
+      "category": "Optimization",
+      "key": "step",
+      "label": "更新率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffb9d1",
+        "step": 50
+      },
+      "description": "Newton Diagonal particle visualization",
+      "descriptionJa": "対角ニュートン法の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "対角ニュートン法",
+          "更新率"
+        ],
+        "en": [
+          "Newton Diagonal",
+          "step",
+          "Optimization"
+        ]
+      }
+    },
+    {
+      "id": "PM-000589",
+      "name": "Sign Gradient",
+      "ja": "符号勾配法",
+      "technology": "canvas2d",
+      "category": "Optimization",
+      "key": "step",
+      "label": "更新幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffb9d1",
+        "step": 50
+      },
+      "description": "Sign Gradient particle visualization",
+      "descriptionJa": "符号勾配法の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "符号勾配法",
+          "更新幅"
+        ],
+        "en": [
+          "Sign Gradient",
+          "step",
+          "Optimization"
+        ]
+      }
+    },
+    {
+      "id": "PM-000590",
+      "name": "Particle Swarm Search",
+      "ja": "粒子群探索",
+      "technology": "canvas2d",
+      "category": "Optimization",
+      "key": "step",
+      "label": "追従係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffb9d1",
+        "step": 50
+      },
+      "description": "Particle Swarm Search particle visualization",
+      "descriptionJa": "粒子群探索の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子群探索",
+          "追従係数"
+        ],
+        "en": [
+          "Particle Swarm Search",
+          "step",
+          "Optimization"
+        ]
+      }
+    }
+  ]
+}

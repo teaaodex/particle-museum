@@ -1,0 +1,295 @@
+{
+  "version": "4.6.7",
+  "effects": [
+    {
+      "id": "PM-000561",
+      "name": "Ulam Prime Spiral",
+      "ja": "ウラム素数螺旋",
+      "technology": "canvas2d",
+      "category": "Number Theory",
+      "key": "scale",
+      "label": "螺旋密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39a",
+        "scale": 50
+      },
+      "description": "Ulam Prime Spiral particle visualization",
+      "descriptionJa": "ウラム素数螺旋の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ウラム素数螺旋",
+          "螺旋密度"
+        ],
+        "en": [
+          "Ulam Prime Spiral",
+          "scale",
+          "Number Theory"
+        ]
+      }
+    },
+    {
+      "id": "PM-000562",
+      "name": "Modular Multiplication",
+      "ja": "剰余乗算弦",
+      "technology": "canvas2d",
+      "category": "Number Theory",
+      "key": "multiplier",
+      "label": "乗数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39a",
+        "multiplier": 50
+      },
+      "description": "Modular Multiplication particle visualization",
+      "descriptionJa": "剰余乗算弦の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "剰余乗算弦",
+          "乗数"
+        ],
+        "en": [
+          "Modular Multiplication",
+          "multiplier",
+          "Number Theory"
+        ]
+      }
+    },
+    {
+      "id": "PM-000563",
+      "name": "Quadratic Residue Grid",
+      "ja": "平方剰余格子",
+      "technology": "canvas2d",
+      "category": "Number Theory",
+      "key": "modulus",
+      "label": "法",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39a",
+        "modulus": 50
+      },
+      "description": "Quadratic Residue Grid particle visualization",
+      "descriptionJa": "平方剰余格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "平方剰余格子",
+          "法"
+        ],
+        "en": [
+          "Quadratic Residue Grid",
+          "modulus",
+          "Number Theory"
+        ]
+      }
+    },
+    {
+      "id": "PM-000564",
+      "name": "Pascal Modular Triangle",
+      "ja": "パスカル剰余三角",
+      "technology": "canvas2d",
+      "category": "Number Theory",
+      "key": "modulus",
+      "label": "法",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39a",
+        "modulus": 50
+      },
+      "description": "Pascal Modular Triangle particle visualization",
+      "descriptionJa": "パスカル剰余三角の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "パスカル剰余三角",
+          "法"
+        ],
+        "en": [
+          "Pascal Modular Triangle",
+          "modulus",
+          "Number Theory"
+        ]
+      }
+    },
+    {
+      "id": "PM-000565",
+      "name": "Euclidean GCD Grid",
+      "ja": "ユークリッド互除格子",
+      "technology": "canvas2d",
+      "category": "Number Theory",
+      "key": "extent",
+      "label": "整数範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39a",
+        "extent": 50
+      },
+      "description": "Euclidean GCD Grid particle visualization",
+      "descriptionJa": "ユークリッド互除格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ユークリッド互除格子",
+          "整数範囲"
+        ],
+        "en": [
+          "Euclidean GCD Grid",
+          "extent",
+          "Number Theory"
+        ]
+      }
+    },
+    {
+      "id": "PM-000566",
+      "name": "Totient Radial Field",
+      "ja": "オイラー関数放射場",
+      "technology": "canvas2d",
+      "category": "Number Theory",
+      "key": "extent",
+      "label": "整数範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39a",
+        "extent": 50
+      },
+      "description": "Totient Radial Field particle visualization",
+      "descriptionJa": "オイラー関数放射場の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "オイラー関数放射場",
+          "整数範囲"
+        ],
+        "en": [
+          "Totient Radial Field",
+          "extent",
+          "Number Theory"
+        ]
+      }
+    },
+    {
+      "id": "PM-000567",
+      "name": "Continued Fraction Steps",
+      "ja": "連分数近似点",
+      "technology": "canvas2d",
+      "category": "Number Theory",
+      "key": "irrational",
+      "label": "無理数係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39a",
+        "irrational": 50
+      },
+      "description": "Continued Fraction Steps particle visualization",
+      "descriptionJa": "連分数近似点の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "連分数近似点",
+          "無理数係数"
+        ],
+        "en": [
+          "Continued Fraction Steps",
+          "irrational",
+          "Number Theory"
+        ]
+      }
+    },
+    {
+      "id": "PM-000568",
+      "name": "Divisor Lattice",
+      "ja": "約数格子",
+      "technology": "canvas2d",
+      "category": "Number Theory",
+      "key": "extent",
+      "label": "整数範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39a",
+        "extent": 50
+      },
+      "description": "Divisor Lattice particle visualization",
+      "descriptionJa": "約数格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "約数格子",
+          "整数範囲"
+        ],
+        "en": [
+          "Divisor Lattice",
+          "extent",
+          "Number Theory"
+        ]
+      }
+    },
+    {
+      "id": "PM-000569",
+      "name": "Stern Brocot Fractions",
+      "ja": "スターン・ブロコ木",
+      "technology": "canvas2d",
+      "category": "Number Theory",
+      "key": "depth",
+      "label": "木の深さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39a",
+        "depth": 50
+      },
+      "description": "Stern Brocot Fractions particle visualization",
+      "descriptionJa": "スターン・ブロコ木の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "スターン・ブロコ木",
+          "木の深さ"
+        ],
+        "en": [
+          "Stern Brocot Fractions",
+          "depth",
+          "Number Theory"
+        ]
+      }
+    },
+    {
+      "id": "PM-000570",
+      "name": "Kronecker Sequence",
+      "ja": "クロネッカー列",
+      "technology": "canvas2d",
+      "category": "Number Theory",
+      "key": "rotation",
+      "label": "回転係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffd39a",
+        "rotation": 50
+      },
+      "description": "Kronecker Sequence particle visualization",
+      "descriptionJa": "クロネッカー列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "クロネッカー列",
+          "回転係数"
+        ],
+        "en": [
+          "Kronecker Sequence",
+          "rotation",
+          "Number Theory"
+        ]
+      }
+    }
+  ]
+}

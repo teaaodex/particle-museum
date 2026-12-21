@@ -1,0 +1,295 @@
+{
+  "version": "4.6.6",
+  "effects": [
+    {
+      "id": "PM-000551",
+      "name": "Van der Pol Oscillator",
+      "ja": "ファンデルポール振動子",
+      "technology": "canvas2d",
+      "category": "Dynamics",
+      "key": "mu",
+      "label": "非線形減衰",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9ae5ce",
+        "mu": 50
+      },
+      "description": "Van der Pol Oscillator particle visualization",
+      "descriptionJa": "ファンデルポール振動子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ファンデルポール振動子",
+          "非線形減衰"
+        ],
+        "en": [
+          "Van der Pol Oscillator",
+          "mu",
+          "Dynamics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000552",
+      "name": "Duffing Oscillator",
+      "ja": "ダフィング振動子",
+      "technology": "canvas2d",
+      "category": "Dynamics",
+      "key": "drive",
+      "label": "駆動強度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9ae5ce",
+        "drive": 50
+      },
+      "description": "Duffing Oscillator particle visualization",
+      "descriptionJa": "ダフィング振動子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ダフィング振動子",
+          "駆動強度"
+        ],
+        "en": [
+          "Duffing Oscillator",
+          "drive",
+          "Dynamics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000553",
+      "name": "FitzHugh Nagumo",
+      "ja": "フィッツヒュー・南雲系",
+      "technology": "canvas2d",
+      "category": "Dynamics",
+      "key": "current",
+      "label": "入力電流",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9ae5ce",
+        "current": 50
+      },
+      "description": "FitzHugh Nagumo particle visualization",
+      "descriptionJa": "フィッツヒュー・南雲系の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "フィッツヒュー・南雲系",
+          "入力電流"
+        ],
+        "en": [
+          "FitzHugh Nagumo",
+          "current",
+          "Dynamics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000554",
+      "name": "Lotka Volterra",
+      "ja": "ロトカ・ヴォルテラ系",
+      "technology": "canvas2d",
+      "category": "Dynamics",
+      "key": "growth",
+      "label": "増殖係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9ae5ce",
+        "growth": 50
+      },
+      "description": "Lotka Volterra particle visualization",
+      "descriptionJa": "ロトカ・ヴォルテラ系の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ロトカ・ヴォルテラ系",
+          "増殖係数"
+        ],
+        "en": [
+          "Lotka Volterra",
+          "growth",
+          "Dynamics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000555",
+      "name": "Brusselator",
+      "ja": "ブリュッセレーター",
+      "technology": "canvas2d",
+      "category": "Dynamics",
+      "key": "feed",
+      "label": "供給係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9ae5ce",
+        "feed": 50
+      },
+      "description": "Brusselator particle visualization",
+      "descriptionJa": "ブリュッセレーターの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ブリュッセレーター",
+          "供給係数"
+        ],
+        "en": [
+          "Brusselator",
+          "feed",
+          "Dynamics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000556",
+      "name": "Rayleigh Oscillator",
+      "ja": "レイリー振動子",
+      "technology": "canvas2d",
+      "category": "Dynamics",
+      "key": "gain",
+      "label": "増幅係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9ae5ce",
+        "gain": 50
+      },
+      "description": "Rayleigh Oscillator particle visualization",
+      "descriptionJa": "レイリー振動子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "レイリー振動子",
+          "増幅係数"
+        ],
+        "en": [
+          "Rayleigh Oscillator",
+          "gain",
+          "Dynamics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000557",
+      "name": "Selkov Glycolysis",
+      "ja": "セルコフ解糖系",
+      "technology": "canvas2d",
+      "category": "Dynamics",
+      "key": "feed",
+      "label": "供給速度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9ae5ce",
+        "feed": 50
+      },
+      "description": "Selkov Glycolysis particle visualization",
+      "descriptionJa": "セルコフ解糖系の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "セルコフ解糖系",
+          "供給速度"
+        ],
+        "en": [
+          "Selkov Glycolysis",
+          "feed",
+          "Dynamics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000558",
+      "name": "Damped Pendulum Phase",
+      "ja": "減衰振り子位相",
+      "technology": "canvas2d",
+      "category": "Dynamics",
+      "key": "damping",
+      "label": "減衰率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9ae5ce",
+        "damping": 50
+      },
+      "description": "Damped Pendulum Phase particle visualization",
+      "descriptionJa": "減衰振り子位相の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "減衰振り子位相",
+          "減衰率"
+        ],
+        "en": [
+          "Damped Pendulum Phase",
+          "damping",
+          "Dynamics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000559",
+      "name": "Hopf Normal Form",
+      "ja": "ホップ分岐標準形",
+      "technology": "canvas2d",
+      "category": "Dynamics",
+      "key": "growth",
+      "label": "成長率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9ae5ce",
+        "growth": 50
+      },
+      "description": "Hopf Normal Form particle visualization",
+      "descriptionJa": "ホップ分岐標準形の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ホップ分岐標準形",
+          "成長率"
+        ],
+        "en": [
+          "Hopf Normal Form",
+          "growth",
+          "Dynamics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000560",
+      "name": "Saddle Node Flow",
+      "ja": "サドルノード流",
+      "technology": "canvas2d",
+      "category": "Dynamics",
+      "key": "offset",
+      "label": "分岐係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#9ae5ce",
+        "offset": 50
+      },
+      "description": "Saddle Node Flow particle visualization",
+      "descriptionJa": "サドルノード流の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "サドルノード流",
+          "分岐係数"
+        ],
+        "en": [
+          "Saddle Node Flow",
+          "offset",
+          "Dynamics"
+        ]
+      }
+    }
+  ]
+}
