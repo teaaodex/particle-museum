@@ -6,8 +6,12 @@ const report=[];
 try{
  const page=await browser.newPage({viewport:{width:1440,height:900}});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.addInitScript(()=>{localStorage.clear()});
+ await page.route('**/library/**/index.html',async route=>{await route.continue()});
  await page.goto('http://127.0.0.1:8765/index-streaming.html');
  await page.waitForFunction(()=>parseInt(document.querySelector('#count').textContent)===1000);
+ await page.evaluate(()=>{prefs.autoplay=false;sync();clearPreviews()});
+ await page.waitForTimeout(300);
  const result=await page.evaluate(async()=>{
   const ids=JSON.parse(document.querySelector('#particle-catalog').textContent).effects.map(d=>d.id);
   const samples=[];
