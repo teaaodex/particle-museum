@@ -1,0 +1,295 @@
+{
+  "version": "5.0",
+  "effects": [
+    {
+      "id": "PM-000991",
+      "name": "Constellation Loom",
+      "ja": "星座の織機",
+      "technology": "canvas2d",
+      "category": "Particle Museum Finale",
+      "key": "connections",
+      "label": "接続数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "connections": 50
+      },
+      "description": "Stylized Constellation Loom particle visualization",
+      "descriptionJa": "星座の織機の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "星座の織機",
+          "接続数"
+        ],
+        "en": [
+          "Constellation Loom",
+          "connections",
+          "Particle Museum Finale"
+        ]
+      }
+    },
+    {
+      "id": "PM-000992",
+      "name": "Prismatic Orbit Garden",
+      "ja": "プリズム軌道庭園",
+      "technology": "canvas2d",
+      "category": "Particle Museum Finale",
+      "key": "orbits",
+      "label": "軌道数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "orbits": 50
+      },
+      "description": "Stylized Prismatic Orbit Garden particle visualization",
+      "descriptionJa": "プリズム軌道庭園の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "プリズム軌道庭園",
+          "軌道数"
+        ],
+        "en": [
+          "Prismatic Orbit Garden",
+          "orbits",
+          "Particle Museum Finale"
+        ]
+      }
+    },
+    {
+      "id": "PM-000993",
+      "name": "Infinite Ribbon Gallery",
+      "ja": "無限リボン回廊",
+      "technology": "canvas2d",
+      "category": "Particle Museum Finale",
+      "key": "twist",
+      "label": "ねじれ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "twist": 50
+      },
+      "description": "Stylized Infinite Ribbon Gallery particle visualization",
+      "descriptionJa": "無限リボン回廊の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "無限リボン回廊",
+          "ねじれ"
+        ],
+        "en": [
+          "Infinite Ribbon Gallery",
+          "twist",
+          "Particle Museum Finale"
+        ]
+      }
+    },
+    {
+      "id": "PM-000994",
+      "name": "Harmonic Blossom",
+      "ja": "調和の花",
+      "technology": "canvas2d",
+      "category": "Particle Museum Finale",
+      "key": "harmonics",
+      "label": "高調波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "harmonics": 50
+      },
+      "description": "Stylized Harmonic Blossom particle visualization",
+      "descriptionJa": "調和の花の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "調和の花",
+          "高調波数"
+        ],
+        "en": [
+          "Harmonic Blossom",
+          "harmonics",
+          "Particle Museum Finale"
+        ]
+      }
+    },
+    {
+      "id": "PM-000995",
+      "name": "Geometric Aurora",
+      "ja": "幾何学オーロラ",
+      "technology": "canvas2d",
+      "category": "Particle Museum Finale",
+      "key": "layers",
+      "label": "層数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "layers": 50
+      },
+      "description": "Stylized Geometric Aurora particle visualization",
+      "descriptionJa": "幾何学オーロラの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "幾何学オーロラ",
+          "層数"
+        ],
+        "en": [
+          "Geometric Aurora",
+          "layers",
+          "Particle Museum Finale"
+        ]
+      }
+    },
+    {
+      "id": "PM-000996",
+      "name": "Celestial Kaleidoscope",
+      "ja": "天球万華鏡",
+      "technology": "canvas2d",
+      "category": "Particle Museum Finale",
+      "key": "symmetry",
+      "label": "対称数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "symmetry": 50
+      },
+      "description": "Stylized Celestial Kaleidoscope particle visualization",
+      "descriptionJa": "天球万華鏡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "天球万華鏡",
+          "対称数"
+        ],
+        "en": [
+          "Celestial Kaleidoscope",
+          "symmetry",
+          "Particle Museum Finale"
+        ]
+      }
+    },
+    {
+      "id": "PM-000997",
+      "name": "Fractal Light Canopy",
+      "ja": "フラクタル光冠",
+      "technology": "canvas2d",
+      "category": "Particle Museum Finale",
+      "key": "depth",
+      "label": "分岐深度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "depth": 50
+      },
+      "description": "Stylized Fractal Light Canopy particle visualization",
+      "descriptionJa": "フラクタル光冠の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "フラクタル光冠",
+          "分岐深度"
+        ],
+        "en": [
+          "Fractal Light Canopy",
+          "depth",
+          "Particle Museum Finale"
+        ]
+      }
+    },
+    {
+      "id": "PM-000998",
+      "name": "Particle Galaxy Tapestry",
+      "ja": "粒子銀河織物",
+      "technology": "canvas2d",
+      "category": "Particle Museum Finale",
+      "key": "arms",
+      "label": "腕数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "arms": 50
+      },
+      "description": "Stylized Particle Galaxy Tapestry particle visualization",
+      "descriptionJa": "粒子銀河織物の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子銀河織物",
+          "腕数"
+        ],
+        "en": [
+          "Particle Galaxy Tapestry",
+          "arms",
+          "Particle Museum Finale"
+        ]
+      }
+    },
+    {
+      "id": "PM-000999",
+      "name": "Museum Mosaic Sphere",
+      "ja": "ミュージアムモザイク球",
+      "technology": "canvas2d",
+      "category": "Particle Museum Finale",
+      "key": "bands",
+      "label": "帯数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "bands": 50
+      },
+      "description": "Stylized Museum Mosaic Sphere particle visualization",
+      "descriptionJa": "ミュージアムモザイク球の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ミュージアムモザイク球",
+          "帯数"
+        ],
+        "en": [
+          "Museum Mosaic Sphere",
+          "bands",
+          "Particle Museum Finale"
+        ]
+      }
+    },
+    {
+      "id": "PM-001000",
+      "name": "Millennium Particle Crown",
+      "ja": "千の粒子の冠",
+      "technology": "canvas2d",
+      "category": "Particle Museum Finale",
+      "key": "complexity",
+      "label": "構造複雑度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "complexity": 50
+      },
+      "description": "Stylized Millennium Particle Crown particle visualization",
+      "descriptionJa": "千の粒子の冠の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "千の粒子の冠",
+          "構造複雑度"
+        ],
+        "en": [
+          "Millennium Particle Crown",
+          "complexity",
+          "Particle Museum Finale"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "version": "4.9.16",
+  "effects": [
+    {
+      "id": "PM-000951",
+      "name": "Frenet Frame Trace",
+      "ja": "フレネ標構軌跡",
+      "technology": "canvas2d",
+      "category": "Differential Geometry",
+      "key": "pitch",
+      "label": "ピッチ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "pitch": 50
+      },
+      "description": "Stylized Frenet Frame Trace particle visualization",
+      "descriptionJa": "フレネ標構軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "フレネ標構軌跡",
+          "ピッチ"
+        ],
+        "en": [
+          "Frenet Frame Trace",
+          "pitch",
+          "Differential Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000952",
+      "name": "Normal Bundle",
+      "ja": "法線束",
+      "technology": "canvas2d",
+      "category": "Differential Geometry",
+      "key": "length",
+      "label": "法線長",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "length": 50
+      },
+      "description": "Stylized Normal Bundle particle visualization",
+      "descriptionJa": "法線束の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "法線束",
+          "法線長"
+        ],
+        "en": [
+          "Normal Bundle",
+          "length",
+          "Differential Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000953",
+      "name": "Tangent Developable",
+      "ja": "接線可展面",
+      "technology": "canvas2d",
+      "category": "Differential Geometry",
+      "key": "width",
+      "label": "接線幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "width": 50
+      },
+      "description": "Stylized Tangent Developable particle visualization",
+      "descriptionJa": "接線可展面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "接線可展面",
+          "接線幅"
+        ],
+        "en": [
+          "Tangent Developable",
+          "width",
+          "Differential Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000954",
+      "name": "Spherical Parallel Transport Motif",
+      "ja": "球面平行移動風",
+      "technology": "canvas2d",
+      "category": "Differential Geometry",
+      "key": "latitude",
+      "label": "緯度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "latitude": 50
+      },
+      "description": "Stylized Spherical Parallel Transport Motif particle visualization",
+      "descriptionJa": "球面平行移動風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "球面平行移動風",
+          "緯度"
+        ],
+        "en": [
+          "Spherical Parallel Transport Motif",
+          "latitude",
+          "Differential Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000955",
+      "name": "Geodesic Dome Lines",
+      "ja": "測地ドーム線風",
+      "technology": "canvas2d",
+      "category": "Differential Geometry",
+      "key": "density",
+      "label": "分割数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "density": 50
+      },
+      "description": "Stylized Geodesic Dome Lines particle visualization",
+      "descriptionJa": "測地ドーム線風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "測地ドーム線風",
+          "分割数"
+        ],
+        "en": [
+          "Geodesic Dome Lines",
+          "density",
+          "Differential Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000956",
+      "name": "Gaussian Curvature Motif",
+      "ja": "ガウス曲率場風",
+      "technology": "canvas2d",
+      "category": "Differential Geometry",
+      "key": "curvature",
+      "label": "曲率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "curvature": 50
+      },
+      "description": "Stylized Gaussian Curvature Motif particle visualization",
+      "descriptionJa": "ガウス曲率場風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ガウス曲率場風",
+          "曲率"
+        ],
+        "en": [
+          "Gaussian Curvature Motif",
+          "curvature",
+          "Differential Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000957",
+      "name": "Mean Curvature Ribbon",
+      "ja": "平均曲率帯風",
+      "technology": "canvas2d",
+      "category": "Differential Geometry",
+      "key": "bend",
+      "label": "湾曲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "bend": 50
+      },
+      "description": "Stylized Mean Curvature Ribbon particle visualization",
+      "descriptionJa": "平均曲率帯風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "平均曲率帯風",
+          "湾曲"
+        ],
+        "en": [
+          "Mean Curvature Ribbon",
+          "bend",
+          "Differential Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000958",
+      "name": "Surface Normal Fan",
+      "ja": "曲面法線扇",
+      "technology": "canvas2d",
+      "category": "Differential Geometry",
+      "key": "length",
+      "label": "法線長",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "length": 50
+      },
+      "description": "Stylized Surface Normal Fan particle visualization",
+      "descriptionJa": "曲面法線扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "曲面法線扇",
+          "法線長"
+        ],
+        "en": [
+          "Surface Normal Fan",
+          "length",
+          "Differential Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000959",
+      "name": "Ruled Cone Surface",
+      "ja": "線織円錐面",
+      "technology": "canvas2d",
+      "category": "Differential Geometry",
+      "key": "slope",
+      "label": "傾斜",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "slope": 50
+      },
+      "description": "Stylized Ruled Cone Surface particle visualization",
+      "descriptionJa": "線織円錐面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "線織円錐面",
+          "傾斜"
+        ],
+        "en": [
+          "Ruled Cone Surface",
+          "slope",
+          "Differential Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000960",
+      "name": "Minimal Surface Patch Motif",
+      "ja": "極小曲面パッチ風",
+      "technology": "canvas2d",
+      "category": "Differential Geometry",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "scale": 50
+      },
+      "description": "Stylized Minimal Surface Patch Motif particle visualization",
+      "descriptionJa": "極小曲面パッチ風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "極小曲面パッチ風",
+          "尺度"
+        ],
+        "en": [
+          "Minimal Surface Patch Motif",
+          "scale",
+          "Differential Geometry"
+        ]
+      }
+    }
+  ]
+}

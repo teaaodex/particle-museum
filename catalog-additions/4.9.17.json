@@ -1,0 +1,295 @@
+{
+  "version": "4.9.17",
+  "effects": [
+    {
+      "id": "PM-000961",
+      "name": "Entropy Binary Curve",
+      "ja": "二値エントロピー曲線",
+      "technology": "canvas2d",
+      "category": "Information Geometry",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "scale": 50
+      },
+      "description": "Stylized Entropy Binary Curve particle visualization",
+      "descriptionJa": "二値エントロピー曲線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "二値エントロピー曲線",
+          "尺度"
+        ],
+        "en": [
+          "Entropy Binary Curve",
+          "scale",
+          "Information Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000962",
+      "name": "Kullback Leibler Curve",
+      "ja": "KLダイバージェンス曲線",
+      "technology": "canvas2d",
+      "category": "Information Geometry",
+      "key": "reference",
+      "label": "基準確率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "reference": 50
+      },
+      "description": "Stylized Kullback Leibler Curve particle visualization",
+      "descriptionJa": "KLダイバージェンス曲線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "KLダイバージェンス曲線",
+          "基準確率"
+        ],
+        "en": [
+          "Kullback Leibler Curve",
+          "reference",
+          "Information Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000963",
+      "name": "Jensen Shannon Curve",
+      "ja": "JSダイバージェンス曲線",
+      "technology": "canvas2d",
+      "category": "Information Geometry",
+      "key": "reference",
+      "label": "基準確率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "reference": 50
+      },
+      "description": "Stylized Jensen Shannon Curve particle visualization",
+      "descriptionJa": "JSダイバージェンス曲線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "JSダイバージェンス曲線",
+          "基準確率"
+        ],
+        "en": [
+          "Jensen Shannon Curve",
+          "reference",
+          "Information Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000964",
+      "name": "Fisher Metric Trace",
+      "ja": "フィッシャー計量軌跡",
+      "technology": "canvas2d",
+      "category": "Information Geometry",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "scale": 50
+      },
+      "description": "Stylized Fisher Metric Trace particle visualization",
+      "descriptionJa": "フィッシャー計量軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "フィッシャー計量軌跡",
+          "尺度"
+        ],
+        "en": [
+          "Fisher Metric Trace",
+          "scale",
+          "Information Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000965",
+      "name": "Probability Simplex Lines",
+      "ja": "確率単体線群",
+      "technology": "canvas2d",
+      "category": "Information Geometry",
+      "key": "levels",
+      "label": "分割数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "levels": 50
+      },
+      "description": "Stylized Probability Simplex Lines particle visualization",
+      "descriptionJa": "確率単体線群の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "確率単体線群",
+          "分割数"
+        ],
+        "en": [
+          "Probability Simplex Lines",
+          "levels",
+          "Information Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000966",
+      "name": "Softmax Probability Fan",
+      "ja": "ソフトマックス確率扇",
+      "technology": "canvas2d",
+      "category": "Information Geometry",
+      "key": "temperature",
+      "label": "温度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "temperature": 50
+      },
+      "description": "Stylized Softmax Probability Fan particle visualization",
+      "descriptionJa": "ソフトマックス確率扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ソフトマックス確率扇",
+          "温度"
+        ],
+        "en": [
+          "Softmax Probability Fan",
+          "temperature",
+          "Information Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000967",
+      "name": "Log Odds Trace",
+      "ja": "対数オッズ軌跡",
+      "technology": "canvas2d",
+      "category": "Information Geometry",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "scale": 50
+      },
+      "description": "Stylized Log Odds Trace particle visualization",
+      "descriptionJa": "対数オッズ軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "対数オッズ軌跡",
+          "尺度"
+        ],
+        "en": [
+          "Log Odds Trace",
+          "scale",
+          "Information Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000968",
+      "name": "Mutual Information Motif",
+      "ja": "相互情報量風",
+      "technology": "canvas2d",
+      "category": "Information Geometry",
+      "key": "correlation",
+      "label": "相関",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "correlation": 50
+      },
+      "description": "Stylized Mutual Information Motif particle visualization",
+      "descriptionJa": "相互情報量風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "相互情報量風",
+          "相関"
+        ],
+        "en": [
+          "Mutual Information Motif",
+          "correlation",
+          "Information Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000969",
+      "name": "Hellinger Distance Curve",
+      "ja": "ヘリンガー距離曲線",
+      "technology": "canvas2d",
+      "category": "Information Geometry",
+      "key": "reference",
+      "label": "基準確率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "reference": 50
+      },
+      "description": "Stylized Hellinger Distance Curve particle visualization",
+      "descriptionJa": "ヘリンガー距離曲線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ヘリンガー距離曲線",
+          "基準確率"
+        ],
+        "en": [
+          "Hellinger Distance Curve",
+          "reference",
+          "Information Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000970",
+      "name": "Bhattacharyya Coefficient",
+      "ja": "バタチャリヤ係数",
+      "technology": "canvas2d",
+      "category": "Information Geometry",
+      "key": "reference",
+      "label": "基準確率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "reference": 50
+      },
+      "description": "Stylized Bhattacharyya Coefficient particle visualization",
+      "descriptionJa": "バタチャリヤ係数の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "バタチャリヤ係数",
+          "基準確率"
+        ],
+        "en": [
+          "Bhattacharyya Coefficient",
+          "reference",
+          "Information Geometry"
+        ]
+      }
+    }
+  ]
+}

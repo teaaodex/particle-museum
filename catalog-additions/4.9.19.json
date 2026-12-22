@@ -1,0 +1,295 @@
+{
+  "version": "4.9.19",
+  "effects": [
+    {
+      "id": "PM-000981",
+      "name": "Soap Film Interference Motif",
+      "ja": "石鹸膜干渉風",
+      "technology": "canvas2d",
+      "category": "Physical Patterns",
+      "key": "thickness",
+      "label": "膜厚",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "thickness": 50
+      },
+      "description": "Stylized Soap Film Interference Motif particle visualization",
+      "descriptionJa": "石鹸膜干渉風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "石鹸膜干渉風",
+          "膜厚"
+        ],
+        "en": [
+          "Soap Film Interference Motif",
+          "thickness",
+          "Physical Patterns"
+        ]
+      }
+    },
+    {
+      "id": "PM-000982",
+      "name": "Capillary Meniscus",
+      "ja": "毛細管メニスカス",
+      "technology": "canvas2d",
+      "category": "Physical Patterns",
+      "key": "curvature",
+      "label": "曲率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "curvature": 50
+      },
+      "description": "Stylized Capillary Meniscus particle visualization",
+      "descriptionJa": "毛細管メニスカスの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "毛細管メニスカス",
+          "曲率"
+        ],
+        "en": [
+          "Capillary Meniscus",
+          "curvature",
+          "Physical Patterns"
+        ]
+      }
+    },
+    {
+      "id": "PM-000983",
+      "name": "Droplet Contact Angle",
+      "ja": "液滴接触角",
+      "technology": "canvas2d",
+      "category": "Physical Patterns",
+      "key": "angle",
+      "label": "接触角",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "angle": 50
+      },
+      "description": "Stylized Droplet Contact Angle particle visualization",
+      "descriptionJa": "液滴接触角の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "液滴接触角",
+          "接触角"
+        ],
+        "en": [
+          "Droplet Contact Angle",
+          "angle",
+          "Physical Patterns"
+        ]
+      }
+    },
+    {
+      "id": "PM-000984",
+      "name": "Elastic Beam Deflection",
+      "ja": "弾性梁たわみ",
+      "technology": "canvas2d",
+      "category": "Physical Patterns",
+      "key": "load",
+      "label": "荷重係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "load": 50
+      },
+      "description": "Stylized Elastic Beam Deflection particle visualization",
+      "descriptionJa": "弾性梁たわみの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "弾性梁たわみ",
+          "荷重係数"
+        ],
+        "en": [
+          "Elastic Beam Deflection",
+          "load",
+          "Physical Patterns"
+        ]
+      }
+    },
+    {
+      "id": "PM-000985",
+      "name": "Torsion Rod",
+      "ja": "ねじり棒",
+      "technology": "canvas2d",
+      "category": "Physical Patterns",
+      "key": "twist",
+      "label": "ねじり量",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "twist": 50
+      },
+      "description": "Stylized Torsion Rod particle visualization",
+      "descriptionJa": "ねじり棒の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ねじり棒",
+          "ねじり量"
+        ],
+        "en": [
+          "Torsion Rod",
+          "twist",
+          "Physical Patterns"
+        ]
+      }
+    },
+    {
+      "id": "PM-000986",
+      "name": "Buckling Column Motif",
+      "ja": "座屈柱風",
+      "technology": "canvas2d",
+      "category": "Physical Patterns",
+      "key": "amplitude",
+      "label": "振幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "amplitude": 50
+      },
+      "description": "Stylized Buckling Column Motif particle visualization",
+      "descriptionJa": "座屈柱風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "座屈柱風",
+          "振幅"
+        ],
+        "en": [
+          "Buckling Column Motif",
+          "amplitude",
+          "Physical Patterns"
+        ]
+      }
+    },
+    {
+      "id": "PM-000987",
+      "name": "Elastic Wave Polarization",
+      "ja": "弾性波偏極",
+      "technology": "canvas2d",
+      "category": "Physical Patterns",
+      "key": "ratio",
+      "label": "偏極比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "ratio": 50
+      },
+      "description": "Stylized Elastic Wave Polarization particle visualization",
+      "descriptionJa": "弾性波偏極の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "弾性波偏極",
+          "偏極比"
+        ],
+        "en": [
+          "Elastic Wave Polarization",
+          "ratio",
+          "Physical Patterns"
+        ]
+      }
+    },
+    {
+      "id": "PM-000988",
+      "name": "Viscoelastic Relaxation",
+      "ja": "粘弾性緩和",
+      "technology": "canvas2d",
+      "category": "Physical Patterns",
+      "key": "relaxation",
+      "label": "緩和係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "relaxation": 50
+      },
+      "description": "Stylized Viscoelastic Relaxation particle visualization",
+      "descriptionJa": "粘弾性緩和の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粘弾性緩和",
+          "緩和係数"
+        ],
+        "en": [
+          "Viscoelastic Relaxation",
+          "relaxation",
+          "Physical Patterns"
+        ]
+      }
+    },
+    {
+      "id": "PM-000989",
+      "name": "Stress Concentration Motif",
+      "ja": "応力集中風",
+      "technology": "canvas2d",
+      "category": "Physical Patterns",
+      "key": "radius",
+      "label": "孔半径",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "radius": 50
+      },
+      "description": "Stylized Stress Concentration Motif particle visualization",
+      "descriptionJa": "応力集中風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "応力集中風",
+          "孔半径"
+        ],
+        "en": [
+          "Stress Concentration Motif",
+          "radius",
+          "Physical Patterns"
+        ]
+      }
+    },
+    {
+      "id": "PM-000990",
+      "name": "Elastic Ring Modes",
+      "ja": "弾性環振動",
+      "technology": "canvas2d",
+      "category": "Physical Patterns",
+      "key": "mode",
+      "label": "振動次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "mode": 50
+      },
+      "description": "Stylized Elastic Ring Modes particle visualization",
+      "descriptionJa": "弾性環振動の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "弾性環振動",
+          "振動次数"
+        ],
+        "en": [
+          "Elastic Ring Modes",
+          "mode",
+          "Physical Patterns"
+        ]
+      }
+    }
+  ]
+}

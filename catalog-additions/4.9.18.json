@@ -1,0 +1,295 @@
+{
+  "version": "4.9.18",
+  "effects": [
+    {
+      "id": "PM-000971",
+      "name": "Ink Bloom Motif",
+      "ja": "墨のにじみ風",
+      "technology": "canvas2d",
+      "category": "Generative Art",
+      "key": "roughness",
+      "label": "輪郭の粗さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "roughness": 50
+      },
+      "description": "Stylized Ink Bloom Motif particle visualization",
+      "descriptionJa": "墨のにじみ風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "墨のにじみ風",
+          "輪郭の粗さ"
+        ],
+        "en": [
+          "Ink Bloom Motif",
+          "roughness",
+          "Generative Art"
+        ]
+      }
+    },
+    {
+      "id": "PM-000972",
+      "name": "Paper Fiber Field",
+      "ja": "紙繊維場",
+      "technology": "canvas2d",
+      "category": "Generative Art",
+      "key": "length",
+      "label": "繊維長",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "length": 50
+      },
+      "description": "Stylized Paper Fiber Field particle visualization",
+      "descriptionJa": "紙繊維場の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "紙繊維場",
+          "繊維長"
+        ],
+        "en": [
+          "Paper Fiber Field",
+          "length",
+          "Generative Art"
+        ]
+      }
+    },
+    {
+      "id": "PM-000973",
+      "name": "Marbled Ink Ribbons",
+      "ja": "マーブルインク帯",
+      "technology": "canvas2d",
+      "category": "Generative Art",
+      "key": "warp",
+      "label": "歪み",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "warp": 50
+      },
+      "description": "Stylized Marbled Ink Ribbons particle visualization",
+      "descriptionJa": "マーブルインク帯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "マーブルインク帯",
+          "歪み"
+        ],
+        "en": [
+          "Marbled Ink Ribbons",
+          "warp",
+          "Generative Art"
+        ]
+      }
+    },
+    {
+      "id": "PM-000974",
+      "name": "Stippled Gradient",
+      "ja": "点描グラデーション",
+      "technology": "canvas2d",
+      "category": "Generative Art",
+      "key": "contrast",
+      "label": "濃淡",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "contrast": 50
+      },
+      "description": "Stylized Stippled Gradient particle visualization",
+      "descriptionJa": "点描グラデーションの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "点描グラデーション",
+          "濃淡"
+        ],
+        "en": [
+          "Stippled Gradient",
+          "contrast",
+          "Generative Art"
+        ]
+      }
+    },
+    {
+      "id": "PM-000975",
+      "name": "Crosshatch Texture",
+      "ja": "交差ハッチング",
+      "technology": "canvas2d",
+      "category": "Generative Art",
+      "key": "density",
+      "label": "線密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "density": 50
+      },
+      "description": "Stylized Crosshatch Texture particle visualization",
+      "descriptionJa": "交差ハッチングの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "交差ハッチング",
+          "線密度"
+        ],
+        "en": [
+          "Crosshatch Texture",
+          "density",
+          "Generative Art"
+        ]
+      }
+    },
+    {
+      "id": "PM-000976",
+      "name": "Radial Engraving",
+      "ja": "放射彫刻模様",
+      "technology": "canvas2d",
+      "category": "Generative Art",
+      "key": "lines",
+      "label": "線数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "lines": 50
+      },
+      "description": "Stylized Radial Engraving particle visualization",
+      "descriptionJa": "放射彫刻模様の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "放射彫刻模様",
+          "線数"
+        ],
+        "en": [
+          "Radial Engraving",
+          "lines",
+          "Generative Art"
+        ]
+      }
+    },
+    {
+      "id": "PM-000977",
+      "name": "Guilloche Ribbon",
+      "ja": "ギヨシェ帯",
+      "technology": "canvas2d",
+      "category": "Generative Art",
+      "key": "frequency",
+      "label": "波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "frequency": 50
+      },
+      "description": "Stylized Guilloche Ribbon particle visualization",
+      "descriptionJa": "ギヨシェ帯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ギヨシェ帯",
+          "波数"
+        ],
+        "en": [
+          "Guilloche Ribbon",
+          "frequency",
+          "Generative Art"
+        ]
+      }
+    },
+    {
+      "id": "PM-000978",
+      "name": "Op Art Checker Warp",
+      "ja": "オプアート市松変形",
+      "technology": "canvas2d",
+      "category": "Generative Art",
+      "key": "warp",
+      "label": "歪み",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "warp": 50
+      },
+      "description": "Stylized Op Art Checker Warp particle visualization",
+      "descriptionJa": "オプアート市松変形の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "オプアート市松変形",
+          "歪み"
+        ],
+        "en": [
+          "Op Art Checker Warp",
+          "warp",
+          "Generative Art"
+        ]
+      }
+    },
+    {
+      "id": "PM-000979",
+      "name": "Generative Calligraphy Motif",
+      "ja": "生成筆跡風",
+      "technology": "canvas2d",
+      "category": "Generative Art",
+      "key": "width",
+      "label": "筆幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "width": 50
+      },
+      "description": "Stylized Generative Calligraphy Motif particle visualization",
+      "descriptionJa": "生成筆跡風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "生成筆跡風",
+          "筆幅"
+        ],
+        "en": [
+          "Generative Calligraphy Motif",
+          "width",
+          "Generative Art"
+        ]
+      }
+    },
+    {
+      "id": "PM-000980",
+      "name": "Chromatic Ribbon Weave",
+      "ja": "色彩リボン織り",
+      "technology": "canvas2d",
+      "category": "Generative Art",
+      "key": "frequency",
+      "label": "織り周波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "frequency": 50
+      },
+      "description": "Stylized Chromatic Ribbon Weave particle visualization",
+      "descriptionJa": "色彩リボン織りの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "色彩リボン織り",
+          "織り周波数"
+        ],
+        "en": [
+          "Chromatic Ribbon Weave",
+          "frequency",
+          "Generative Art"
+        ]
+      }
+    }
+  ]
+}
