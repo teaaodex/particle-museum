@@ -1,0 +1,295 @@
+{
+  "version": "4.9.11",
+  "effects": [
+    {
+      "id": "PM-000901",
+      "name": "Autocorrelation Trace",
+      "ja": "自己相関軌跡",
+      "technology": "canvas2d",
+      "category": "Signal Geometry",
+      "key": "frequency",
+      "label": "周波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "frequency": 50
+      },
+      "description": "Stylized Autocorrelation Trace particle visualization",
+      "descriptionJa": "自己相関軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "自己相関軌跡",
+          "周波数"
+        ],
+        "en": [
+          "Autocorrelation Trace",
+          "frequency",
+          "Signal Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000902",
+      "name": "Cross Correlation Trace",
+      "ja": "相互相関軌跡",
+      "technology": "canvas2d",
+      "category": "Signal Geometry",
+      "key": "shift",
+      "label": "位相偏移",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "shift": 50
+      },
+      "description": "Stylized Cross Correlation Trace particle visualization",
+      "descriptionJa": "相互相関軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "相互相関軌跡",
+          "位相偏移"
+        ],
+        "en": [
+          "Cross Correlation Trace",
+          "shift",
+          "Signal Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000903",
+      "name": "Sample Hold Steps",
+      "ja": "サンプルホールド階段",
+      "technology": "canvas2d",
+      "category": "Signal Geometry",
+      "key": "samples",
+      "label": "標本数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "samples": 50
+      },
+      "description": "Stylized Sample Hold Steps particle visualization",
+      "descriptionJa": "サンプルホールド階段の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "サンプルホールド階段",
+          "標本数"
+        ],
+        "en": [
+          "Sample Hold Steps",
+          "samples",
+          "Signal Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000904",
+      "name": "Delta Modulation Trace",
+      "ja": "デルタ変調軌跡",
+      "technology": "canvas2d",
+      "category": "Signal Geometry",
+      "key": "step",
+      "label": "刻み幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "step": 50
+      },
+      "description": "Stylized Delta Modulation Trace particle visualization",
+      "descriptionJa": "デルタ変調軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "デルタ変調軌跡",
+          "刻み幅"
+        ],
+        "en": [
+          "Delta Modulation Trace",
+          "step",
+          "Signal Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000905",
+      "name": "Windowed Sine Packet",
+      "ja": "窓付き正弦波束",
+      "technology": "canvas2d",
+      "category": "Signal Geometry",
+      "key": "width",
+      "label": "窓幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "width": 50
+      },
+      "description": "Stylized Windowed Sine Packet particle visualization",
+      "descriptionJa": "窓付き正弦波束の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "窓付き正弦波束",
+          "窓幅"
+        ],
+        "en": [
+          "Windowed Sine Packet",
+          "width",
+          "Signal Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000906",
+      "name": "Spectral Leakage Motif",
+      "ja": "スペクトル漏れ風",
+      "technology": "canvas2d",
+      "category": "Signal Geometry",
+      "key": "offset",
+      "label": "周波数偏移",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "offset": 50
+      },
+      "description": "Stylized Spectral Leakage Motif particle visualization",
+      "descriptionJa": "スペクトル漏れ風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "スペクトル漏れ風",
+          "周波数偏移"
+        ],
+        "en": [
+          "Spectral Leakage Motif",
+          "offset",
+          "Signal Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000907",
+      "name": "Discrete Cosine Basis",
+      "ja": "離散コサイン基底",
+      "technology": "canvas2d",
+      "category": "Signal Geometry",
+      "key": "order",
+      "label": "次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "order": 50
+      },
+      "description": "Stylized Discrete Cosine Basis particle visualization",
+      "descriptionJa": "離散コサイン基底の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "離散コサイン基底",
+          "次数"
+        ],
+        "en": [
+          "Discrete Cosine Basis",
+          "order",
+          "Signal Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000908",
+      "name": "Walsh Basis",
+      "ja": "ウォルシュ基底",
+      "technology": "canvas2d",
+      "category": "Signal Geometry",
+      "key": "order",
+      "label": "次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "order": 50
+      },
+      "description": "Stylized Walsh Basis particle visualization",
+      "descriptionJa": "ウォルシュ基底の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ウォルシュ基底",
+          "次数"
+        ],
+        "en": [
+          "Walsh Basis",
+          "order",
+          "Signal Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000909",
+      "name": "Phase Unwrap Trace",
+      "ja": "位相アンラップ軌跡",
+      "technology": "canvas2d",
+      "category": "Signal Geometry",
+      "key": "slope",
+      "label": "位相傾斜",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "slope": 50
+      },
+      "description": "Stylized Phase Unwrap Trace particle visualization",
+      "descriptionJa": "位相アンラップ軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "位相アンラップ軌跡",
+          "位相傾斜"
+        ],
+        "en": [
+          "Phase Unwrap Trace",
+          "slope",
+          "Signal Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000910",
+      "name": "Quadrature Signal Orbit",
+      "ja": "直交信号軌道",
+      "technology": "canvas2d",
+      "category": "Signal Geometry",
+      "key": "imbalance",
+      "label": "振幅差",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b9dfff",
+        "imbalance": 50
+      },
+      "description": "Stylized Quadrature Signal Orbit particle visualization",
+      "descriptionJa": "直交信号軌道の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "直交信号軌道",
+          "振幅差"
+        ],
+        "en": [
+          "Quadrature Signal Orbit",
+          "imbalance",
+          "Signal Geometry"
+        ]
+      }
+    }
+  ]
+}

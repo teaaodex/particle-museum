@@ -1,0 +1,295 @@
+{
+  "version": "4.9.15",
+  "effects": [
+    {
+      "id": "PM-000941",
+      "name": "Particle Iris Reveal",
+      "ja": "粒子アイリス開閉",
+      "technology": "canvas2d",
+      "category": "Visual Motion",
+      "key": "period",
+      "label": "周期",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f3b7db",
+        "period": 50
+      },
+      "description": "Stylized Particle Iris Reveal particle visualization",
+      "descriptionJa": "粒子アイリス開閉の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子アイリス開閉",
+          "周期"
+        ],
+        "en": [
+          "Particle Iris Reveal",
+          "period",
+          "Visual Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000942",
+      "name": "Particle Curtain Reveal",
+      "ja": "粒子カーテン開閉",
+      "technology": "canvas2d",
+      "category": "Visual Motion",
+      "key": "period",
+      "label": "周期",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f3b7db",
+        "period": 50
+      },
+      "description": "Stylized Particle Curtain Reveal particle visualization",
+      "descriptionJa": "粒子カーテン開閉の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子カーテン開閉",
+          "周期"
+        ],
+        "en": [
+          "Particle Curtain Reveal",
+          "period",
+          "Visual Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000943",
+      "name": "Particle Diamond Wipe",
+      "ja": "粒子菱形ワイプ",
+      "technology": "canvas2d",
+      "category": "Visual Motion",
+      "key": "period",
+      "label": "周期",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f3b7db",
+        "period": 50
+      },
+      "description": "Stylized Particle Diamond Wipe particle visualization",
+      "descriptionJa": "粒子菱形ワイプの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子菱形ワイプ",
+          "周期"
+        ],
+        "en": [
+          "Particle Diamond Wipe",
+          "period",
+          "Visual Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000944",
+      "name": "Particle Checker Reveal",
+      "ja": "粒子市松切替",
+      "technology": "canvas2d",
+      "category": "Visual Motion",
+      "key": "frequency",
+      "label": "切替係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f3b7db",
+        "frequency": 50
+      },
+      "description": "Stylized Particle Checker Reveal particle visualization",
+      "descriptionJa": "粒子市松切替の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子市松切替",
+          "切替係数"
+        ],
+        "en": [
+          "Particle Checker Reveal",
+          "frequency",
+          "Visual Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000945",
+      "name": "Particle Wave Wipe",
+      "ja": "粒子波形ワイプ",
+      "technology": "canvas2d",
+      "category": "Visual Motion",
+      "key": "frequency",
+      "label": "波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f3b7db",
+        "frequency": 50
+      },
+      "description": "Stylized Particle Wave Wipe particle visualization",
+      "descriptionJa": "粒子波形ワイプの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子波形ワイプ",
+          "波数"
+        ],
+        "en": [
+          "Particle Wave Wipe",
+          "frequency",
+          "Visual Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000946",
+      "name": "Particle Radial Sweep",
+      "ja": "粒子放射スイープ",
+      "technology": "canvas2d",
+      "category": "Visual Motion",
+      "key": "speedFactor",
+      "label": "回転係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f3b7db",
+        "speedFactor": 50
+      },
+      "description": "Stylized Particle Radial Sweep particle visualization",
+      "descriptionJa": "粒子放射スイープの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子放射スイープ",
+          "回転係数"
+        ],
+        "en": [
+          "Particle Radial Sweep",
+          "speedFactor",
+          "Visual Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000947",
+      "name": "Particle Tile Flip",
+      "ja": "粒子タイル反転",
+      "technology": "canvas2d",
+      "category": "Visual Motion",
+      "key": "frequency",
+      "label": "反転係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f3b7db",
+        "frequency": 50
+      },
+      "description": "Stylized Particle Tile Flip particle visualization",
+      "descriptionJa": "粒子タイル反転の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子タイル反転",
+          "反転係数"
+        ],
+        "en": [
+          "Particle Tile Flip",
+          "frequency",
+          "Visual Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000948",
+      "name": "Particle Accordion Fold",
+      "ja": "粒子蛇腹折り",
+      "technology": "canvas2d",
+      "category": "Visual Motion",
+      "key": "folds",
+      "label": "折り数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f3b7db",
+        "folds": 50
+      },
+      "description": "Stylized Particle Accordion Fold particle visualization",
+      "descriptionJa": "粒子蛇腹折りの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子蛇腹折り",
+          "折り数"
+        ],
+        "en": [
+          "Particle Accordion Fold",
+          "folds",
+          "Visual Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000949",
+      "name": "Particle Ripple Reveal",
+      "ja": "粒子波紋出現",
+      "technology": "canvas2d",
+      "category": "Visual Motion",
+      "key": "frequency",
+      "label": "波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f3b7db",
+        "frequency": 50
+      },
+      "description": "Stylized Particle Ripple Reveal particle visualization",
+      "descriptionJa": "粒子波紋出現の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子波紋出現",
+          "波数"
+        ],
+        "en": [
+          "Particle Ripple Reveal",
+          "frequency",
+          "Visual Motion"
+        ]
+      }
+    },
+    {
+      "id": "PM-000950",
+      "name": "Particle Mosaic Dissolve",
+      "ja": "粒子モザイク溶解",
+      "technology": "canvas2d",
+      "category": "Visual Motion",
+      "key": "period",
+      "label": "周期",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f3b7db",
+        "period": 50
+      },
+      "description": "Stylized Particle Mosaic Dissolve particle visualization",
+      "descriptionJa": "粒子モザイク溶解の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "粒子モザイク溶解",
+          "周期"
+        ],
+        "en": [
+          "Particle Mosaic Dissolve",
+          "period",
+          "Visual Motion"
+        ]
+      }
+    }
+  ]
+}

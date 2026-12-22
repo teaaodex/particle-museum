@@ -1,0 +1,295 @@
+{
+  "version": "4.9.14",
+  "effects": [
+    {
+      "id": "PM-000931",
+      "name": "Bernoulli Walk",
+      "ja": "ベルヌーイ歩行",
+      "technology": "canvas2d",
+      "category": "Probability Processes",
+      "key": "bias",
+      "label": "偏り",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e4cb",
+        "bias": 50
+      },
+      "description": "Stylized Bernoulli Walk particle visualization",
+      "descriptionJa": "ベルヌーイ歩行の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ベルヌーイ歩行",
+          "偏り"
+        ],
+        "en": [
+          "Bernoulli Walk",
+          "bias",
+          "Probability Processes"
+        ]
+      }
+    },
+    {
+      "id": "PM-000932",
+      "name": "Poisson Counting Path",
+      "ja": "ポアソン計数経路",
+      "technology": "canvas2d",
+      "category": "Probability Processes",
+      "key": "rateLambda",
+      "label": "到着率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e4cb",
+        "rateLambda": 50
+      },
+      "description": "Stylized Poisson Counting Path particle visualization",
+      "descriptionJa": "ポアソン計数経路の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ポアソン計数経路",
+          "到着率"
+        ],
+        "en": [
+          "Poisson Counting Path",
+          "rateLambda",
+          "Probability Processes"
+        ]
+      }
+    },
+    {
+      "id": "PM-000933",
+      "name": "Brownian Bridge",
+      "ja": "ブラウン橋",
+      "technology": "canvas2d",
+      "category": "Probability Processes",
+      "key": "volatility",
+      "label": "変動幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e4cb",
+        "volatility": 50
+      },
+      "description": "Stylized Brownian Bridge particle visualization",
+      "descriptionJa": "ブラウン橋の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ブラウン橋",
+          "変動幅"
+        ],
+        "en": [
+          "Brownian Bridge",
+          "volatility",
+          "Probability Processes"
+        ]
+      }
+    },
+    {
+      "id": "PM-000934",
+      "name": "Ornstein Uhlenbeck Paths",
+      "ja": "オルンシュタイン・ウーレンベック経路",
+      "technology": "canvas2d",
+      "category": "Probability Processes",
+      "key": "reversion",
+      "label": "回帰率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e4cb",
+        "reversion": 50
+      },
+      "description": "Stylized Ornstein Uhlenbeck Paths particle visualization",
+      "descriptionJa": "オルンシュタイン・ウーレンベック経路の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "オルンシュタイン・ウーレンベック経路",
+          "回帰率"
+        ],
+        "en": [
+          "Ornstein Uhlenbeck Paths",
+          "reversion",
+          "Probability Processes"
+        ]
+      }
+    },
+    {
+      "id": "PM-000935",
+      "name": "Geometric Brownian Paths",
+      "ja": "幾何ブラウン経路",
+      "technology": "canvas2d",
+      "category": "Probability Processes",
+      "key": "volatility",
+      "label": "変動幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e4cb",
+        "volatility": 50
+      },
+      "description": "Stylized Geometric Brownian Paths particle visualization",
+      "descriptionJa": "幾何ブラウン経路の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "幾何ブラウン経路",
+          "変動幅"
+        ],
+        "en": [
+          "Geometric Brownian Paths",
+          "volatility",
+          "Probability Processes"
+        ]
+      }
+    },
+    {
+      "id": "PM-000936",
+      "name": "Random Telegraph Signal",
+      "ja": "ランダムテレグラフ信号",
+      "technology": "canvas2d",
+      "category": "Probability Processes",
+      "key": "switching",
+      "label": "切替率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e4cb",
+        "switching": 50
+      },
+      "description": "Stylized Random Telegraph Signal particle visualization",
+      "descriptionJa": "ランダムテレグラフ信号の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ランダムテレグラフ信号",
+          "切替率"
+        ],
+        "en": [
+          "Random Telegraph Signal",
+          "switching",
+          "Probability Processes"
+        ]
+      }
+    },
+    {
+      "id": "PM-000937",
+      "name": "Renewal Process Marks",
+      "ja": "更新過程点列",
+      "technology": "canvas2d",
+      "category": "Probability Processes",
+      "key": "interval",
+      "label": "間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e4cb",
+        "interval": 50
+      },
+      "description": "Stylized Renewal Process Marks particle visualization",
+      "descriptionJa": "更新過程点列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "更新過程点列",
+          "間隔"
+        ],
+        "en": [
+          "Renewal Process Marks",
+          "interval",
+          "Probability Processes"
+        ]
+      }
+    },
+    {
+      "id": "PM-000938",
+      "name": "Martingale Walk Motif",
+      "ja": "マルチンゲール歩行風",
+      "technology": "canvas2d",
+      "category": "Probability Processes",
+      "key": "variance",
+      "label": "変動幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e4cb",
+        "variance": 50
+      },
+      "description": "Stylized Martingale Walk Motif particle visualization",
+      "descriptionJa": "マルチンゲール歩行風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "マルチンゲール歩行風",
+          "変動幅"
+        ],
+        "en": [
+          "Martingale Walk Motif",
+          "variance",
+          "Probability Processes"
+        ]
+      }
+    },
+    {
+      "id": "PM-000939",
+      "name": "Random Bridge Lattice",
+      "ja": "格子ランダム橋",
+      "technology": "canvas2d",
+      "category": "Probability Processes",
+      "key": "length",
+      "label": "経路長",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e4cb",
+        "length": 50
+      },
+      "description": "Stylized Random Bridge Lattice particle visualization",
+      "descriptionJa": "格子ランダム橋の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "格子ランダム橋",
+          "経路長"
+        ],
+        "en": [
+          "Random Bridge Lattice",
+          "length",
+          "Probability Processes"
+        ]
+      }
+    },
+    {
+      "id": "PM-000940",
+      "name": "Markov State Bands",
+      "ja": "マルコフ状態帯",
+      "technology": "canvas2d",
+      "category": "Probability Processes",
+      "key": "transition",
+      "label": "遷移率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#a6e4cb",
+        "transition": 50
+      },
+      "description": "Stylized Markov State Bands particle visualization",
+      "descriptionJa": "マルコフ状態帯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "マルコフ状態帯",
+          "遷移率"
+        ],
+        "en": [
+          "Markov State Bands",
+          "transition",
+          "Probability Processes"
+        ]
+      }
+    }
+  ]
+}

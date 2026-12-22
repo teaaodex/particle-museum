@@ -1,0 +1,295 @@
+{
+  "version": "4.9.12",
+  "effects": [
+    {
+      "id": "PM-000911",
+      "name": "Sedimentary Strata",
+      "ja": "堆積層模様",
+      "technology": "canvas2d",
+      "category": "Geology",
+      "key": "layers",
+      "label": "層数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e8c4a0",
+        "layers": 50
+      },
+      "description": "Stylized Sedimentary Strata particle visualization",
+      "descriptionJa": "堆積層模様の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "堆積層模様",
+          "層数"
+        ],
+        "en": [
+          "Sedimentary Strata",
+          "layers",
+          "Geology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000912",
+      "name": "Anticline Fold",
+      "ja": "背斜褶曲",
+      "technology": "canvas2d",
+      "category": "Geology",
+      "key": "amplitude",
+      "label": "褶曲幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e8c4a0",
+        "amplitude": 50
+      },
+      "description": "Stylized Anticline Fold particle visualization",
+      "descriptionJa": "背斜褶曲の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "背斜褶曲",
+          "褶曲幅"
+        ],
+        "en": [
+          "Anticline Fold",
+          "amplitude",
+          "Geology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000913",
+      "name": "Syncline Fold",
+      "ja": "向斜褶曲",
+      "technology": "canvas2d",
+      "category": "Geology",
+      "key": "amplitude",
+      "label": "褶曲幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e8c4a0",
+        "amplitude": 50
+      },
+      "description": "Stylized Syncline Fold particle visualization",
+      "descriptionJa": "向斜褶曲の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "向斜褶曲",
+          "褶曲幅"
+        ],
+        "en": [
+          "Syncline Fold",
+          "amplitude",
+          "Geology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000914",
+      "name": "Fault Offset Strata",
+      "ja": "断層変位層",
+      "technology": "canvas2d",
+      "category": "Geology",
+      "key": "offset",
+      "label": "変位量",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e8c4a0",
+        "offset": 50
+      },
+      "description": "Stylized Fault Offset Strata particle visualization",
+      "descriptionJa": "断層変位層の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "断層変位層",
+          "変位量"
+        ],
+        "en": [
+          "Fault Offset Strata",
+          "offset",
+          "Geology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000915",
+      "name": "Alluvial Fan",
+      "ja": "扇状地模様",
+      "technology": "canvas2d",
+      "category": "Geology",
+      "key": "spread",
+      "label": "扇幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e8c4a0",
+        "spread": 50
+      },
+      "description": "Stylized Alluvial Fan particle visualization",
+      "descriptionJa": "扇状地模様の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "扇状地模様",
+          "扇幅"
+        ],
+        "en": [
+          "Alluvial Fan",
+          "spread",
+          "Geology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000916",
+      "name": "River Meander",
+      "ja": "河川蛇行",
+      "technology": "canvas2d",
+      "category": "Geology",
+      "key": "curvature",
+      "label": "蛇行幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e8c4a0",
+        "curvature": 50
+      },
+      "description": "Stylized River Meander particle visualization",
+      "descriptionJa": "河川蛇行の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "河川蛇行",
+          "蛇行幅"
+        ],
+        "en": [
+          "River Meander",
+          "curvature",
+          "Geology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000917",
+      "name": "Delta Distributaries",
+      "ja": "三角州分流風",
+      "technology": "canvas2d",
+      "category": "Geology",
+      "key": "branches",
+      "label": "分流数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e8c4a0",
+        "branches": 50
+      },
+      "description": "Stylized Delta Distributaries particle visualization",
+      "descriptionJa": "三角州分流風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "三角州分流風",
+          "分流数"
+        ],
+        "en": [
+          "Delta Distributaries",
+          "branches",
+          "Geology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000918",
+      "name": "Dune Crest Lines",
+      "ja": "砂丘稜線",
+      "technology": "canvas2d",
+      "category": "Geology",
+      "key": "spacing",
+      "label": "稜線間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e8c4a0",
+        "spacing": 50
+      },
+      "description": "Stylized Dune Crest Lines particle visualization",
+      "descriptionJa": "砂丘稜線の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "砂丘稜線",
+          "稜線間隔"
+        ],
+        "en": [
+          "Dune Crest Lines",
+          "spacing",
+          "Geology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000919",
+      "name": "Karst Contour Motif",
+      "ja": "カルスト等高線風",
+      "technology": "canvas2d",
+      "category": "Geology",
+      "key": "roughness",
+      "label": "粗さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e8c4a0",
+        "roughness": 50
+      },
+      "description": "Stylized Karst Contour Motif particle visualization",
+      "descriptionJa": "カルスト等高線風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "カルスト等高線風",
+          "粗さ"
+        ],
+        "en": [
+          "Karst Contour Motif",
+          "roughness",
+          "Geology"
+        ]
+      }
+    },
+    {
+      "id": "PM-000920",
+      "name": "Seismic Wavefront Motif",
+      "ja": "地震波面風",
+      "technology": "canvas2d",
+      "category": "Geology",
+      "key": "velocity",
+      "label": "伝播係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#e8c4a0",
+        "velocity": 50
+      },
+      "description": "Stylized Seismic Wavefront Motif particle visualization",
+      "descriptionJa": "地震波面風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "地震波面風",
+          "伝播係数"
+        ],
+        "en": [
+          "Seismic Wavefront Motif",
+          "velocity",
+          "Geology"
+        ]
+      }
+    }
+  ]
+}

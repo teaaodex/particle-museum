@@ -1,0 +1,295 @@
+{
+  "version": "4.9.13",
+  "effects": [
+    {
+      "id": "PM-000921",
+      "name": "Convex Hull Outline",
+      "ja": "凸包輪郭",
+      "technology": "canvas2d",
+      "category": "Geometry Algorithms",
+      "key": "vertices",
+      "label": "頂点数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c8baff",
+        "vertices": 50
+      },
+      "description": "Stylized Convex Hull Outline particle visualization",
+      "descriptionJa": "凸包輪郭の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "凸包輪郭",
+          "頂点数"
+        ],
+        "en": [
+          "Convex Hull Outline",
+          "vertices",
+          "Geometry Algorithms"
+        ]
+      }
+    },
+    {
+      "id": "PM-000922",
+      "name": "Delaunay Motif",
+      "ja": "ドロネー網風",
+      "technology": "canvas2d",
+      "category": "Geometry Algorithms",
+      "key": "density",
+      "label": "密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c8baff",
+        "density": 50
+      },
+      "description": "Stylized Delaunay Motif particle visualization",
+      "descriptionJa": "ドロネー網風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ドロネー網風",
+          "密度"
+        ],
+        "en": [
+          "Delaunay Motif",
+          "density",
+          "Geometry Algorithms"
+        ]
+      }
+    },
+    {
+      "id": "PM-000923",
+      "name": "Nearest Neighbor Links",
+      "ja": "最近傍リンク",
+      "technology": "canvas2d",
+      "category": "Geometry Algorithms",
+      "key": "density",
+      "label": "密度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c8baff",
+        "density": 50
+      },
+      "description": "Stylized Nearest Neighbor Links particle visualization",
+      "descriptionJa": "最近傍リンクの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "最近傍リンク",
+          "密度"
+        ],
+        "en": [
+          "Nearest Neighbor Links",
+          "density",
+          "Geometry Algorithms"
+        ]
+      }
+    },
+    {
+      "id": "PM-000924",
+      "name": "Quadtree Subdivision",
+      "ja": "四分木分割",
+      "technology": "canvas2d",
+      "category": "Geometry Algorithms",
+      "key": "depth",
+      "label": "深さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c8baff",
+        "depth": 50
+      },
+      "description": "Stylized Quadtree Subdivision particle visualization",
+      "descriptionJa": "四分木分割の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "四分木分割",
+          "深さ"
+        ],
+        "en": [
+          "Quadtree Subdivision",
+          "depth",
+          "Geometry Algorithms"
+        ]
+      }
+    },
+    {
+      "id": "PM-000925",
+      "name": "KD Tree Split Motif",
+      "ja": "KD木分割風",
+      "technology": "canvas2d",
+      "category": "Geometry Algorithms",
+      "key": "depth",
+      "label": "深さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c8baff",
+        "depth": 50
+      },
+      "description": "Stylized KD Tree Split Motif particle visualization",
+      "descriptionJa": "KD木分割風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "KD木分割風",
+          "深さ"
+        ],
+        "en": [
+          "KD Tree Split Motif",
+          "depth",
+          "Geometry Algorithms"
+        ]
+      }
+    },
+    {
+      "id": "PM-000926",
+      "name": "Bounding Box Hierarchy",
+      "ja": "境界箱階層",
+      "technology": "canvas2d",
+      "category": "Geometry Algorithms",
+      "key": "depth",
+      "label": "深さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c8baff",
+        "depth": 50
+      },
+      "description": "Stylized Bounding Box Hierarchy particle visualization",
+      "descriptionJa": "境界箱階層の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "境界箱階層",
+          "深さ"
+        ],
+        "en": [
+          "Bounding Box Hierarchy",
+          "depth",
+          "Geometry Algorithms"
+        ]
+      }
+    },
+    {
+      "id": "PM-000927",
+      "name": "Point In Polygon Mask",
+      "ja": "多角形内外判定",
+      "technology": "canvas2d",
+      "category": "Geometry Algorithms",
+      "key": "sides",
+      "label": "辺数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c8baff",
+        "sides": 50
+      },
+      "description": "Stylized Point In Polygon Mask particle visualization",
+      "descriptionJa": "多角形内外判定の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "多角形内外判定",
+          "辺数"
+        ],
+        "en": [
+          "Point In Polygon Mask",
+          "sides",
+          "Geometry Algorithms"
+        ]
+      }
+    },
+    {
+      "id": "PM-000928",
+      "name": "Distance Transform Rings",
+      "ja": "距離変換環",
+      "technology": "canvas2d",
+      "category": "Geometry Algorithms",
+      "key": "spacing",
+      "label": "等距離間隔",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c8baff",
+        "spacing": 50
+      },
+      "description": "Stylized Distance Transform Rings particle visualization",
+      "descriptionJa": "距離変換環の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "距離変換環",
+          "等距離間隔"
+        ],
+        "en": [
+          "Distance Transform Rings",
+          "spacing",
+          "Geometry Algorithms"
+        ]
+      }
+    },
+    {
+      "id": "PM-000929",
+      "name": "Medial Axis Motif",
+      "ja": "中軸線風",
+      "technology": "canvas2d",
+      "category": "Geometry Algorithms",
+      "key": "width",
+      "label": "幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c8baff",
+        "width": 50
+      },
+      "description": "Stylized Medial Axis Motif particle visualization",
+      "descriptionJa": "中軸線風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "中軸線風",
+          "幅"
+        ],
+        "en": [
+          "Medial Axis Motif",
+          "width",
+          "Geometry Algorithms"
+        ]
+      }
+    },
+    {
+      "id": "PM-000930",
+      "name": "Polygon Clipping Mask",
+      "ja": "多角形クリッピング",
+      "technology": "canvas2d",
+      "category": "Geometry Algorithms",
+      "key": "offset",
+      "label": "切断位置",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c8baff",
+        "offset": 50
+      },
+      "description": "Stylized Polygon Clipping Mask particle visualization",
+      "descriptionJa": "多角形クリッピングの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "多角形クリッピング",
+          "切断位置"
+        ],
+        "en": [
+          "Polygon Clipping Mask",
+          "offset",
+          "Geometry Algorithms"
+        ]
+      }
+    }
+  ]
+}
