@@ -39,5 +39,5 @@ try{await Promise.all(Array.from({length:4},async()=>{
 results.sort((a,b)=>a.id.localeCompare(b.id));
 const counts={};for(const r of results)for(const p of r.parameters||[])counts[p.status]=(counts[p.status]||0)+1;
 await fs.writeFile('parameter-report-'+start+'.json',JSON.stringify({tested:results.length,counts,results},null,2));
-console.log(JSON.stringify({tested:results.length,counts,errors:results.filter(r=>r.errors.length)},null,2));
+console.log(JSON.stringify({tested:results.length,counts,review:results.flatMap(r=>(r.parameters||[]).filter(p=>p.status!=='visible-change').map(p=>({id:r.id,...p}))),errors:results.filter(r=>r.errors.length)},null,2));
 if(results.length!==end-start+1||results.some(r=>r.errors.length))process.exitCode=1;
