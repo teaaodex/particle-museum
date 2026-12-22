@@ -1,6 +1,10 @@
 name: Generate particle thumbnails
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/particle-thumbnails.yml'
 permissions:
   contents: read
 jobs:
