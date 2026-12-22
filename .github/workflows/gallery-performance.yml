@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths:
+      - 'index.html'
+      - 'index-streaming.html'
       - 'tools/gallery-performance.mjs'
       - '.github/workflows/gallery-performance.yml'
 permissions:
