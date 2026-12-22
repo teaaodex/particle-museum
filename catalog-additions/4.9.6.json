@@ -1,0 +1,295 @@
+{
+  "version": "4.9.6",
+  "effects": [
+    {
+      "id": "PM-000851",
+      "name": "Cubic Bezier Threads",
+      "ja": "三次ベジェ糸",
+      "technology": "canvas2d",
+      "category": "Curves",
+      "key": "bend",
+      "label": "曲げ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c5baff",
+        "bend": 50
+      },
+      "description": "Stylized Cubic Bezier Threads particle visualization",
+      "descriptionJa": "三次ベジェ糸の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "三次ベジェ糸",
+          "曲げ"
+        ],
+        "en": [
+          "Cubic Bezier Threads",
+          "bend",
+          "Curves"
+        ]
+      }
+    },
+    {
+      "id": "PM-000852",
+      "name": "Rational Bezier Arc",
+      "ja": "有理ベジェ弧",
+      "technology": "canvas2d",
+      "category": "Curves",
+      "key": "weight",
+      "label": "重み",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c5baff",
+        "weight": 50
+      },
+      "description": "Stylized Rational Bezier Arc particle visualization",
+      "descriptionJa": "有理ベジェ弧の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "有理ベジェ弧",
+          "重み"
+        ],
+        "en": [
+          "Rational Bezier Arc",
+          "weight",
+          "Curves"
+        ]
+      }
+    },
+    {
+      "id": "PM-000853",
+      "name": "Catmull Rom Ribbon",
+      "ja": "カトマル・ロム帯",
+      "technology": "canvas2d",
+      "category": "Curves",
+      "key": "tension",
+      "label": "張力",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c5baff",
+        "tension": 50
+      },
+      "description": "Stylized Catmull Rom Ribbon particle visualization",
+      "descriptionJa": "カトマル・ロム帯の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "カトマル・ロム帯",
+          "張力"
+        ],
+        "en": [
+          "Catmull Rom Ribbon",
+          "tension",
+          "Curves"
+        ]
+      }
+    },
+    {
+      "id": "PM-000854",
+      "name": "Cardinal Spline Fan",
+      "ja": "カーディナルスプライン扇",
+      "technology": "canvas2d",
+      "category": "Curves",
+      "key": "tension",
+      "label": "張力",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c5baff",
+        "tension": 50
+      },
+      "description": "Stylized Cardinal Spline Fan particle visualization",
+      "descriptionJa": "カーディナルスプライン扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "カーディナルスプライン扇",
+          "張力"
+        ],
+        "en": [
+          "Cardinal Spline Fan",
+          "tension",
+          "Curves"
+        ]
+      }
+    },
+    {
+      "id": "PM-000855",
+      "name": "B Spline Basis",
+      "ja": "Bスプライン基底",
+      "technology": "canvas2d",
+      "category": "Curves",
+      "key": "width",
+      "label": "幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c5baff",
+        "width": 50
+      },
+      "description": "Stylized B Spline Basis particle visualization",
+      "descriptionJa": "Bスプライン基底の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "Bスプライン基底",
+          "幅"
+        ],
+        "en": [
+          "B Spline Basis",
+          "width",
+          "Curves"
+        ]
+      }
+    },
+    {
+      "id": "PM-000856",
+      "name": "Cycloid Tangent Fan",
+      "ja": "サイクロイド接線扇",
+      "technology": "canvas2d",
+      "category": "Curves",
+      "key": "radius",
+      "label": "半径",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c5baff",
+        "radius": 50
+      },
+      "description": "Stylized Cycloid Tangent Fan particle visualization",
+      "descriptionJa": "サイクロイド接線扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "サイクロイド接線扇",
+          "半径"
+        ],
+        "en": [
+          "Cycloid Tangent Fan",
+          "radius",
+          "Curves"
+        ]
+      }
+    },
+    {
+      "id": "PM-000857",
+      "name": "Curvature Comb",
+      "ja": "曲率コーム",
+      "technology": "canvas2d",
+      "category": "Curves",
+      "key": "scale",
+      "label": "尺度",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c5baff",
+        "scale": 50
+      },
+      "description": "Stylized Curvature Comb particle visualization",
+      "descriptionJa": "曲率コームの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "曲率コーム",
+          "尺度"
+        ],
+        "en": [
+          "Curvature Comb",
+          "scale",
+          "Curves"
+        ]
+      }
+    },
+    {
+      "id": "PM-000858",
+      "name": "Parallel Curve Offset",
+      "ja": "平行曲線オフセット",
+      "technology": "canvas2d",
+      "category": "Curves",
+      "key": "offset",
+      "label": "偏位",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c5baff",
+        "offset": 50
+      },
+      "description": "Stylized Parallel Curve Offset particle visualization",
+      "descriptionJa": "平行曲線オフセットの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "平行曲線オフセット",
+          "偏位"
+        ],
+        "en": [
+          "Parallel Curve Offset",
+          "offset",
+          "Curves"
+        ]
+      }
+    },
+    {
+      "id": "PM-000859",
+      "name": "Arc Length Reparameterization",
+      "ja": "弧長再パラメータ化",
+      "technology": "canvas2d",
+      "category": "Curves",
+      "key": "eccentricity",
+      "label": "離心率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c5baff",
+        "eccentricity": 50
+      },
+      "description": "Stylized Arc Length Reparameterization particle visualization",
+      "descriptionJa": "弧長再パラメータ化の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "弧長再パラメータ化",
+          "離心率"
+        ],
+        "en": [
+          "Arc Length Reparameterization",
+          "eccentricity",
+          "Curves"
+        ]
+      }
+    },
+    {
+      "id": "PM-000860",
+      "name": "Hermite Curve Bundle",
+      "ja": "エルミート曲線束",
+      "technology": "canvas2d",
+      "category": "Curves",
+      "key": "slope",
+      "label": "接線傾斜",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#c5baff",
+        "slope": 50
+      },
+      "description": "Stylized Hermite Curve Bundle particle visualization",
+      "descriptionJa": "エルミート曲線束の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "エルミート曲線束",
+          "接線傾斜"
+        ],
+        "en": [
+          "Hermite Curve Bundle",
+          "slope",
+          "Curves"
+        ]
+      }
+    }
+  ]
+}

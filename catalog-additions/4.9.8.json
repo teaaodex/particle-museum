@@ -1,0 +1,295 @@
+{
+  "version": "4.9.8",
+  "effects": [
+    {
+      "id": "PM-000871",
+      "name": "Permutation Matrix",
+      "ja": "置換行列",
+      "technology": "canvas2d",
+      "category": "Combinatorics",
+      "key": "order",
+      "label": "行列次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b1e9ca",
+        "order": 50
+      },
+      "description": "Stylized Permutation Matrix particle visualization",
+      "descriptionJa": "置換行列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "置換行列",
+          "行列次数"
+        ],
+        "en": [
+          "Permutation Matrix",
+          "order",
+          "Combinatorics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000872",
+      "name": "Pascal Parity Rows",
+      "ja": "パスカル奇偶列",
+      "technology": "canvas2d",
+      "category": "Combinatorics",
+      "key": "depth",
+      "label": "深さ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b1e9ca",
+        "depth": 50
+      },
+      "description": "Stylized Pascal Parity Rows particle visualization",
+      "descriptionJa": "パスカル奇偶列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "パスカル奇偶列",
+          "深さ"
+        ],
+        "en": [
+          "Pascal Parity Rows",
+          "depth",
+          "Combinatorics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000873",
+      "name": "Dyck Path Ensemble",
+      "ja": "ディック経路群",
+      "technology": "canvas2d",
+      "category": "Combinatorics",
+      "key": "length",
+      "label": "経路長",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b1e9ca",
+        "length": 50
+      },
+      "description": "Stylized Dyck Path Ensemble particle visualization",
+      "descriptionJa": "ディック経路群の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ディック経路群",
+          "経路長"
+        ],
+        "en": [
+          "Dyck Path Ensemble",
+          "length",
+          "Combinatorics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000874",
+      "name": "Integer Partition Rows",
+      "ja": "整数分割列",
+      "technology": "canvas2d",
+      "category": "Combinatorics",
+      "key": "order",
+      "label": "整数範囲",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b1e9ca",
+        "order": 50
+      },
+      "description": "Stylized Integer Partition Rows particle visualization",
+      "descriptionJa": "整数分割列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "整数分割列",
+          "整数範囲"
+        ],
+        "en": [
+          "Integer Partition Rows",
+          "order",
+          "Combinatorics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000875",
+      "name": "Binary Gray Code",
+      "ja": "グレイ符号列",
+      "technology": "canvas2d",
+      "category": "Combinatorics",
+      "key": "bits",
+      "label": "ビット数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b1e9ca",
+        "bits": 50
+      },
+      "description": "Stylized Binary Gray Code particle visualization",
+      "descriptionJa": "グレイ符号列の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "グレイ符号列",
+          "ビット数"
+        ],
+        "en": [
+          "Binary Gray Code",
+          "bits",
+          "Combinatorics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000876",
+      "name": "Hamming Distance Shells",
+      "ja": "ハミング距離殻",
+      "technology": "canvas2d",
+      "category": "Combinatorics",
+      "key": "bits",
+      "label": "ビット数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b1e9ca",
+        "bits": 50
+      },
+      "description": "Stylized Hamming Distance Shells particle visualization",
+      "descriptionJa": "ハミング距離殻の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ハミング距離殻",
+          "ビット数"
+        ],
+        "en": [
+          "Hamming Distance Shells",
+          "bits",
+          "Combinatorics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000877",
+      "name": "Boolean Truth Grid",
+      "ja": "ブール真理格子",
+      "technology": "canvas2d",
+      "category": "Combinatorics",
+      "key": "order",
+      "label": "変数数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b1e9ca",
+        "order": 50
+      },
+      "description": "Stylized Boolean Truth Grid particle visualization",
+      "descriptionJa": "ブール真理格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ブール真理格子",
+          "変数数"
+        ],
+        "en": [
+          "Boolean Truth Grid",
+          "order",
+          "Combinatorics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000878",
+      "name": "Modular Addition Table",
+      "ja": "剰余加算表",
+      "technology": "canvas2d",
+      "category": "Combinatorics",
+      "key": "modulus",
+      "label": "法",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b1e9ca",
+        "modulus": 50
+      },
+      "description": "Stylized Modular Addition Table particle visualization",
+      "descriptionJa": "剰余加算表の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "剰余加算表",
+          "法"
+        ],
+        "en": [
+          "Modular Addition Table",
+          "modulus",
+          "Combinatorics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000879",
+      "name": "Binomial Layer Stack",
+      "ja": "二項係数層",
+      "technology": "canvas2d",
+      "category": "Combinatorics",
+      "key": "order",
+      "label": "次数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b1e9ca",
+        "order": 50
+      },
+      "description": "Stylized Binomial Layer Stack particle visualization",
+      "descriptionJa": "二項係数層の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "二項係数層",
+          "次数"
+        ],
+        "en": [
+          "Binomial Layer Stack",
+          "order",
+          "Combinatorics"
+        ]
+      }
+    },
+    {
+      "id": "PM-000880",
+      "name": "Balanced Ternary Grid",
+      "ja": "平衡三進格子",
+      "technology": "canvas2d",
+      "category": "Combinatorics",
+      "key": "digits",
+      "label": "桁数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b1e9ca",
+        "digits": 50
+      },
+      "description": "Stylized Balanced Ternary Grid particle visualization",
+      "descriptionJa": "平衡三進格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "平衡三進格子",
+          "桁数"
+        ],
+        "en": [
+          "Balanced Ternary Grid",
+          "digits",
+          "Combinatorics"
+        ]
+      }
+    }
+  ]
+}

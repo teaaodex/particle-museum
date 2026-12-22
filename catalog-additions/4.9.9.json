@@ -1,0 +1,295 @@
+{
+  "version": "4.9.9",
+  "effects": [
+    {
+      "id": "PM-000881",
+      "name": "Analemma Motif",
+      "ja": "アナレンマ風",
+      "technology": "canvas2d",
+      "category": "Astronomical Geometry",
+      "key": "tilt",
+      "label": "傾斜",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b5d7ff",
+        "tilt": 50
+      },
+      "description": "Stylized Analemma Motif particle visualization",
+      "descriptionJa": "アナレンマ風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "アナレンマ風",
+          "傾斜"
+        ],
+        "en": [
+          "Analemma Motif",
+          "tilt",
+          "Astronomical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000882",
+      "name": "Celestial Coordinate Grid",
+      "ja": "天球座標格子",
+      "technology": "canvas2d",
+      "category": "Astronomical Geometry",
+      "key": "tilt",
+      "label": "傾斜",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b5d7ff",
+        "tilt": 50
+      },
+      "description": "Stylized Celestial Coordinate Grid particle visualization",
+      "descriptionJa": "天球座標格子の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "天球座標格子",
+          "傾斜"
+        ],
+        "en": [
+          "Celestial Coordinate Grid",
+          "tilt",
+          "Astronomical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000883",
+      "name": "Lunar Phase Disk",
+      "ja": "月相円盤",
+      "technology": "canvas2d",
+      "category": "Astronomical Geometry",
+      "key": "phase",
+      "label": "位相",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b5d7ff",
+        "phase": 50
+      },
+      "description": "Stylized Lunar Phase Disk particle visualization",
+      "descriptionJa": "月相円盤の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "月相円盤",
+          "位相"
+        ],
+        "en": [
+          "Lunar Phase Disk",
+          "phase",
+          "Astronomical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000884",
+      "name": "Eclipse Shadow Overlap",
+      "ja": "食の影重なり",
+      "technology": "canvas2d",
+      "category": "Astronomical Geometry",
+      "key": "offset",
+      "label": "中心偏位",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b5d7ff",
+        "offset": 50
+      },
+      "description": "Stylized Eclipse Shadow Overlap particle visualization",
+      "descriptionJa": "食の影重なりの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "食の影重なり",
+          "中心偏位"
+        ],
+        "en": [
+          "Eclipse Shadow Overlap",
+          "offset",
+          "Astronomical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000885",
+      "name": "Sidereal Star Trails",
+      "ja": "恒星日周軌跡",
+      "technology": "canvas2d",
+      "category": "Astronomical Geometry",
+      "key": "latitude",
+      "label": "緯度係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b5d7ff",
+        "latitude": 50
+      },
+      "description": "Stylized Sidereal Star Trails particle visualization",
+      "descriptionJa": "恒星日周軌跡の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "恒星日周軌跡",
+          "緯度係数"
+        ],
+        "en": [
+          "Sidereal Star Trails",
+          "latitude",
+          "Astronomical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000886",
+      "name": "Planetary Transit Motif",
+      "ja": "惑星通過風",
+      "technology": "canvas2d",
+      "category": "Astronomical Geometry",
+      "key": "impact",
+      "label": "通過偏位",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b5d7ff",
+        "impact": 50
+      },
+      "description": "Stylized Planetary Transit Motif particle visualization",
+      "descriptionJa": "惑星通過風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "惑星通過風",
+          "通過偏位"
+        ],
+        "en": [
+          "Planetary Transit Motif",
+          "impact",
+          "Astronomical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000887",
+      "name": "Comet Tail Fan",
+      "ja": "彗星尾扇",
+      "technology": "canvas2d",
+      "category": "Astronomical Geometry",
+      "key": "spread",
+      "label": "尾の広がり",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b5d7ff",
+        "spread": 50
+      },
+      "description": "Stylized Comet Tail Fan particle visualization",
+      "descriptionJa": "彗星尾扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "彗星尾扇",
+          "尾の広がり"
+        ],
+        "en": [
+          "Comet Tail Fan",
+          "spread",
+          "Astronomical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000888",
+      "name": "Retrograde Loop",
+      "ja": "逆行ループ",
+      "technology": "canvas2d",
+      "category": "Astronomical Geometry",
+      "key": "ratio",
+      "label": "周期比",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b5d7ff",
+        "ratio": 50
+      },
+      "description": "Stylized Retrograde Loop particle visualization",
+      "descriptionJa": "逆行ループの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "逆行ループ",
+          "周期比"
+        ],
+        "en": [
+          "Retrograde Loop",
+          "ratio",
+          "Astronomical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000889",
+      "name": "Orbital Inclination Fan",
+      "ja": "軌道傾斜扇",
+      "technology": "canvas2d",
+      "category": "Astronomical Geometry",
+      "key": "inclination",
+      "label": "傾斜",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b5d7ff",
+        "inclination": 50
+      },
+      "description": "Stylized Orbital Inclination Fan particle visualization",
+      "descriptionJa": "軌道傾斜扇の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "軌道傾斜扇",
+          "傾斜"
+        ],
+        "en": [
+          "Orbital Inclination Fan",
+          "inclination",
+          "Astronomical Geometry"
+        ]
+      }
+    },
+    {
+      "id": "PM-000890",
+      "name": "Solar Limb Darkening",
+      "ja": "周縁減光",
+      "technology": "canvas2d",
+      "category": "Astronomical Geometry",
+      "key": "coefficient",
+      "label": "減光係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#b5d7ff",
+        "coefficient": 50
+      },
+      "description": "Stylized Solar Limb Darkening particle visualization",
+      "descriptionJa": "周縁減光の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "周縁減光",
+          "減光係数"
+        ],
+        "en": [
+          "Solar Limb Darkening",
+          "coefficient",
+          "Astronomical Geometry"
+        ]
+      }
+    }
+  ]
+}

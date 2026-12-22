@@ -1,0 +1,295 @@
+{
+  "version": "4.9.10",
+  "effects": [
+    {
+      "id": "PM-000891",
+      "name": "Contour Ribbon Stack",
+      "ja": "等高線リボン",
+      "technology": "canvas2d",
+      "category": "Procedural Design",
+      "key": "layers",
+      "label": "層数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f4bde0",
+        "layers": 50
+      },
+      "description": "Stylized Contour Ribbon Stack particle visualization",
+      "descriptionJa": "等高線リボンの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "等高線リボン",
+          "層数"
+        ],
+        "en": [
+          "Contour Ribbon Stack",
+          "layers",
+          "Procedural Design"
+        ]
+      }
+    },
+    {
+      "id": "PM-000892",
+      "name": "Parametric Lace",
+      "ja": "パラメトリックレース",
+      "technology": "canvas2d",
+      "category": "Procedural Design",
+      "key": "loops",
+      "label": "ループ数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f4bde0",
+        "loops": 50
+      },
+      "description": "Stylized Parametric Lace particle visualization",
+      "descriptionJa": "パラメトリックレースの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "パラメトリックレース",
+          "ループ数"
+        ],
+        "en": [
+          "Parametric Lace",
+          "loops",
+          "Procedural Design"
+        ]
+      }
+    },
+    {
+      "id": "PM-000893",
+      "name": "Woven Spiral Threads",
+      "ja": "螺旋織り糸",
+      "technology": "canvas2d",
+      "category": "Procedural Design",
+      "key": "twist",
+      "label": "ねじれ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f4bde0",
+        "twist": 50
+      },
+      "description": "Stylized Woven Spiral Threads particle visualization",
+      "descriptionJa": "螺旋織り糸の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "螺旋織り糸",
+          "ねじれ"
+        ],
+        "en": [
+          "Woven Spiral Threads",
+          "twist",
+          "Procedural Design"
+        ]
+      }
+    },
+    {
+      "id": "PM-000894",
+      "name": "Dot Matrix Ripple",
+      "ja": "ドット行列波紋",
+      "technology": "canvas2d",
+      "category": "Procedural Design",
+      "key": "frequency",
+      "label": "周波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f4bde0",
+        "frequency": 50
+      },
+      "description": "Stylized Dot Matrix Ripple particle visualization",
+      "descriptionJa": "ドット行列波紋の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "ドット行列波紋",
+          "周波数"
+        ],
+        "en": [
+          "Dot Matrix Ripple",
+          "frequency",
+          "Procedural Design"
+        ]
+      }
+    },
+    {
+      "id": "PM-000895",
+      "name": "Radial Pleats",
+      "ja": "放射プリーツ",
+      "technology": "canvas2d",
+      "category": "Procedural Design",
+      "key": "folds",
+      "label": "折り数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f4bde0",
+        "folds": 50
+      },
+      "description": "Stylized Radial Pleats particle visualization",
+      "descriptionJa": "放射プリーツの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "放射プリーツ",
+          "折り数"
+        ],
+        "en": [
+          "Radial Pleats",
+          "folds",
+          "Procedural Design"
+        ]
+      }
+    },
+    {
+      "id": "PM-000896",
+      "name": "Paper Fold Grid",
+      "ja": "折り紙格子風",
+      "technology": "canvas2d",
+      "category": "Procedural Design",
+      "key": "folds",
+      "label": "折り数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f4bde0",
+        "folds": 50
+      },
+      "description": "Stylized Paper Fold Grid particle visualization",
+      "descriptionJa": "折り紙格子風の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "折り紙格子風",
+          "折り数"
+        ],
+        "en": [
+          "Paper Fold Grid",
+          "folds",
+          "Procedural Design"
+        ]
+      }
+    },
+    {
+      "id": "PM-000897",
+      "name": "Interference Dot Screen",
+      "ja": "干渉ドットスクリーン",
+      "technology": "canvas2d",
+      "category": "Procedural Design",
+      "key": "frequency",
+      "label": "周波数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f4bde0",
+        "frequency": 50
+      },
+      "description": "Stylized Interference Dot Screen particle visualization",
+      "descriptionJa": "干渉ドットスクリーンの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "干渉ドットスクリーン",
+          "周波数"
+        ],
+        "en": [
+          "Interference Dot Screen",
+          "frequency",
+          "Procedural Design"
+        ]
+      }
+    },
+    {
+      "id": "PM-000898",
+      "name": "Ribbon Knot Motif",
+      "ja": "リボン結び模様",
+      "technology": "canvas2d",
+      "category": "Procedural Design",
+      "key": "twist",
+      "label": "ねじれ",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f4bde0",
+        "twist": 50
+      },
+      "description": "Stylized Ribbon Knot Motif particle visualization",
+      "descriptionJa": "リボン結び模様の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "リボン結び模様",
+          "ねじれ"
+        ],
+        "en": [
+          "Ribbon Knot Motif",
+          "twist",
+          "Procedural Design"
+        ]
+      }
+    },
+    {
+      "id": "PM-000899",
+      "name": "Layered Arch Field",
+      "ja": "積層アーチ",
+      "technology": "canvas2d",
+      "category": "Procedural Design",
+      "key": "layers",
+      "label": "層数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f4bde0",
+        "layers": 50
+      },
+      "description": "Stylized Layered Arch Field particle visualization",
+      "descriptionJa": "積層アーチの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "積層アーチ",
+          "層数"
+        ],
+        "en": [
+          "Layered Arch Field",
+          "layers",
+          "Procedural Design"
+        ]
+      }
+    },
+    {
+      "id": "PM-000900",
+      "name": "Radial Mosaic",
+      "ja": "放射モザイク",
+      "technology": "canvas2d",
+      "category": "Procedural Design",
+      "key": "sectors",
+      "label": "区画数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#f4bde0",
+        "sectors": 50
+      },
+      "description": "Stylized Radial Mosaic particle visualization",
+      "descriptionJa": "放射モザイクの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "放射モザイク",
+          "区画数"
+        ],
+        "en": [
+          "Radial Mosaic",
+          "sectors",
+          "Procedural Design"
+        ]
+      }
+    }
+  ]
+}

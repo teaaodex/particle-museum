@@ -1,0 +1,295 @@
+{
+  "version": "4.9.7",
+  "effects": [
+    {
+      "id": "PM-000861",
+      "name": "Heat Kernel Spread",
+      "ja": "熱核拡散",
+      "technology": "canvas2d",
+      "category": "Thermal",
+      "key": "diffusivity",
+      "label": "拡散率",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffc89a",
+        "diffusivity": 50
+      },
+      "description": "Stylized Heat Kernel Spread particle visualization",
+      "descriptionJa": "熱核拡散の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "熱核拡散",
+          "拡散率"
+        ],
+        "en": [
+          "Heat Kernel Spread",
+          "diffusivity",
+          "Thermal"
+        ]
+      }
+    },
+    {
+      "id": "PM-000862",
+      "name": "Thermal Boundary Layer",
+      "ja": "熱境界層",
+      "technology": "canvas2d",
+      "category": "Thermal",
+      "key": "thickness",
+      "label": "層厚",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffc89a",
+        "thickness": 50
+      },
+      "description": "Stylized Thermal Boundary Layer particle visualization",
+      "descriptionJa": "熱境界層の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "熱境界層",
+          "層厚"
+        ],
+        "en": [
+          "Thermal Boundary Layer",
+          "thickness",
+          "Thermal"
+        ]
+      }
+    },
+    {
+      "id": "PM-000863",
+      "name": "Cooling Plate Modes",
+      "ja": "冷却板モード",
+      "technology": "canvas2d",
+      "category": "Thermal",
+      "key": "decay",
+      "label": "減衰",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffc89a",
+        "decay": 50
+      },
+      "description": "Stylized Cooling Plate Modes particle visualization",
+      "descriptionJa": "冷却板モードの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "冷却板モード",
+          "減衰"
+        ],
+        "en": [
+          "Cooling Plate Modes",
+          "decay",
+          "Thermal"
+        ]
+      }
+    },
+    {
+      "id": "PM-000864",
+      "name": "Thermal Plume Pair",
+      "ja": "熱プルーム対",
+      "technology": "canvas2d",
+      "category": "Thermal",
+      "key": "spread",
+      "label": "拡散幅",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffc89a",
+        "spread": 50
+      },
+      "description": "Stylized Thermal Plume Pair particle visualization",
+      "descriptionJa": "熱プルーム対の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "熱プルーム対",
+          "拡散幅"
+        ],
+        "en": [
+          "Thermal Plume Pair",
+          "spread",
+          "Thermal"
+        ]
+      }
+    },
+    {
+      "id": "PM-000865",
+      "name": "Radiative Temperature Rings",
+      "ja": "放射温度環",
+      "technology": "canvas2d",
+      "category": "Thermal",
+      "key": "falloff",
+      "label": "減衰指数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffc89a",
+        "falloff": 50
+      },
+      "description": "Stylized Radiative Temperature Rings particle visualization",
+      "descriptionJa": "放射温度環の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "放射温度環",
+          "減衰指数"
+        ],
+        "en": [
+          "Radiative Temperature Rings",
+          "falloff",
+          "Thermal"
+        ]
+      }
+    },
+    {
+      "id": "PM-000866",
+      "name": "Heat Flux Stripes",
+      "ja": "熱流束縞",
+      "technology": "canvas2d",
+      "category": "Thermal",
+      "key": "gradient",
+      "label": "勾配",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffc89a",
+        "gradient": 50
+      },
+      "description": "Stylized Heat Flux Stripes particle visualization",
+      "descriptionJa": "熱流束縞の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "熱流束縞",
+          "勾配"
+        ],
+        "en": [
+          "Heat Flux Stripes",
+          "gradient",
+          "Thermal"
+        ]
+      }
+    },
+    {
+      "id": "PM-000867",
+      "name": "Thermal Contact Interface",
+      "ja": "熱接触界面",
+      "technology": "canvas2d",
+      "category": "Thermal",
+      "key": "contrast",
+      "label": "温度差",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffc89a",
+        "contrast": 50
+      },
+      "description": "Stylized Thermal Contact Interface particle visualization",
+      "descriptionJa": "熱接触界面の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "熱接触界面",
+          "温度差"
+        ],
+        "en": [
+          "Thermal Contact Interface",
+          "contrast",
+          "Thermal"
+        ]
+      }
+    },
+    {
+      "id": "PM-000868",
+      "name": "Conduction Rod Profile",
+      "ja": "熱伝導棒分布",
+      "technology": "canvas2d",
+      "category": "Thermal",
+      "key": "decay",
+      "label": "減衰",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffc89a",
+        "decay": 50
+      },
+      "description": "Stylized Conduction Rod Profile particle visualization",
+      "descriptionJa": "熱伝導棒分布の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "熱伝導棒分布",
+          "減衰"
+        ],
+        "en": [
+          "Conduction Rod Profile",
+          "decay",
+          "Thermal"
+        ]
+      }
+    },
+    {
+      "id": "PM-000869",
+      "name": "Thermal Wave Lag",
+      "ja": "熱波位相遅れ",
+      "technology": "canvas2d",
+      "category": "Thermal",
+      "key": "depth",
+      "label": "深さ係数",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffc89a",
+        "depth": 50
+      },
+      "description": "Stylized Thermal Wave Lag particle visualization",
+      "descriptionJa": "熱波位相遅れの模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "熱波位相遅れ",
+          "深さ係数"
+        ],
+        "en": [
+          "Thermal Wave Lag",
+          "depth",
+          "Thermal"
+        ]
+      }
+    },
+    {
+      "id": "PM-000870",
+      "name": "Isotherm Ellipses",
+      "ja": "等温楕円群",
+      "technology": "canvas2d",
+      "category": "Thermal",
+      "key": "anisotropy",
+      "label": "異方性",
+      "config": {
+        "rate": 80,
+        "speed": 45,
+        "size": 3,
+        "color": "#ffc89a",
+        "anisotropy": 50
+      },
+      "description": "Stylized Isotherm Ellipses particle visualization",
+      "descriptionJa": "等温楕円群の模式的粒子表現",
+      "searchTags": {
+        "ja": [
+          "等温楕円群",
+          "異方性"
+        ],
+        "en": [
+          "Isotherm Ellipses",
+          "anisotropy",
+          "Thermal"
+        ]
+      }
+    }
+  ]
+}
