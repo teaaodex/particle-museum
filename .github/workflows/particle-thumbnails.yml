@@ -1,0 +1,28 @@
+name: Generate particle thumbnails
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  thumbnails:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [1,101,201,301,401,501,601,701,801,901]
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --package-lock=false playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: END=$((START+99)) node tools/browser-smoke.mjs
+        env:
+          START: ${{ matrix.start }}
+          THUMBNAILS: '1'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: thumbnails-${{ matrix.start }}
+          path: |
+            thumbnails/
+            browser-report-*.json
