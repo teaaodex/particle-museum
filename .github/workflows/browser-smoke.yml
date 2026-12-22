@@ -1,0 +1,32 @@
+name: Browser smoke tests
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'library/**'
+      - 'tools/browser-smoke.mjs'
+      - '.github/workflows/browser-smoke.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [1,101,201,301,401,501,601,701,801,901]
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --package-lock=false playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: END=$((START+99)) node tools/browser-smoke.mjs
+        env:
+          START: ${{ matrix.start }}
+        name: Smoke test shard
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-report-${{ matrix.start }}
+          path: browser-report-*.json
