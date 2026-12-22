@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'library/**'
       - 'tools/integrate-catalog.mjs'
       - '.github/workflows/catalog-build.yml'
 permissions:
