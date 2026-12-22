@@ -1,0 +1,31 @@
+name: Audit visual parameter effects
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/parameter-audit.mjs'
+      - '.github/workflows/parameter-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [1,101,201,301,401,501,601,701,801,901]
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --package-lock=false playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/parameter-server.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8765/ -o /dev/null && break; sleep 1; done
+          START=${{ matrix.start }} END=$((${{ matrix.start }}+99)) node tools/parameter-audit.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: parameter-audit-${{ matrix.start }}
+          path: parameter-report-*.json
