@@ -1,0 +1,22 @@
+name: Validate particle JavaScript
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'library/**'
+      - 'tools/validate-syntax.mjs'
+      - '.github/workflows/particle-validation.yml'
+permissions:
+  contents: read
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tools/validate-syntax.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: syntax-report
+          path: syntax-report.json
