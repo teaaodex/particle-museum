@@ -1,0 +1,19 @@
+{
+  "id": "./index-streaming.html",
+  "name": "Particle Museum 5.0",
+  "short_name": "Particle Museum",
+  "lang": "ja",
+  "start_url": "./index-streaming.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111319",
+  "theme_color": "#111319",
+  "icons": [
+    {
+      "src": "./icons/pm.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
