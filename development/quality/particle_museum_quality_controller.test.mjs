@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {QualityController,tiers} from './particle_museum_quality_controller.mjs';
+const feed=(c,ms,n)=>{for(let i=0;i<n;i++)c.sample(ms);};
+test('initial quality',()=>assert.equal(new QualityController().level,0));
+test('degrades only after two windows',()=>{const c=new QualityController();feed(c,55,179);assert.equal(c.level,0);feed(c,55,1);assert.equal(c.level,1);});
+test('bounded degradation',()=>{const c=new QualityController();feed(c,55,2000);assert.equal(c.level,3);});
+test('slow recovery',()=>{const c=new QualityController();feed(c,55,180);feed(c,16,270);assert.equal(c.level,1);feed(c,16,180);assert.equal(c.level,0);});
+test('invalid samples ignored',()=>{const c=new QualityController();for(const x of [NaN,Infinity,0,-1,250,1000])feed(c,x,500);assert.equal(c.count,0);});
+test('neutral load does not oscillate',()=>{const c=new QualityController();feed(c,35,2000);assert.equal(c.level,0);});
+for(const flags of [{active:false},{auto:false},{detail:true}])test('reset '+JSON.stringify(flags),()=>{const c=new QualityController();feed(c,55,540);assert.equal(c.sample(55,flags),tiers[0]);assert.equal(c.count,0);});
+test('unsupported artwork unchanged',()=>{const c=new QualityController();feed(c,55,540);assert.deepEqual(c.target(),{fps:null,scale:null});assert.deepEqual(c.target({fps:true}),{fps:24,scale:null});assert.deepEqual(c.target({resolution:true}),{fps:null,scale:.7});});

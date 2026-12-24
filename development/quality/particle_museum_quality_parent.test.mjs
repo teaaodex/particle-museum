@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {webcrypto} from 'node:crypto';
+import {createParent} from './particle_museum_quality_parent.mjs';
+import {createBootstrap} from './particle_museum_quality_bootstrap.mjs';
+const entry={id:'PM-000001',sha256:'a'.repeat(64)},context={active:true,auto:true,detail:false};
+const setup=(timeout=1000)=>createParent({controller:{target:()=>({fps:30,scale:null})},manifest:new Map([[entry.id,{...entry,protocol:1,fps:true,resolution:false}]]),crypto:webcrypto,timeout});
+test('unregistered and detail rejected',()=>{const p=setup();assert.equal(p.prepare({}, {...entry,sha256:'b'.repeat(64)},context),null);assert.equal(p.prepare({},entry,{...context,detail:true}),null);});
+test('unique credentials and clear',()=>{const p=setup(),a={},b={};assert.notEqual(p.prepare(a,entry,context).token,p.prepare(b,entry,context).token);assert.equal(p.size(),2);p.clear();assert.equal(p.size(),0);});
+test('real MessageChannel handshake and update',async()=>{const p=setup(),frame={},parentWindow={},origin='null';let endpoint;try{const creds=p.prepare(frame,entry,context);const applied=new Promise(resolve=>{endpoint=createBootstrap({...creds,parentWindow,parentOrigin:origin,apply:resolve});});frame.contentWindow={postMessage(data,_,ports){assert.equal(endpoint.receive({data,ports,source:parentWindow,origin}),true);}};assert.equal(p.connect(frame),true);assert.equal(p.connect(frame),false);assert.deepEqual(await applied,{fps:30,scale:null});assert.equal(p.update(frame),false);}finally{p.clear();endpoint?.close();}});
+test('timeout releases unanswered connection',async()=>{const p=setup(10),frame={contentWindow:{postMessage(d,o,ports){ports[0].close();}}};p.prepare(frame,entry,context);p.connect(frame);await new Promise(r=>setTimeout(r,40));assert.equal(p.size(),0);});

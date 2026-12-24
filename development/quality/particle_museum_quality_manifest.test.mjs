@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {parseQualityManifest} from './particle_museum_quality_manifest.mjs';
+import {capabilities} from './particle_museum_quality_capabilities.mjs';
+const e={id:'PM-000001',sha256:'a'.repeat(64),protocol:1,fps:true,resolution:false};
+const parse=(...entries)=>parseQualityManifest({schemaVersion:1,entries});
+test('empty manifest disables all',()=>assert.deepEqual(capabilities(e,parse()),{fps:false,resolution:false}));
+test('explicit separate capabilities',()=>assert.deepEqual(capabilities(e,parse(e)),{fps:true,resolution:false}));
+test('changed hash disables',()=>assert.deepEqual(capabilities({...e,sha256:'b'.repeat(64)},parse(e)),{fps:false,resolution:false}));
+test('duplicate rejected',()=>assert.throws(()=>parse(e,e)));
+test('invalid entries rejected',()=>{for(const x of [{id:'../x'},{sha256:'x'},{protocol:2},{fps:1},{fps:false}])assert.throws(()=>parse({...e,...x}));});
+test('invalid schema rejected',()=>assert.throws(()=>parseQualityManifest({schemaVersion:2,entries:[]})));
