@@ -1,0 +1,34 @@
+/* Particle Museum PWA foundation. Scope-relative, works on GitHub Pages. */
+const SHELL='pm5-shell-v1', WORKS='pm5-works-v1';
+const base=new URL(self.registration.scope);
+const app=new URL('index-streaming.html',base).href;
+const artwork=/^library\/PM-[0-9]{6}\/index\.html$/;
+self.addEventListener('install',event=>{
+ event.waitUntil(caches.open(SHELL).then(cache=>cache.add(new Request(app,{cache:'reload'}))));
+});
+self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
+async function artworkResponse(request){
+ const cache=await caches.open(WORKS);
+ const hit=await cache.match(request);
+ if(hit)return hit;
+ const response=await fetch(request);
+ if(response.ok&&!response.redirected&&response.headers.get('content-type')?.includes('text/html')){
+  try{await cache.put(request,response.clone());}catch{}
+ }
+ return response;
+}
+async function appResponse(request){
+ const cache=await caches.open(SHELL);
+ try{
+  const response=await fetch(request);
+  if(response.ok&&!response.redirected){try{await cache.put(app,response.clone());}catch{}}
+  return response;
+ }catch(error){const hit=await cache.match(app);if(hit)return hit;throw error;}
+}
+self.addEventListener('fetch',event=>{
+ const request=event.request,url=new URL(request.url);
+ if(request.method!=='GET'||url.origin!==base.origin||!url.pathname.startsWith(base.pathname)||url.search)return;
+ const relative=url.pathname.slice(base.pathname.length);
+ if(artwork.test(relative))event.respondWith(artworkResponse(request));
+ else if(request.mode==='navigate'&&relative==='index-streaming.html')event.respondWith(appResponse(request));
+});
