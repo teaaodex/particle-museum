@@ -2,10 +2,10 @@
 export function createPrefetch({fetcher=globalThis.fetch,storage=globalThis.caches,connection=globalThis.navigator?.connection,concurrency=2,allowMetered=false,onProgress=()=>{}}={}){
  if(!Number.isInteger(concurrency)||concurrency<1||concurrency>4)throw new TypeError('invalid concurrency');
  const queue=new Set(),running=new Map(),done=new Set(),failed=new Set();
- let paused=true;
+ let paused=true,disposed=false;
  const eligible=id=>/^PM-[0-9]{6}$/.test(id)&&Number(id.slice(3))>=1&&Number(id.slice(3))<=1000;
  const url=id=>new URL('library/'+id+'/index.html',globalThis.location.href).href;
- const allowed=()=>!paused&&!connection?.saveData&&(allowMetered||!connection||connection.type==='wifi'||connection.type==='ethernet');
+ const allowed=()=>!disposed&&!paused&&!connection?.saveData&&(allowMetered||connection?.type==='wifi'||connection?.type==='ethernet');
  function report(){onProgress({queued:queue.size,running:running.size,done:done.size,failed:failed.size,paused});}
  async function run(id,controller){
   try{
@@ -16,7 +16,7 @@ export function createPrefetch({fetcher=globalThis.fetch,storage=globalThis.cach
     await cache.put(key,response);
    }
    done.add(id);
-  }catch{if(controller.signal.aborted)queue.add(id);else failed.add(id);}
+  }catch{if(controller.signal.aborted&&!disposed)queue.add(id);else if(!disposed)failed.add(id);}
   finally{running.delete(id);report();pump();}
  }
  function pump(){
@@ -28,9 +28,9 @@ export function createPrefetch({fetcher=globalThis.fetch,storage=globalThis.cach
   report();
  }
  function pause(){paused=true;for(const c of running.values())c.abort();report();}
- function resume(){paused=false;pump();}
- function enqueue(ids){for(const id of ids)if(eligible(id)&&!done.has(id)&&!running.has(id)){failed.delete(id);queue.add(id);}pump();report();}
+ function resume(){if(disposed)return;paused=false;pump();}
+ function enqueue(ids){if(disposed)return;for(const id of ids)if(eligible(id)&&!done.has(id)&&!running.has(id)){failed.delete(id);queue.add(id);}pump();report();}
  function networkChanged(){if(!allowed()){for(const c of running.values())c.abort();}else pump();}
  connection?.addEventListener?.('change',networkChanged);
- return {enqueue,pause,resume,dispose(){pause();connection?.removeEventListener?.('change',networkChanged);}};
+ return {enqueue,pause,resume,dispose(){disposed=true;queue.clear();pause();connection?.removeEventListener?.('change',networkChanged);}};
 }
