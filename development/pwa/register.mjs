@@ -5,7 +5,7 @@ export async function startPWA(){
  const ids=catalog.effects.map(d=>d.id);
  const settings=document.getElementById('settings');
  if(!settings)throw Error('settings missing');
- const panel=document.createElement('div');panel.id='pm-offline-controls';
+ const panel=document.createElement('div');panel.id='pm-offline-controls';panel.style.display='contents';
  mountOfflineControls(panel,ids);
  function render(){const slot=document.getElementById('pm-offline-slot');if(slot&&!slot.contains(panel))slot.replaceChildren(panel);}
  window.addEventListener('pm:settings-rendered',render);render();
