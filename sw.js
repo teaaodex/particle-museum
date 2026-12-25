@@ -28,9 +28,9 @@ async function appResponse(request){
 }
 self.addEventListener('fetch',event=>{
  const request=event.request,url=new URL(request.url);
- if(request.method!=='GET'||url.origin!==base.origin||!url.pathname.startsWith(base.pathname)||url.search)return;
+ if(request.method!=='GET'||url.origin!==base.origin||!url.pathname.startsWith(base.pathname))return;
  const relative=url.pathname.slice(base.pathname.length);
- if(artwork.test(relative))event.respondWith(artworkResponse(request));
- else if(shellFiles.includes(url.href))event.respondWith(caches.open(SHELL).then(async cache=>{const hit=await cache.match(request);return hit||fetch(request);}));
+ if(artwork.test(relative)&&!url.search)event.respondWith(artworkResponse(request));
+ else if(!url.search&&shellFiles.includes(url.href))event.respondWith(caches.open(SHELL).then(async cache=>{const hit=await cache.match(request);return hit||fetch(request);}));
  else if(request.mode==='navigate'&&relative==='index-streaming.html')event.respondWith(appResponse(request));
 });
