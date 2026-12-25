@@ -1,5 +1,5 @@
 /* Particle Museum PWA foundation. Scope-relative, works on GitHub Pages. */
-const SHELL='pm5-shell-v3', WORKS='pm5-works-v1';
+const SHELL='pm5-shell-v4', WORKS='pm5-works-v1';
 const base=new URL(self.registration.scope);
 const app=new URL('index-streaming.html',base).href;
 const shellFiles=['manifest.webmanifest','icons/pm.svg','development/pwa/prefetch.mjs','development/pwa/offline-controls.mjs','development/pwa/register.mjs'].map(p=>new URL(p,base).href);
@@ -7,7 +7,7 @@ const artwork=/^library\/PM-[0-9]{6}\/index\.html$/;
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(SHELL).then(cache=>cache.addAll([app,...shellFiles].map(url=>new Request(url,{cache:'reload'})))));
 });
-self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys()){if(/^pm5-shell-v[0-9]+$/.test(key)&&key!==SHELL)await caches.delete(key);}await self.clients.claim();})()));
 async function artworkResponse(request){
  const cache=await caches.open(WORKS);
  const hit=await cache.match(request);
