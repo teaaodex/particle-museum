@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
 const report=[];
 try{
- for(const file of ['index.html','index-streaming.html'])for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+ for(const file of ['index.html'])for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
   const page=await browser.newPage({viewport,deviceScaleFactor:1,isMobile:viewport.width===390,hasTouch:viewport.width===390});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const start=performance.now();
@@ -22,7 +22,7 @@ try{
   await page.close();
  }
 }finally{await browser.close();await fs.writeFile('performance-report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));}
-assert.equal(report.length,4);
+assert.equal(report.length,2);
 assert.ok(report.every(r=>!r.errors.length),'Browser errors detected');
 for(const r of report){
  for(const phase of ['initial','scrolled','detail']){

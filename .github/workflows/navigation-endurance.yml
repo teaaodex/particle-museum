@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'index-streaming.html'
+      - 'index.html'
       - 'tools/navigation-endurance.mjs'
       - '.github/workflows/navigation-endurance.yml'
 permissions:

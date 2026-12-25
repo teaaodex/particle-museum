@@ -4,10 +4,9 @@
 
 ## 公開版
 
-- [通常版](https://teaaodex.github.io/particle-museum/)
-- [ストリーミング版](https://teaaodex.github.io/particle-museum/index-streaming.html)
+- [Particle Museum 5.0](https://teaaodex.github.io/particle-museum/)
 
-通常版は作品HTMLをカタログに埋め込み、ストリーミング版は必要時に個別HTMLを読み込みます。両版のサムネイルは外部JPEGです。
+作品HTMLは必要時に個別ファイルから読み込むストリーミング方式です。アプリ本体は `index.html` に一本化し、旧ストリーミングURLからも同じアプリを開けます。サムネイルは外部JPEGです。
 
 ## ローカル実行
 
@@ -15,6 +14,7 @@
 
 ## 構成
 
+- `index.html`: ストリーミング方式のアプリ本体
 - `library/PM-000001/index.html` ～ `library/PM-001000/index.html`: 個別作品の正本
 - `thumbnails/`: 作品のJPEG画像
 - `catalog-manifest.json`: カタログ構築用一覧

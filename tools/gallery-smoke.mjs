@@ -2,10 +2,10 @@ import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 const browser=await chromium.launch({headless:true});
 try{
- for(const file of ['index.html','index-streaming.html']){
+ for(const file of ['/']){
   const page=await browser.newPage({viewport:{width:1440,height:900}});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.goto('http://127.0.0.1:8765/'+file,{waitUntil:'load'});
+  await page.goto('http://127.0.0.1:8765'+file,{waitUntil:'load'});
   const count=()=>page.locator('#count').innerText();
   await page.waitForFunction(()=>document.querySelector('#count').textContent.includes('1000'));
   const catalog=await page.locator('#particle-catalog').textContent().then(JSON.parse);
@@ -36,8 +36,19 @@ try{
   await page.locator('#fav').click();
   await page.locator('#close').click();
   await page.waitForFunction(()=>!document.querySelector('#gallery').hidden);
+  await page.evaluate(()=>location.hash='settings/storage');
+  await page.waitForSelector('#pm-offline-controls');
+  const offlineToggle=page.getByRole('switch',{name:'全作品の自動保存'});
+  assert.equal(await offlineToggle.getAttribute('aria-checked'),'false');
+  assert.ok(await page.getByRole('status').innerText());
+  await offlineToggle.click();
+  assert.equal(await offlineToggle.getAttribute('aria-checked'),'true');
+  await offlineToggle.click();
+  assert.equal(await offlineToggle.getAttribute('aria-checked'),'false');
+  await page.goto('http://127.0.0.1:8765/index-streaming.html',{waitUntil:'load'});
+  await page.waitForFunction(()=>document.querySelector('#count')?.textContent.includes('1000'));
   assert.deepEqual(errors,[]);
-  console.log(file+' passed: catalog, search, category, reset');
+  console.log('root passed: catalog, search, category, reset, offline settings, legacy URL');
   await page.close();
  }
 }finally{await browser.close();}

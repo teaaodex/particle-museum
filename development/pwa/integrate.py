@@ -2,14 +2,21 @@ from pathlib import Path
 import sys
 
 def integrate(source):
-    replacements = [
-        ('<title>Particle Museum 5.0</title>', '<title>Particle Museum 5.0</title><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#111319">'),
-        (';route();</script></html>', ';route();</script><script type="module" src="./development/pwa/register.mjs"></script></html>'),
-    ]
-    for old, new in replacements:
-        if source.count(old) != 1:
-            raise ValueError("Expected exactly one integration anchor: " + old)
-        source = source.replace(old, new, 1)
+    if source.count('<link rel="manifest" href="./manifest.webmanifest">') > 1:
+        raise ValueError("Multiple manifest links")
+    if '<link rel="manifest" href="./manifest.webmanifest">' not in source:
+        anchor = '<title>Particle Museum 5.0</title>'
+        if source.count(anchor) != 1:
+            raise ValueError("Expected exactly one integration anchor: " + anchor)
+        source = source.replace(anchor, anchor + '<link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#111319">', 1)
+    script = '<script type="module" src="./development/pwa/register.mjs"></script>'
+    if source.count(script) > 1:
+        raise ValueError("Multiple PWA registration scripts")
+    if script not in source:
+        anchor = ';route();</script>'
+        if source.count(anchor) != 1:
+            raise ValueError("Expected exactly one integration anchor: " + anchor)
+        source = source.replace(anchor, anchor + script, 1)
     return source
 
 if __name__ == "__main__":

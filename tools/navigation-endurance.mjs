@@ -7,7 +7,7 @@ try{
  for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
   const page=await browser.newPage({viewport,isMobile:viewport.width===390,hasTouch:viewport.width===390});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.goto('http://127.0.0.1:8765/index-streaming.html');
+  await page.goto('http://127.0.0.1:8765/');
   await page.waitForFunction(()=>parseInt(document.querySelector('#count').textContent)===1000);
   const samples=[];
   for(let i=0;i<100;i++){
