@@ -18,5 +18,29 @@ a.effects=a.effects.map(({html,...rest})=>{if(!sources.has(rest.id))throw Error(
 if(a.effects.length!==1000||new Set(a.effects.map(d=>d.id)).size!==1000)throw Error('Catalog count mismatch');
 c=c.slice(0,m.index)+m[0].replace(m[1],()=>JSON.stringify(a).replace(/</g,'\\u003c'))+c.slice(m.index+m[0].length);
 c=c.replaceAll('Particle Museum 4.5.5','Particle Museum 5.0');
+const headAnchor='<title>Particle Museum 5.0</title>';
+const pwaHeadTags=[
+ '<link rel="manifest" href="./manifest.webmanifest">',
+ '<meta name="theme-color" content="#111319">',
+ '<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">',
+ '<meta name="apple-mobile-web-app-capable" content="yes">',
+ '<meta name="apple-mobile-web-app-title" content="Particle Museum">',
+ '<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">'
+];
+for(const tag of pwaHeadTags){
+ const count=c.split(tag).length-1;
+ if(count>1)throw Error('Duplicate PWA head tag: '+tag);
+ if(count===0){
+  if(c.split(headAnchor).length!==2)throw Error('Missing PWA head insertion anchor');
+  c=c.replace(headAnchor,headAnchor+tag);
+ }
+}
+const safeAreaCss='@media(max-width:760px){header{padding-top:calc(14px + env(safe-area-inset-top,0px));padding-left:calc(16px + env(safe-area-inset-left,0px));padding-right:calc(16px + env(safe-area-inset-right,0px))}}';
+const safeAreaCount=c.split(safeAreaCss).length-1;
+if(safeAreaCount>1)throw Error('Duplicate iOS safe-area styles');
+if(safeAreaCount===0){
+ if(c.split('</style>').length!==2)throw Error('Expected exactly one app stylesheet');
+ c=c.replace('</style>',safeAreaCss+'</style>');
+}
 await fs.writeFile(path,c);
 console.log(path+' : 1000 works');

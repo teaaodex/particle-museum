@@ -20,7 +20,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npm install --no-save --package-lock=false playwright@1.51.1
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium webkit
       - run: |
           python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/gallery-server.log 2>&1 &
           node tools/gallery-smoke.mjs
+          node tools/pwa-webkit-smoke.mjs
