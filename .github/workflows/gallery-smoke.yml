@@ -5,6 +5,10 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'manifest.webmanifest'
+      - 'sw.js'
+      - 'development/pwa/**'
+      - 'icons/**'
       - 'tools/gallery-smoke.mjs'
       - '.github/workflows/gallery-smoke.yml'
 permissions:
