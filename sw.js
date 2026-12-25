@@ -1,5 +1,5 @@
 /* Particle Museum PWA foundation. Scope-relative, works on GitHub Pages. */
-const SHELL='pm5-shell-v4', WORKS='pm5-works-v1';
+const SHELL='pm5-shell-v5', WORKS='pm5-works-v1';
 const base=new URL(self.registration.scope);
 const app=new URL('index-streaming.html',base).href;
 const shellFiles=['manifest.webmanifest','icons/pm.svg','development/pwa/prefetch.mjs','development/pwa/offline-controls.mjs','development/pwa/register.mjs'].map(p=>new URL(p,base).href);
@@ -18,19 +18,19 @@ async function artworkResponse(request){
  }
  return response;
 }
+// Keep the app document and its modules on the same installed generation.
 async function appResponse(request){
  const cache=await caches.open(SHELL);
- try{
-  const response=await fetch(request);
-  if(response.ok&&!response.redirected){try{await cache.put(app,response.clone());}catch{}}
-  return response;
- }catch(error){const hit=await cache.match(app);if(hit)return hit;throw error;}
+ const hit=await cache.match(app);
+ if(hit)return hit;
+ // Do not mix an unversioned network document with installed modules.
+ return new Response('Application cache unavailable. Reconnect and reload after updating.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});
 }
 self.addEventListener('fetch',event=>{
  const request=event.request,url=new URL(request.url);
  if(request.method!=='GET'||url.origin!==base.origin||!url.pathname.startsWith(base.pathname))return;
  const relative=url.pathname.slice(base.pathname.length);
  if(artwork.test(relative)&&!url.search)event.respondWith(artworkResponse(request));
- else if(!url.search&&shellFiles.includes(url.href))event.respondWith(caches.open(SHELL).then(async cache=>{const hit=await cache.match(request);return hit||fetch(request);}));
+ else if(!url.search&&shellFiles.includes(url.href))event.respondWith(caches.open(SHELL).then(async cache=>{const hit=await cache.match(request);return hit||new Response('Application module cache unavailable',{status:503});}));
  else if(request.mode==='navigate'&&relative==='index-streaming.html')event.respondWith(appResponse(request));
 });
