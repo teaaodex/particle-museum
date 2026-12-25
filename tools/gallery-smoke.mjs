@@ -72,8 +72,15 @@ try{
   assert.ok(await page.getByRole('status').innerText());
   await offlineToggle.click();
   assert.equal(await offlineToggle.getAttribute('aria-checked'),'true');
+  await page.waitForFunction(()=>document.querySelector('#pm-offline-controls [role=status]')?.textContent.includes('保存確認 1000 / 1000 ・取得中 0 ・失敗 0'),null,{timeout:180000});
+  const savedCount=await page.evaluate(async()=> (await (await caches.open('pm5-works-v1')).keys()).length);
+  assert.equal(savedCount,1000);
   await offlineToggle.click();
   assert.equal(await offlineToggle.getAttribute('aria-checked'),'false');
+  await page.context().setOffline(true);
+  await page.evaluate(()=>location.hash='effect/PM-000001');
+  await page.waitForFunction(()=>!document.querySelector('#detail').hidden&&document.querySelector('#live').getAttribute('srcdoc')?.length>0);
+  await page.context().setOffline(false);
   await page.goto('http://127.0.0.1:8765/index-streaming.html',{waitUntil:'load'});
   await page.waitForFunction(()=>document.querySelector('#count')?.textContent.includes('1000'));
   assert.deepEqual(errors,[]);
