@@ -1,5 +1,5 @@
 /* Particle Museum PWA foundation. Scope-relative, works on GitHub Pages. */
-const SHELL='pm5-shell-v11', WORKS='pm5-works-v1';
+const SHELL='pm5-shell-v13', WORKS='pm5-works-v1';
 const base=new URL(self.registration.scope);
 const app=new URL('index.html',base).href;
 const shellFiles=['manifest.webmanifest','icons/pm.svg','icons/apple-touch-icon.png','icons/pm-192.png','icons/pm-512.png','development/pwa/prefetch.mjs','development/pwa/offline-controls.mjs','development/pwa/register.mjs'].map(p=>new URL(p,base).href);

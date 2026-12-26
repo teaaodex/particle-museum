@@ -164,7 +164,6 @@ function settingsVisuals(section,list){
  if(section==='gallery'){choices('ratio',[['16:9','16:9'],['16:10','16:10'],['1:1','1:1']],v=>{let w=v==='1:1'?60:100,h=w/(v==='16:9'?16/9:v==='16:10'?1.6:1);return rect((120-w)/2,(76-h)/2,w,h,'#33343b',6)+'<circle cx="60" cy="38" r="12" fill="none" stroke="#a8baff" stroke-dasharray="2 4" stroke-width="3"/>'})}
  if(section==='animation'){let d=panel('<strong>同時プレビューのイメージ</strong><div class="preview-visual"></div><small>再生上限を示す模式図（実際の描画ではありません）</small>');function updateDiagram(){let n=!prefs.autoplay?0:prefs.mode==='unlimited'?12:prefs.mode==='auto'?(innerWidth<700?4:8):(innerWidth<700?prefs.mobile:prefs.desktop);let a='';for(let i=0;i<12;i++){let x=4+i%4*30,y=4+Math.floor(i/4)*24;a+=rect(x,y,27,21,'#15161c',3);for(let j=0;j<9;j++)a+=`<circle cx="${x+4+(j*7)%19}" cy="${y+3+(j*11)%15}" r=".8" fill="#a8baff" opacity="${i<n?.9:.3}"/>`;a+=i<n?`<path d="M${x+20} ${y+3}l4 3-4 3z" fill="white"/>`:`<path d="M${x+20} ${y+3}v6m3-6v6" stroke="#aaa"/>`}d.querySelector('.preview-visual').innerHTML=art(a)+'<small>'+Math.min(n,12)+' / 12 再生イメージ</small>'}updateDiagram();list.addEventListener('input',updateDiagram);list.addEventListener('click',updateDiagram);}
  if(section==='code'){let d=panel('<strong>コード表示プレビュー</strong><pre>const particles = [];\nfunction animate() {\n  requestAnimationFrame(animate);\n}</pre>');function updateCode(){let pre=d.querySelector('pre'),dark=prefs.codeTheme==='dark'||prefs.codeTheme==='auto'&&document.documentElement.dataset.theme==='dark';pre.style.cssText=`font-size:${prefs.codeSize}px;background:${dark?'#111216':'#f5f5f7'};color:${dark?'#eee':'#222'};white-space:${prefs.wrap?'pre-wrap':'pre'}`}updateCode();list.addEventListener('input',updateCode);list.addEventListener('change',updateCode);list.addEventListener('click',updateCode)}
- if(section==='storage'){let sizes=['pm2fav','pmHistory','pmPrefs'].map(k=>{try{return new Blob([localStorage.getItem(k)||'']).size}catch{return 0}}),total=sizes.reduce((a,b)=>a+b,0);panel('<strong>保存データの概算：'+total+' B</strong>'+art(sizes.reduce((a,n,i)=>{let x=sizes.slice(0,i).reduce((a,b)=>a+b,0);return a+rect(4+112*x/(total||1),28,112*n/(total||1),15,['#6889b5','#9295a8','#b8bbc4'][i],0)},''))+'<small>お気に入り '+sizes[0]+' B ／ 閲覧履歴 '+sizes[1]+' B ／ 設定 '+sizes[2]+' B</small>')}
 }
 
 function drawSettings(section){let root=$('settings');root.replaceChildren();let item=sections.find(x=>x[0]===section);let h=document.createElement('h2');h.textContent=item?item[1]:'設定';if(item){let b=document.createElement('button');b.innerHTML=icon('M12 5l-7 7 7 7M5 12h14')+'設定に戻る';b.onclick=()=>location.hash='settings';root.append(b)}root.append(h);let list=document.createElement('div');list.className='setting-list';root.append(list);function row(n,d){let r=document.createElement('div');r.className='setting-row';let t=document.createElement('div');t.className='desc';let strong=document.createElement('strong');strong.textContent=n;t.append(strong);if(d){let sm=document.createElement('small');sm.textContent=d;t.append(sm)}r.append(t);list.append(r);return r}function select(k,n,opts,d){let r=row(n,d),sel=document.createElement('select');sel.setAttribute('aria-label',n);for(let [v,t] of opts)sel.add(new Option(t,v));sel.value=prefs[k];r.append(sel);sel.onchange=()=>{changePref(k,sel.value);if(['mode','theme','density','ratio','codeTheme','uiDensity'].includes(k))drawSettings(section)};customSelect(sel)}function toggle(k,n,d){let r=row(n,d),b=document.createElement('button');b.className='setting-switch';b.setAttribute('role','switch');b.setAttribute('aria-label',n);b.setAttribute('aria-checked',prefs[k]);b.onclick=()=>{changePref(k,!prefs[k]);b.setAttribute('aria-checked',prefs[k])};r.append(b)}function range(k,n,min,max){let r=row(n);r.classList.add('range');let o=document.createElement('output');o.textContent=prefs[k];r.prepend(o);let i=document.createElement('input');i.type='range';i.min=min;i.max=max;i.value=prefs[k];i.setAttribute('aria-label',n);i.oninput=()=>{changePref(k,+i.value);o.textContent=i.value};r.append(i)}function action(n,fn){let b=document.createElement('button');b.textContent=n;b.onclick=fn;list.append(b)}
@@ -173,7 +172,94 @@ if(section==='appearance'){select('uiDensity','インターフェース密度',[
 if(section==='animation'){toggle('autoplay','ギャラリーの自動再生');select('mode','同時プレビュー数',[['auto','自動（負荷に応じて調整）'],['manual','カスタム'],['unlimited','制限なし']]);if(prefs.mode==='manual'){range('desktop','PC・タブレット',1,32);range('mobile','スマートフォン',1,16)}if(prefs.mode==='unlimited')row('注意','発熱やバッテリー消費が増える場合があります。');toggle('pauseBackground','バックグラウンドで停止','非表示タブのギャラリー再生を停止');row('画面外の作品','常に停止して描画負荷を抑えます。');for(let [n,a,b] of [['省電力',4,2],['バランス',8,4],['高品質（同時再生数優先）',16,8]])action(n,()=>{Object.assign(prefs,{mode:'manual',desktop:a,mobile:b,autoplay:true});applyPrefs();drawSettings(section)});action('推奨設定に戻す',()=>{for(let k of ['autoplay','mode','desktop','mobile','pauseBackground'])prefs[k]=defaults[k];applyPrefs();drawSettings(section)})}
 if(section==='performance'){toggle('virtual','仮想スクロール');select('scrollPolicy','スクロール最適化',[['auto','自動'],['smooth','滑らかさ優先'],['memory','メモリ節約'],['manual','手動']]);range('overscan','手動先行生成上限（行）',1,12);range('scrollSettle','描画復帰待機（ms）',100,500);toggle('fastPause','高速スクロール時にライブ描画停止');select('previewMode','プレビュー方式',[['live','ライブ'],['static','静止画'],['hybrid','ハイブリッド']]);row('画面外の解放','即時破棄');row('自動負荷調整','アニメーション設定の自動モードで有効。描画間隔に応じて同時実行数を調整します。');row('直近の平均フレーム間隔',frameMean?frameMean.toFixed(1)+' ms（ギャラリーで測定）':'未測定');row('自動モードの上限',String(adaptiveBudget)+' 件（端末別上限あり）');row('ソースコード',library.length+' 件を完全保持');row('画面外の実行環境','画面外・ページ移動時に即時解放。');}if(section==='gallery'){select('sort','並び順',[['default','収蔵順'],['relevance','関連度順'],['name','名前順 A–Z'],['reverse','名前順 Z–A']]);select('ratio','プレビュー比率',[['16:9','16:9'],['16:10','16:10'],['1:1','1:1']]);for(let [k,n] of [['showTitle','作品名'],['showCategory','カテゴリ'],['showTechnology','描画技術'],['showId','作品ID']])toggle(k,n+'を表示')}
 if(section==='code'){select('codeTheme','コードテーマ',[['auto','自動'],['light','ライト'],['dark','ダーク']]);range('codeSize','フォントサイズ',10,22);toggle('wrap','長い行を折り返す');select('exportMode','HTML書き出し',[['adjusted','調整済み'],['original','オリジナル']])}
-if(section==='storage'){let offline=document.createElement('div');offline.id='pm-offline-slot';offline.style.display='contents';list.append(offline);window.dispatchEvent(new Event('pm:settings-rendered'));action('設定をエクスポート',()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({schemaVersion:1,...prefs},null,2)],{type:'application/json'}));a.download='particle-museum-settings.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});let file=document.createElement('input');file.type='file';file.accept='.json,application/json';file.hidden=true;list.append(file);action('設定をインポート',()=>file.click());file.onchange=async()=>{try{let raw=JSON.parse(await file.files[0].text());if(raw.schemaVersion!==1)throw Error();prefs=validated(raw);applyPrefs();drawSettings(section)}catch{row('読み込み失敗','対応する設定JSONを選択してください。')}};action('閲覧履歴を消去',()=>{if(confirm('閲覧履歴を消去しますか？')){history=[];try{localStorage.removeItem('pmHistory')}catch{}drawSettings(section);row('閲覧履歴を消去しました')}});action('設定を初期化',()=>{if(confirm('設定を初期値に戻しますか？')){prefs={...defaults};applyPrefs();drawSettings(section)}})}if(section==='about'){row('Particle Museum 5.0','Settings & Preferences');row('収録作品',library.length+'種類');row('動作方式','オフライン対応・独立HTML作品')}
+if(section==='storage'){
+ list.classList.add('storage-list');
+ const offline=document.createElement('div');
+ offline.id='pm-offline-slot';
+ offline.style.display='contents';
+ list.append(offline);
+ window.dispatchEvent(new Event('pm:settings-rendered'));
+
+ function settingsGroup(title,description){
+  const section=document.createElement('section');
+  section.className='storage-settings-group';
+  const heading=document.createElement('h3');
+  heading.textContent=title;
+  const detail=document.createElement('p');
+  detail.textContent=description;
+  const actions=document.createElement('div');
+  actions.className='storage-action-list';
+  section.append(heading,detail,actions);
+  list.append(section);
+  return actions;
+ }
+ function settingsAction(parent,title,description,label,fn,danger=false){
+  const item=document.createElement('div');
+  item.className='storage-action-row';
+  const copy=document.createElement('div');
+  copy.className='desc';
+  const name=document.createElement('strong');
+  name.textContent=title;
+  const detail=document.createElement('small');
+  detail.textContent=description;
+  copy.append(name,detail);
+  const button=document.createElement('button');
+  button.type='button';
+  button.textContent=label;
+  if(danger)button.classList.add('storage-danger');
+  button.onclick=fn;
+  item.append(copy,button);
+  parent.append(item);
+  return button;
+ }
+
+ const backup=settingsGroup('設定のバックアップ','JSONの対象はテーマ・表示方法などのアプリ設定のみです。作品ファイルやお気に入り・閲覧履歴は含みません。');
+ settingsAction(backup,'設定を保存','設定をJSONファイルに書き出します。','エクスポート',()=>{
+  const fileUrl=URL.createObjectURL(new Blob([JSON.stringify({schemaVersion:1,...prefs},null,2)],{type:'application/json'}));
+  const link=document.createElement('a');
+  link.href=fileUrl;
+  link.download='particle-museum-settings.json';
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(fileUrl),1000);
+ });
+ const file=document.createElement('input');
+ file.type='file';
+ file.accept='.json,application/json';
+ file.hidden=true;
+ backup.append(file);
+ const importStatus=document.createElement('small');
+ importStatus.className='storage-note';
+ importStatus.setAttribute('role','status');
+ settingsAction(backup,'設定を復元','このアプリで書き出したJSONファイルを読み込みます。','インポート',()=>file.click());
+ backup.append(importStatus);
+ file.onchange=async()=>{
+  const selected=file.files?.[0];
+  if(!selected)return;
+  try{
+   const raw=JSON.parse(await selected.text());
+   if(raw.schemaVersion!==1)throw Error('unsupported settings file');
+   prefs=validated(raw);
+   applyPrefs();
+   drawSettings(section);
+  }catch{
+   importStatus.textContent='読み込みに失敗しました。対応する設定JSONを選択してください。';
+  }finally{file.value=''}
+ };
+
+ const dataActions=settingsGroup('アプリデータの消去','このセクションでは閲覧履歴とアプリ設定のみを消去します。作品の保存データは「オフライン保存」で管理します。');
+ settingsAction(dataActions,'閲覧履歴を消去','最近見た作品の記録だけを削除します。','履歴を消去',()=>{
+  if(!confirm('閲覧履歴を消去しますか？'))return;
+  history=[];
+  try{localStorage.removeItem('pmHistory')}catch{}
+  drawSettings(section);
+ },true);
+ settingsAction(dataActions,'設定を初期化','アプリ設定を初期値に戻します。お気に入りと閲覧履歴は保持されます。','設定を初期化',()=>{
+  if(!confirm('アプリの設定を初期値に戻しますか？お気に入りと閲覧履歴は保持されます。'))return;
+  prefs={...defaults};
+  applyPrefs();
+  drawSettings(section);
+ },true);
+}if(section==='about'){row('Particle Museum 5.0','Settings & Preferences');row('収録作品',library.length+'種類');row('動作方式','オフライン対応・独立HTML作品')}
 settingsVisuals(section,list);
 }
 $('settingsNav').insertAdjacentHTML('afterbegin',icon('M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10'));$('mobileTheme').innerHTML=$('settingsNav').querySelector('svg').outerHTML+'設定';$('settingsNav').onclick=$('mobileTheme').onclick=()=>location.hash='settings';document.addEventListener('visibilitychange',()=>{sync();startMonitor()});applyPrefs();
